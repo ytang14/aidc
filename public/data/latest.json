@@ -1,76 +1,76 @@
 {
-  "updated_at": "2026-11-28T23:13:30+00:00",
+  "updated_at": "2026-11-29T23:12:55+00:00",
   "sofr": 3.95,
   "sofr_as_of": "2026-11-25",
-  "sofr_source": "FRED（圣路易斯联储）",
+  "sofr_source": "FRED（数据源：纽约联储）",
   "sofr_url": "https://fred.stlouisfed.org/series/SOFR",
   "fx_usdcny": 6.7075,
   "fx_as_of": "2026-11-27",
-  "fx_source": "中国外汇交易中心（经中新网转载）",
-  "fx_url": "",
+  "fx_source": "中国外汇交易中心（中新网转载）",
+  "fx_url": "https://www.chinanews.com.cn/cj/2026/11-27/10738519.shtml",
   "headline": [
-    "周末美中租赁价与11/27持平，变化集中在采购、监管、长协",
-    "华强北8卡B300报价300万–340万美元，未成交且真伪难核",
-    "BIS远程访问规则11/19生效，间接提供算力亦受管辖",
-    "行云科技5年长协32套含税2.99亿元，折约26.67元/卡·时",
-    "黄仁勋12/1起接受国会问询，荷兰公开反对MATCH Act"
+    "BIS新规：海外机房向中资供算力超1200万TPP需许可",
+    "英伟达暂停向马新泰印尼发运AI服务器（转引FT）",
+    "美国H200成交价7.13美元，月涨24.9%",
+    "B300成交价10.79美元，月跌17%",
+    "约60万颗H200滞留香港，12/3参议院听证"
   ],
   "rental": [
     {
       "region": "US",
       "gpu": "H100",
       "gpu_key": "H100",
-      "price": 3.07,
+      "price": 3.13,
       "low": 1.54,
       "high": 12.29,
       "unit": "USD/GPU·h",
-      "source": "Ornn成交指数",
-      "url": "",
-      "as_of": "2026-11-27",
+      "source": "Ornn成交价；地板价与超大云价取自SAVRN",
+      "url": "https://data.ornn.com/markets",
+      "as_of": "2026-11-28",
       "confidence": "high",
-      "note": "与上期持平；gpurentalprices 11/1–28月均3.52"
+      "note": "较上期+1.95%，月涨7.2%；12.29为Azure，AWS为6.88"
     },
     {
       "region": "US",
       "gpu": "H200",
       "gpu_key": "H200",
-      "price": 6.78,
+      "price": 7.13,
       "low": 2.29,
       "high": 10.6,
       "unit": "USD/GPU·h",
-      "source": "Ornn成交指数",
-      "url": "",
-      "as_of": "2026-11-27",
+      "source": "Ornn成交价；地板价与超大云价取自SAVRN",
+      "url": "https://data.ornn.com/markets",
+      "as_of": "2026-11-28",
       "confidence": "high",
-      "note": "与上期持平；高于SAVRN挂牌中位5.00，系成交与挂牌口径差异"
+      "note": "较上期+5.16%，月涨24.9%；AWS为7.91"
     },
     {
       "region": "US",
       "gpu": "B200",
       "gpu_key": "B200",
-      "price": 9.64,
+      "price": 9.53,
       "low": 4.23,
       "high": 14.24,
       "unit": "USD/GPU·h",
-      "source": "Ornn成交指数",
-      "url": "",
-      "as_of": "2026-11-27",
+      "source": "Ornn成交价；地板价与超大云价取自SAVRN",
+      "url": "https://data.ornn.com/markets",
+      "as_of": "2026-11-28",
       "confidence": "high",
-      "note": "与上期持平；SAVRN挂牌价7.99；AWS p6-b200 Capacity Block报价较上次高15%"
+      "note": "较上期-1.14%；高价为AWS按需价"
     },
     {
       "region": "US",
       "gpu": "B300",
       "gpu_key": "B300",
-      "price": 10.87,
+      "price": 10.79,
       "low": 4.08,
       "high": 17.8,
       "unit": "USD/GPU·h",
-      "source": "Ornn成交指数",
-      "url": "",
-      "as_of": "2026-11-27",
+      "source": "Ornn成交价；地板价与超大云价取自SAVRN",
+      "url": "https://data.ornn.com/markets",
+      "as_of": "2026-11-28",
       "confidence": "high",
-      "note": "与上期持平；SAVRN挂牌11.25；Silicon Data指数6.95（方法不同）；gpurentalprices月均10.35；AWS p6-b300 Capacity Block报价高15%；近1月租金跌16.4%"
+      "note": "较上期-0.74%，月跌17%；高价为AWS；SAVRN挂牌中位10.49"
     },
     {
       "region": "US",
@@ -82,9 +82,9 @@
       "unit": "USD/GPU·h",
       "source": "SAVRN挂牌中位",
       "url": "",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-29",
       "confidence": "medium",
-      "note": "与上期持平；仅3个报价，低于B300挂牌价11.25，可比性有限"
+      "note": "无Ornn指数，持平；仅3个按需报价，CoreWeave、Nebius等仅询价，与B300挂牌中位10.49倒挂但不同口径；高价为Azure；AWS的10.58为Capacity Block价，不与按需比"
     },
     {
       "region": "US",
@@ -96,23 +96,23 @@
       "unit": "USD/GPU·h",
       "source": "SAVRN挂牌中位",
       "url": "",
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-29",
       "confidence": "medium",
-      "note": "与上期持平"
+      "note": "无Ornn指数，持平；高价为OCI"
     },
     {
       "region": "US",
       "gpu": "A100",
       "gpu_key": "A100",
-      "price": 1.03,
+      "price": 1.04,
       "low": 0.53,
-      "high": 5.07,
+      "high": 0,
       "unit": "USD/GPU·h",
-      "source": "Ornn成交指数",
-      "url": "",
-      "as_of": "2026-11-27",
-      "confidence": "high",
-      "note": "与上期持平；SAVRN数据取自H100页全型号汇总"
+      "source": "Ornn成交价；地板价取自SAVRN",
+      "url": "https://data.ornn.com/markets",
+      "as_of": "2026-11-28",
+      "confidence": "medium",
+      "note": "较上期+0.97%；超大云按需价留空（填0为占位），上期5.07无来源"
     },
     {
       "region": "US",
@@ -124,9 +124,23 @@
       "unit": "USD/GPU·h",
       "source": "SAVRN挂牌中位",
       "url": "",
+      "as_of": "2026-11-29",
+      "confidence": "medium",
+      "note": "无Ornn指数，持平"
+    },
+    {
+      "region": "CN",
+      "gpu": "H200（8卡整机长约折算）",
+      "gpu_key": "H200",
+      "price": 25.77,
+      "low": 25.77,
+      "high": 25.77,
+      "unit": "CNY/卡·h",
+      "source": "Mysteel",
+      "url": "",
       "as_of": "2026-11-27",
       "confidence": "medium",
-      "note": "与上期持平；数据取自SAVRN H100页全型号汇总"
+      "note": "新疆15.2万、青海14.9万元/台·月两笔5年长约均值，按8卡、730小时/月折算；上期仅青海为25.51；8月1年价20.55已低于当前5年价，可信度低，未作地板价"
     },
     {
       "region": "CN",
@@ -140,7 +154,7 @@
       "url": "",
       "as_of": "2026-11-28",
       "confidence": "low",
-      "note": "basis=deal；32套含税2.99亿元，折15.57万元/套·月，假设每套8卡"
+      "note": "（沿用上期）basis=deal；32套含税2.99亿元，折15.57万元/套·月，假设每套8卡"
     },
     {
       "region": "CN",
@@ -155,20 +169,6 @@
       "as_of": "2026-11-27",
       "confidence": "medium",
       "note": "（沿用上期）单卡按需价持平。低价为长三角整机包月（周报），高价为单卡包月。3年和5年闭口折合16.78和16.27"
-    },
-    {
-      "region": "CN",
-      "gpu": "H200 141G",
-      "gpu_key": "H200",
-      "price": 25.51,
-      "low": 16.74,
-      "high": 26.54,
-      "unit": "CNY/卡·h",
-      "source": "Mysteel",
-      "url": "https://suanli.mysteel.com/a/26112711/FC5610120734F5C1.html",
-      "as_of": "2026-11-27",
-      "confidence": "medium",
-      "note": "（沿用上期）沿用上期的整机长租口径：青海128台5年14.9万/台·月，按8卡、每月730小时折算。主流区间14万–15.5万。低价16.74是Mysteel整机包月指数（其他区域，周报），与长租报价差距大，原因未说明"
     },
     {
       "region": "CN",
@@ -272,17 +272,101 @@
   "purchase": [
     {
       "region": "CN",
-      "item": "深圳华强北 B300 8卡整机",
-      "gpu": "B300",
+      "item": "H200 8卡整机（原装进口）",
+      "gpu": "H200",
       "cards": 8,
-      "price": 3000000,
-      "unit": "USD",
-      "channel": "灰色市场",
-      "source": "华盛顿邮报",
+      "price": 7450000,
+      "unit": "CNY",
+      "channel": "现货挂牌价（非成交）",
+      "source": "Mysteel",
       "url": "",
-      "as_of": "2026-11-25",
+      "as_of": "2026-11-24",
+      "confidence": "medium",
+      "note": "合规程度四档之一：原装进口；挂牌价，非成交价；对华发运已于11/17停止"
+    },
+    {
+      "region": "CN",
+      "item": "H200 8卡整机（进口组装）",
+      "gpu": "H200",
+      "cards": 8,
+      "price": 7300000,
+      "unit": "CNY",
+      "channel": "现货挂牌价（非成交）",
+      "source": "Mysteel",
+      "url": "",
+      "as_of": "2026-11-24",
+      "confidence": "medium",
+      "note": "进口组装档；挂牌价，非成交价"
+    },
+    {
+      "region": "CN",
+      "item": "H200 8卡整机（戴尔 XE9680）",
+      "gpu": "H200",
+      "cards": 8,
+      "price": 7190000,
+      "unit": "CNY",
+      "channel": "现货挂牌价（非成交）",
+      "source": "Mysteel",
+      "url": "",
+      "as_of": "2026-11-24",
+      "confidence": "medium",
+      "note": "戴尔 XE9680 档；挂牌价，非成交价"
+    },
+    {
+      "region": "CN",
+      "item": "H200 8卡整机（二手）",
+      "gpu": "H200",
+      "cards": 8,
+      "price": 6800000,
+      "unit": "CNY",
+      "channel": "现货挂牌价（非成交）",
+      "source": "Mysteel",
+      "url": "",
+      "as_of": "2026-11-24",
+      "confidence": "medium",
+      "note": "二手档；挂牌价，非成交价"
+    },
+    {
+      "region": "CN",
+      "item": "H100 整机（深圳华硕）",
+      "gpu": "H100",
+      "cards": 0,
+      "price": 4100000,
+      "unit": "CNY",
+      "channel": "渠道价（含税）",
+      "source": "笔记未注明具体来源",
+      "url": "",
+      "as_of": "2026-11-27",
+      "confidence": "medium",
+      "note": "含税，上期为415万元/台；笔记未写明每台卡数"
+    },
+    {
+      "region": "CN",
+      "item": "B300 整机（灰色市场）",
+      "gpu": "B300",
+      "cards": 0,
+      "price": 21900000,
+      "unit": "CNY",
+      "channel": "灰色市场报价",
+      "source": "笔记未注明具体来源",
+      "url": "",
+      "as_of": "",
       "confidence": "low",
-      "note": "调查报价300万–340万美元（约2012万–2281万元），为美国最低挂牌价5.7–6.5倍；仅报价未成交，芯片真伪无法核实；与《财经》约2000万元一致；违反出口管制"
+      "note": "报价区间2190万–2300万元/台以上，仅报价且违反美国出口管制；原文“2190万、128台不分拆”看不出是单台价还是总价，按单台处理"
+    },
+    {
+      "region": "CN",
+      "item": "昇腾 910C 560T 单机",
+      "gpu": "910C",
+      "cards": 0,
+      "price": 2000000,
+      "unit": "CNY",
+      "channel": "渠道价",
+      "source": "笔记未注明具体来源",
+      "url": "",
+      "as_of": "",
+      "confidence": "medium",
+      "note": "较11/17上涨5.3%；每台卡数未披露，cards填0"
     },
     {
       "region": "CN",
@@ -341,20 +425,6 @@
       "note": "9万–12万元/卡，9月数据"
     },
     {
-      "region": "CN",
-      "item": "昇腾910C 板卡",
-      "gpu": "910C",
-      "cards": 1,
-      "price": 110000,
-      "unit": "CNY",
-      "channel": "渠道价",
-      "source": "路透",
-      "url": "",
-      "as_of": "2026-09-10",
-      "confidence": "medium",
-      "note": "11万元以上"
-    },
-    {
       "region": "Global",
       "item": "GB200 NVL72 整柜",
       "gpu": "GB200",
@@ -367,48 +437,6 @@
       "as_of": "",
       "confidence": "medium",
       "note": "报价280万–360万美元"
-    },
-    {
-      "region": "CN",
-      "item": "H200 8卡整机（深圳戴尔拆新机）",
-      "gpu": "H200",
-      "cards": 8,
-      "price": 6800000,
-      "unit": "CNY",
-      "channel": "渠道价（含税）",
-      "source": "Mysteel",
-      "url": "https://suanli.mysteel.com/a/26112614/442BFAA1E815320A.html",
-      "as_of": "2026-11-26",
-      "confidence": "medium",
-      "note": "停供状态下现货溢价仍有支撑"
-    },
-    {
-      "region": "CN",
-      "item": "H200服务器（转运市场）",
-      "gpu": "H200",
-      "cards": 8,
-      "price": 7000000,
-      "unit": "CNY",
-      "channel": "灰色/转运市场",
-      "source": "21世纪经济报道（转引《财经》）",
-      "url": "https://www.21jingji.com/article/20261127/herald/8ada53a46a2fba7e521f0ef746683ba4.html",
-      "as_of": "2026-11-27",
-      "confidence": "medium",
-      "note": "原文是10月后超过700万、溢价超过80%；4月约360万"
-    },
-    {
-      "region": "CN",
-      "item": "H100 SXM 8卡整机",
-      "gpu": "H100",
-      "cards": 8,
-      "price": 4150000,
-      "unit": "CNY",
-      "channel": "深圳现货",
-      "source": "Mysteel（沿用上期）",
-      "url": "https://suanli.mysteel.com/",
-      "as_of": "2026-11-18",
-      "confidence": "medium",
-      "note": "沿用上期"
     },
     {
       "region": "CN",
@@ -580,6 +608,38 @@
     }
   ],
   "contracts": [
+    {
+      "region": "CN",
+      "gpu_key": "H200",
+      "term": "5y",
+      "price": 25.77,
+      "low": 25.51,
+      "high": 26.03,
+      "unit": "CNY/卡·h",
+      "channel": "market",
+      "basis": "deal",
+      "method": "取新疆15.2万、青海14.9万元/台·月两笔5年长约均值，按每台8卡、每月730小时折算：均值÷(8×730)≈25.77；区间为两笔各自折算值",
+      "source": "Mysteel",
+      "url": "",
+      "as_of": "2026-11-27",
+      "confidence": "medium"
+    },
+    {
+      "region": "CN",
+      "gpu_key": "H200",
+      "term": "1y",
+      "price": 20.55,
+      "low": 20.55,
+      "high": 20.55,
+      "unit": "CNY/卡·h",
+      "channel": "market",
+      "basis": "published",
+      "method": "沿用8月数据，已低于当前5年价",
+      "source": "Mysteel",
+      "url": "",
+      "as_of": "",
+      "confidence": "low"
+    },
     {
       "region": "CN",
       "gpu_key": "other",
@@ -1047,22 +1107,6 @@
     {
       "region": "CN",
       "gpu_key": "H200",
-      "term": "1y",
-      "price": 20.5,
-      "low": 20.5,
-      "high": 20.5,
-      "unit": "CNY/卡·h",
-      "channel": "market",
-      "basis": "published",
-      "method": "沿用上期：1–2年短签12万/台·月以上 ÷ 8 ÷ 730",
-      "source": "SMM",
-      "url": "https://news.metal.com/newscontent/104058703",
-      "as_of": "2026-08-13",
-      "confidence": "medium"
-    },
-    {
-      "region": "CN",
-      "gpu_key": "H200",
       "term": "3y",
       "price": 26.03,
       "low": 24.49,
@@ -1075,22 +1119,6 @@
       "url": "https://suanli.mysteel.com/a/26112711/FC5610120734F5C1.html",
       "as_of": "2026-11-27",
       "confidence": "medium"
-    },
-    {
-      "region": "CN",
-      "gpu_key": "H200",
-      "term": "5y",
-      "price": 25.51,
-      "low": 23.97,
-      "high": 26.54,
-      "unit": "CNY/卡·h",
-      "channel": "market",
-      "basis": "published",
-      "method": "青海128台5年14.9万/台·月，主流区间14万–15.5万，均 ÷ 8 ÷ 730",
-      "source": "Mysteel",
-      "url": "https://suanli.mysteel.com/a/26112711/FC5610120734F5C1.html",
-      "as_of": "2026-11-27",
-      "confidence": "high"
     },
     {
       "region": "CN",
@@ -1225,92 +1253,113 @@
     {
       "date": "2026-11-19",
       "jurisdiction": "US",
-      "title": "美国 BIS 远程访问规则生效",
-      "summary": "通过中间方间接提供算力也纳入管辖；正式撤销 AI Diffusion Rule，并撤销 2024 年 10 月给数据中心的 VEU 授权。",
-      "impact": "据 CNBC，芯片卖家要求 neocloud 不得有任何中国租户；据 The Next Web，新规生效后有数千张 B300 在美国挂牌出售，美国 B300 供给增加、价格承压。",
+      "title": "BIS 新规：海外机房向中资提供算力需许可",
+      "summary": "据 Sidley 解读，规则不覆盖美国境内机房；海外机房向中资提供的算力合计超过 1200 万 TPP 需许可，已在服务的机房有 90 天宽限期（约至 2027-02-17）；向东南亚四国和巴西转移先进 GPU 也需许可。",
+      "impact": "海外远程算力对华供给收紧，东南亚转运渠道受限，美国境内及国内算力稀缺溢价可能上升。",
       "direction": "tighten",
-      "source": "BIS；CNBC；The Next Web",
+      "source": "Sidley 解读（笔记未给出链接）",
       "url": ""
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-11-23",
       "jurisdiction": "US",
-      "title": "国会就英伟达对华问题问询与听证",
-      "summary": "黄仁勋 12/1 接受众议院闭门问询，12/2 英伟达总法律顾问接受问询，12/3 黄仁勋出席参议院公开听证。",
-      "impact": "可能影响后续对华管制力度，短期为不确定性因素。",
-      "direction": "neutral",
-      "source": "研究笔记",
-      "url": ""
-    },
-    {
-      "date": "",
-      "jurisdiction": "Other",
-      "title": "荷兰公开反对 MATCH Act",
-      "summary": "MATCH Act 要求盟友在 150 天内对齐对华管制，荷兰公开表示反对。",
-      "impact": "盟友对齐管制的推进存在阻力。",
-      "direction": "neutral",
-      "source": "研究笔记",
+      "title": "Megaspeed 等 7 家东南亚实体列入实体清单",
+      "summary": "Megaspeed 等 7 家东南亚实体被列入实体清单。",
+      "impact": "东南亚中间商渠道进一步收窄，对华间接供给减少。",
+      "direction": "tighten",
+      "source": "研究笔记（未给出链接）",
       "url": ""
     },
     {
       "date": "2026-11-26",
-      "jurisdiction": "CN",
-      "title": "国内算力与数据相关政策密集发布",
-      "summary": "11/26–27 发布 4 份文件：广东算力“十五五”规划、商务部等 8 部门服务贸易“十五五”规划、三部门通信网建设方案、国家数据局数据规则征求意见；另有辽宁算力券，补贴最高 30%。",
-      "impact": "利好国内合规算力需求，算力券降低用户实际租用成本。",
-      "direction": "loosen",
-      "source": "研究笔记",
+      "jurisdiction": "US",
+      "title": "英伟达暂停向马来西亚、新加坡、泰国、印尼发运 AI 服务器",
+      "summary": "转引 FT：英伟达暂停向东南亚四国发运 AI 服务器；新规名义上为需许可，实际东南亚进货已停。",
+      "impact": "东南亚供给中断，原定货物可能回流美国，对美国 B300 等租赁价形成下行压力。",
+      "direction": "tighten",
+      "source": "FT（转引）",
+      "url": ""
+    },
+    {
+      "date": "2026-11-17",
+      "jurisdiction": "US",
+      "title": "英伟达宣布停止 H200 对华发运",
+      "summary": "H200 对华发运已停，约 60 万颗 H200 滞留香港，中方未批准大规模进口；12/3 参议院听证会，Mysteel 认为结果将决定国内 H200 高价能否成交。",
+      "impact": "国内 H200 整机挂牌价高企（745 万元/台等），但成交存在不确定性。",
+      "direction": "tighten",
+      "source": "英伟达 / Mysteel",
       "url": ""
     }
   ],
   "routes": [
     {
-      "route": "灰色进口 Blackwell",
-      "status": "closed",
-      "since": "2026-11-25",
-      "note": "违法且已被媒体曝光，华强北报价无成交",
-      "url": ""
-    },
-    {
-      "route": "国内合规卡",
+      "route": "美国机房→中资租户",
       "status": "open",
-      "since": "2026-11-28",
-      "note": "本期新增通道，状态开放",
+      "since": "2026-11-19",
+      "note": "BIS 新规不覆盖美国境内机房，但风险高",
       "url": ""
     },
     {
-      "route": "经中间方向中国租户提供远程算力",
-      "status": "closed",
+      "route": "海外机房→中资租户",
+      "status": "license",
       "since": "2026-11-19",
-      "note": "BIS 新规将间接提供算力纳入管辖",
+      "note": "合计超 1200 万 TPP 需许可，宽限期约至 2027-02-17",
+      "url": ""
+    },
+    {
+      "route": "第三方转租给中资",
+      "status": "license",
+      "since": "2026-11-19",
+      "note": "经中间方转租需许可",
+      "url": ""
+    },
+    {
+      "route": "先进 GPU 转移至东南亚四国",
+      "status": "closed",
+      "since": "2026-11-26",
+      "note": "名义需许可，英伟达已暂停发运，实际停运",
+      "url": ""
+    },
+    {
+      "route": "先进 GPU 转移至巴西",
+      "status": "license",
+      "since": "2026-11-19",
+      "note": "BIS 新规要求许可",
+      "url": ""
+    },
+    {
+      "route": "H200 对华直接发运",
+      "status": "closed",
+      "since": "2026-11-17",
+      "note": "英伟达宣布停运，约 60 万颗滞留香港",
       "url": ""
     }
   ],
   "opportunities": [
     {
       "title": "美国 H200 整机出租",
-      "detail": "按 3.75 万美元/卡进货，用 Ornn 成交价约 7.6 个月回本，按挂牌中位约 10.3 个月，按 3 年长约约 17.2 个月。进货价来源可信度低。",
-      "basis": "Ornn H200 成交价 6.78 美元/卡·小时；SAVRN 挂牌中位 5.00"
+      "detail": "按 Ornn 成交价约 7–9 个月毛回本，按挂牌中位约 10–13 个月（100% 利用率，未扣电费、机房和运维）。",
+      "basis": "Ornn H200 成交价 7.13 美元/卡·时，较上期 +5.16%，月涨 24.9%"
     },
     {
-      "title": "美国 B300 趁放量压价进货",
-      "detail": "按 52.26 万美元/台计，用 Ornn 成交价约 8.2 个月回本，按 3 年长约中位 5.58 约 16.0 个月。但近 1 个月租金已跌 16.4%。",
-      "basis": "Ornn B300 10.87 美元/卡·小时；新规后数千张 B300 在美挂牌（The Next Web）"
+      "title": "锁 1 年长约再转租 B200/H200",
+      "detail": "B200 和 H200 保本利用率约 44%，安全边际最大；H100 和 GB300 约 85%，价差太薄不宜。",
+      "basis": "Ornn B200 9.53、H200 7.13 美元/卡·时；SAVRN 地板价 B200 4.23、H200 2.29"
     },
     {
-      "title": "锁 1 年长约再转租",
-      "detail": "保本利用率：B200 46.6%、H200 47.1%、B300 50–60%、H100 61.6%、GB300 75%，B200/H200 最具安全边际。",
-      "basis": "美国租赁代表价与长约价"
+      "title": "美国 B300 出租需谨慎",
+      "detail": "按成交价约 8.3 个月毛回本，但月跌 17%，东南亚停运后货源可能回流美国压价。",
+      "basis": "Ornn B300 成交价 10.79 美元/卡·时（较上期 −0.74%，月跌 17%）；英伟达 11/26 暂停东南亚发运"
     },
     {
       "title": "国内 H200/H100 宜转租不宜买整机",
-      "detail": "国内 H200 买整机回本约 45.6 个月；H100 签 3 年闭口，毛租金只覆盖买价的 85%。",
-      "basis": "中国租赁价（Mysteel，11/27 口径）"
+      "detail": "H200 毛回本约 45–50 个月；H100 签 3 年闭口只能收回买价的 86%。12/3 参议院听证会结果影响 H200 高价能否成交。",
+      "basis": "H200 长约折合 25.77 元/卡·时；H200 整机挂牌 680万–745万元/台（Mysteel 11/24）；H100 深圳整机 410 万元/台（11/27）"
     },
     {
-      "title": "国产卡 910C",
-      "detail": "只算卡价约 16 个月回本；华强北 B300 价差违反出口管制且已被曝光，不作为可操作机会。",
-      "basis": "昇腾 910C 板卡 11 万元以上（路透 9/10）"
+      "title": "国产昇腾 910C 整机出租",
+      "detail": "约 37 个月毛回本（100% 利用率，未扣运营成本）。",
+      "basis": "昇腾 910C 560T 单机 200 万元/台，较 11/17 涨 5.3%"
     }
   ]
 }
