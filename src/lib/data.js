@@ -15,11 +15,47 @@ const median = (a) => {
   return n ? (n % 2 ? v[(n - 1) / 2] : (v[n / 2 - 1] + v[n / 2]) / 2) : null;
 };
 
+const FAM = [[/ornn/i, "Ornn"], [/gpurentalprices/i, "gpurentalprices"], [/savrn/i, "SAVRN"], [/compute\s*census/i, "Compute Census"], [/semianalysis|shattered/i, "SemiAnalysis"], [/mysteel|我的钢铁/i, "Mysteel"]];
+export const famOf = (s) => (FAM.find(([re]) => re.test(s || "")) || [])[1] || null;
+
+/* ---------- K 线 ----------
+   每天只存一次快照，所以：开盘 = 上一周期收盘（第一根取周期内第一个点），收盘 = 周期内最后一个点，
+   最高 / 最低 = 开盘与周期内所有点的极值。周期之间没有数据的留空。 */
+export const GRAN = { d: { label: "日", n: 30 }, w: { label: "周", n: 26 }, m: { label: "月", n: 12 } };
+const pad = (n) => String(n).padStart(2, "0");
+const ymd = (d) => `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}`;
+function bucketOf(date, g) {
+  if (g === "m") return date.slice(0, 7);
+  if (g === "d") return date;
+  const d = new Date(date + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return ymd(d);
+}
+function nextBucket(b, g) {
+  if (g === "m") { const [y, m] = b.split("-").map(Number); return m === 12 ? `${y + 1}-01` : `${y}-${pad(m + 1)}`; }
+  const d = new Date(b + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + (g === "w" ? 7 : 1)); return ymd(d);
+}
+export function candles(pts, g, end) {
+  if (!pts.length) return [];
+  const groups = new Map();
+  for (const p of pts) { const b = bucketOf(p.date, g); if (!groups.has(b)) groups.set(b, []); groups.get(b).push(p); }
+  const last = bucketOf(end && end > pts[pts.length - 1].date ? end : pts[pts.length - 1].date, g);
+  const out = []; let prev = null;
+  for (let b = bucketOf(pts[0].date, g); b <= last; b = nextBucket(b, g)) {
+    const ps = groups.get(b);
+    if (!ps) { out.push({ b, empty: true }); continue; }
+    const vs = ps.map((p) => p.v), o = prev ?? vs[0], c = vs[vs.length - 1];
+    out.push({ b, o, c, h: Math.max(o, ...vs), l: Math.min(o, ...vs), n: ps.length, pts: ps, chg: prev ? c / prev - 1 : null });
+    prev = c;
+  }
+  return out.slice(-GRAN[g].n);
+}
+
 export async function loadAll() {
   const get = (u) => fetch(u, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const [D, BF, idx, CI] = await Promise.all([get("/data/latest.json"), get("/data/backfill.json"), get("/data/history/index.json"), get("/data/cost_inputs.json")]);
   const days = Array.isArray(idx) ? idx.slice(-120) : [];
-  const HIST = (await Promise.all(days.map((d) => get(`/data/history/${d}.json`)))).filter(Boolean);
+  const HIST = (await Promise.all(days.map((d) => get(`/data/history/${d}.json`).then((h) => h && { ...h, _day: d })))).filter(Boolean);
+  const today = String(D?.updated_at || "").slice(0, 10);
+  if (D && today && !HIST.some((h) => h._day === today)) HIST.push({ ...D, _day: today });
   return { ...makeModel(D, BF, HIST), CI: CI || {} };
 }
 
@@ -44,7 +80,27 @@ export function makeModel(D, BF, HIST) {
     return ss.filter((s) => s.points.length);
   }
 
-  return { D, BF, HIST, FX, toUSD, rentBy, contractBy, seriesFor };
+  /* 单行价格序列：每日存档 + 同一来源的回填点。只取与当前代表价同一来源的数据，避免不同口径混在一根 K 线里 */
+  function pricePoints(region, key, inUSD = true) {
+    const cur = rentBy(region, key);
+    if (!cur) return { pts: [], fam: null };
+    const fam = famOf(cur.source), by = new Map();
+    const conv = (v, unit, fx) => (inUSD && String(unit || "").startsWith("CNY") ? (fx ? v / fx : null) : v);
+    if (region === "US" && fam)
+      for (const sr of BF?.series || []) {
+        if (sr.gpu !== key || famOf(sr.source) !== fam) continue;
+        for (const p of sr.points) by.set(p.date, { date: p.date, v: p.value, src: p.source, derived: p.derived, bf: true });
+      }
+    for (const h of HIST) {
+      const r = h.rental?.find((x) => x.region === region && (x.gpu_key || keyOf(x.gpu)) === key);
+      if (!r || r.price == null || (fam && famOf(r.source) !== fam)) continue;
+      const v = conv(r.price, r.unit, h.fx_usdcny || FX);
+      if (v != null) by.set(h._day, { date: h._day, v, src: r.source, asof: r.as_of });
+    }
+    return { pts: [...by.values()].sort((a, b) => a.date.localeCompare(b.date)), fam, unit: inUSD ? "USD" : cur.unit };
+  }
+
+  return { D, BF, HIST, FX, toUSD, rentBy, contractBy, seriesFor, pricePoints };
 }
 
 /* ---------- 置信度 ----------

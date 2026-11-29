@@ -1,8 +1,9 @@
+import { KLine } from "@/components/KLine";
 import { Route, ScrollText, Newspaper, Lightbulb, CircleCheck, CircleAlert, CircleX } from "lucide-react";
 import { Card, CardHeader } from "@/components/ui/card";
 import { RegionBadge, Badge } from "@/components/ui/badge";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
-import { REGION, TERM, BASIS } from "@/lib/data";
+import { REGION, TERM, BASIS, keyOf } from "@/lib/data";
 import { f2, usd, cn } from "@/lib/utils";
 
 const ROUTE = {
@@ -101,10 +102,10 @@ export function Details({ M }) {
           </Table>
         </TabsContent>
         <TabsContent value="rent">
-          <Table min={980} head={<><Th>地区</Th><Th>型号</Th><Th r>代表价</Th><Th r>地板</Th><Th r>最高</Th><Th>说明</Th><Th>来源 · 日期</Th></>}>
+          <Table min={980} head={<><Th>地区</Th><Th>型号</Th><Th r>代表价</Th><Th>日 K（本币）</Th><Th r>地板</Th><Th r>最高</Th><Th>说明</Th><Th>来源 · 日期</Th></>}>
             {D.rental.map((r, i) => { const s = r.unit.startsWith("CNY") ? "¥" : "$"; return (
               <tr key={i}><Td><RegionBadge region={r.region} label={REGION[r.region]} /></Td><Td className="font-medium whitespace-nowrap">{r.gpu}</Td>
-                <Td r>{s}{f2(r.price)}</Td><Td r>{s}{f2(r.low)}</Td><Td r>{s}{f2(r.high)}</Td><Td className="min-w-[300px] text-ink-2">{r.note}</Td><Td className="whitespace-nowrap"><Src x={r} /> · {r.as_of}</Td></tr>); })}
+                <Td r>{s}{f2(r.price)}</Td><Td>{keyOf(r.gpu_key || r.gpu) ? <KLine M={M} region={r.region} gpu={keyOf(r.gpu_key || r.gpu)} g="d" redUp inUSD={false} /> : <span className="text-[11px] text-muted">—</span>}</Td><Td r>{s}{f2(r.low)}</Td><Td r>{s}{f2(r.high)}</Td><Td className="min-w-[300px] text-ink-2">{r.note}</Td><Td className="whitespace-nowrap"><Src x={r} /> · {r.as_of}</Td></tr>); })}
           </Table>
         </TabsContent>
         <TabsContent value="opp">

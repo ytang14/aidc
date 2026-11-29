@@ -4,7 +4,9 @@ import { Card, CardHeader } from "@/components/ui/card";
 import { RegionBadge } from "@/components/ui/badge";
 import { Tip } from "@/components/ui/tooltip";
 import { BasisMark, RangeBar, ConfidenceLegend } from "@/components/Confidence";
-import { ltaGrid, TERMS, TERM, REGION, BASIS, CONF, holdingCost, COST_DEFAULTS } from "@/lib/data";
+import { KLine } from "@/components/KLine";
+import { Segmented } from "@/components/ui/segmented";
+import { GRAN, ltaGrid, TERMS, TERM, REGION, BASIS, CONF, holdingCost, COST_DEFAULTS } from "@/lib/data";
 import { f2, usd } from "@/lib/utils";
 
 function Cell({ v, t, spot, region, gpu, FX }) {
@@ -108,6 +110,8 @@ function CostCell({ hc, tier, spot, region, gpu, FX, a, sofr, first, M }) {
 export function LtaMatrix({ M }) {
   const { keys, res } = useMemo(() => ltaGrid(M), [M]);
   const [a, setA] = useState(COST_DEFAULTS);
+  const [gran, setGran] = useState("d");
+  const [redUp, setRedUp] = useState(true);
   const set = (k) => (v) => setA((x) => ({ ...x, [k]: v }));
   const sofr = M.D.sofr ?? 4;
   const hs = (M.D.contracts || []).filter((c) => c.channel === "hyperscaler");
@@ -115,7 +119,12 @@ export function LtaMatrix({ M }) {
   return (
     <Card>
       <CardHeader icon={Layers} title="现货 vs 长协（LTA）"
-        desc="USD / GPU·小时，人民币按中间价折算。颜色表示置信度，区间条表示区间宽度。悬停看来源和推导。小字百分比为相对现货的折扣。" />
+        desc="USD / GPU·小时，人民币按中间价折算。颜色表示置信度，区间条表示区间宽度。悬停看来源和推导。小字百分比为相对现货的折扣。走势列为现货价 K 线，悬停看每根的开高低收。"
+        right={<div className="flex flex-wrap items-center gap-2">
+          <span className="text-xs text-muted">K 线</span>
+          <Segmented label="K 线周期" value={gran} onChange={setGran} options={Object.entries(GRAN).map(([value, x]) => ({ value, label: x.label }))} />
+          <Segmented label="涨跌颜色" value={redUp ? "r" : "g"} onChange={(v) => setRedUp(v === "r")} options={[{ value: "r", label: "红涨绿跌" }, { value: "g", label: "绿涨红跌" }]} />
+        </div>} />
       <ConfidenceLegend className="mb-3 rounded-lg bg-panel-2 px-3 py-2.5" />
       <div className="mb-4 rounded-lg border border-line px-3 py-2.5">
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -147,11 +156,12 @@ export function LtaMatrix({ M }) {
         </p>
       </div>
       <div className="-mx-5 overflow-x-auto px-5">
-        <table className="w-full min-w-[900px] border-collapse text-sm">
+        <table className="w-full min-w-[1060px] border-collapse text-sm">
           <thead>
             <tr className="border-b border-line text-[11px] font-medium text-muted">
               <th className="px-3 py-2 text-left font-medium">型号</th>
               <th className="px-3 py-2 text-left font-medium">地区</th>
+              <th className="px-3 py-2 text-left font-medium">现货走势 · {GRAN[gran].label}</th>
               {TERMS.map((t) => <th key={t} className="px-3 py-2 text-right font-medium">{t === "spot" ? "现货" : `${TERM[t]} LTA`}</th>)}
               <th className="border-l border-line bg-panel-2/60 px-3 py-2 text-right font-medium text-ink-2">新购全成本</th>
               <th className="bg-panel-2/60 px-3 py-2 text-right font-medium text-ink-2">存量成本</th>
@@ -167,6 +177,7 @@ export function LtaMatrix({ M }) {
                   <tr key={key + region} className={i === 0 ? "border-t border-line" : ""}>
                     <td className="px-3 py-2.5 align-top font-semibold">{i === 0 ? key : ""}</td>
                     <td className="px-3 py-2.5 align-top"><RegionBadge region={region} label={REGION[region]} /></td>
+                    <td className="px-3 py-2.5 align-top"><KLine M={M} region={region} gpu={key} g={gran} redUp={redUp} /></td>
                     {TERMS.map((t) => <Cell key={t} v={g[t]} t={t} spot={g.spot?.usd} region={region} gpu={key} FX={M.FX} />)}
                     {(() => { const hc = holdingCost(M, key, region, a); return ["newc", "vint", "cash"].map((t, j) => <CostCell key={t} M={M} hc={hc} tier={t} first={j === 0} spot={g.spot?.usd} region={region} gpu={key} FX={M.FX} a={a} sofr={sofr} />); })()}
                   </tr>
