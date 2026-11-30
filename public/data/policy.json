@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-11-30T12:34:24+00:00",
-  "day": "2026-11-29",
+  "updated_at": "2026-11-30T23:16:04+00:00",
+  "day": "2026-11-30",
   "items": [
+    {
+      "date": "2026-11-30",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "多地酝酿数据中心暂停令（二手来源）",
+      "summary": "二手资讯称：Maui县议会9:0把两年数据中心暂停令草案送规划委员会审议；俄亥俄Sprigg镇规划委员会建议暂停一年并叫停亚马逊100亿美元、1.3GW项目（仅为建议）；得州TCEQ据报自9月至11月中旬冻结数据中心许可。可信度较低。",
+      "impact": "地方暂停令增多，在美建机房的选址与许可不确定性上升。",
+      "direction": "tighten",
+      "source": "Strisker Data Centers Daily Notes",
+      "url": "https://writing.strisker.com/data-centers-daily-notes-november-30-2026/",
+      "id": "us-dc-local-moratoria-1130",
+      "first_seen": "2026-11-30",
+      "last_update": "2026-11-30",
+      "update_note": ""
+    },
+    {
+      "date": "2026-11-25",
+      "jurisdiction": "CN",
+      "topic": "china",
+      "title": "商务部延长镓锗锑对美限制暂停",
+      "summary": "商务部延长暂停对美国出口镓、锗、锑、超硬材料原则上不予许可的规定，禁止出口给美国军事用户的规定仍有效。新截止日未查到。",
+      "impact": "短期缓解美国芯片与机房供应链的关键材料风险。",
+      "direction": "loosen",
+      "source": "Energynews.pro",
+      "url": "https://energynews.pro/en/china-extends-suspension-of-its-gallium-restrictions-targeting-the-united-states",
+      "id": "cn-mofcom-gallium-suspension-extended",
+      "first_seen": "2026-11-30",
+      "last_update": "2026-11-30",
+      "update_note": ""
+    },
+    {
+      "date": "2026-11-24",
+      "jurisdiction": "US",
+      "topic": "congress",
+      "title": "国会排期英伟达闭门会和听证",
+      "summary": "国会排期涉及英伟达的闭门询问和公开听证。民主党明年1月接管参众两院，表示要调查英伟达和商务部长Lutnick。",
+      "impact": "国会调查升温可能推动远程访问等立法，进一步压缩转租空间。",
+      "direction": "tighten",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-investigations/",
+      "id": "us-congress-nvidia-hearings",
+      "first_seen": "2026-11-30",
+      "last_update": "2026-11-30",
+      "update_note": ""
+    },
+    {
+      "date": "2026-11-23",
+      "jurisdiction": "US",
+      "topic": "vendor",
+      "title": "黄仁勋复职，英伟达设出口管制委员会",
+      "summary": "黄仁勋11/12辞职后董事会恢复其CEO职务，称听取美国政府高层意见认为复职无国家安全风险。同时成立“国家安全与出口管制委员会”并招聘首席合规官。",
+      "impact": "英伟达在出口和转租合规上预计更收紧，租赁方采购审查可能加严。",
+      "direction": "tighten",
+      "source": "英伟达 8-K（SEC）",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+      "id": "nvda-ceo-reinstated-compliance-committee",
+      "first_seen": "2026-11-30",
+      "last_update": "2026-11-30",
+      "update_note": ""
+    },
     {
       "id": "us-bessent-export-policy-unchanged",
       "date": "2026-11-20",
@@ -18,19 +78,34 @@
       "update_note": ""
     },
     {
+      "date": "2026-11-19",
+      "jurisdiction": "US",
+      "topic": "enforcement",
+      "title": "加州总检察长向英伟达发调查传票",
+      "summary": "加州总检察长向英伟达发出调查传票，调查先进芯片或机密信息是否流向中国，以及公司是否误导投资者。",
+      "impact": "州层面执法叠加联邦调查，英伟达对下游转租渠道的合规要求可能进一步加码。",
+      "direction": "tighten",
+      "source": "加州总检察长办公室",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia",
+      "id": "us-ca-ag-nvidia-subpoena",
+      "first_seen": "2026-11-30",
+      "last_update": "2026-11-30",
+      "update_note": ""
+    },
+    {
       "id": "us-bis-remote-access-rule",
       "date": "2026-11-19",
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS 远程访问规则生效（11/16 公布）",
-      "summary": "新增 EAR §744.24：明知境外数据中心向总部在中国等受限国家的企业提供超过 1200 万 TPP 算力（含间接访问和关联数据中心），须申请许可。数据中心不提供客户信息的，推定出口方“知情”。已有业务须在 90 天内取得许可；商业推荐系统用途可豁免；公众意见期 60 天。规则同时收紧了代工厂和封测厂（OSAT）对 3A090.a 推定的反驳路径。",
-      "impact": "堵住境外云租赁绕道，压缩中国企业海外算力获取渠道，推高国内存量算力价格，同时带来合规与 KYC 需求。",
+      "summary": "新规管制芯片用途，境外机房向中国企业提供超门槛算力算境内转让需先获许可；生效前已服务中国企业的机房须在90天内取得（非仅申请）许可，出口商须书面告知买方。条文写“全球任何地点”，是否适用美国境内机房Gibson Dunn列为待澄清问题。",
+      "impact": "已在服务中国客户的境外机房面临90天内拿证压力，美国境内机房适用性尚不明确。",
       "direction": "tighten",
-      "source": "Skadden",
-      "url": "https://www.skadden.com/insights/publications/2026/11/ai-diffusion-2-bis-introduces-new-export-controls",
+      "source": "Gibson Dunn",
+      "url": "https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/",
       "first_seen": "2026-11-24",
-      "last_update": "2026-11-24",
-      "update_note": ""
+      "last_update": "2026-11-30",
+      "update_note": "未找到BIS FAQ或指南；律所解读明确90天须取得许可证、出口商书面告知义务、商业推荐系统豁免需报送信息，美国境内适用性待澄清。"
     },
     {
       "id": "nvda-contract-sublease-restriction",
@@ -38,14 +113,14 @@
       "jurisdiction": "US",
       "topic": "vendor",
       "title": "英伟达合同条款限制向受限企业转租",
-      "summary": "客户把超过 50% 的算力租给受限企业，英伟达将停止供货；合作伙伴的非中国客户占比须不低于 51%，并须注册英伟达的追踪系统。",
-      "impact": "限制经第三方转租的算力流向中国，增加合作伙伴的合规成本。",
+      "summary": "据CNBC援引两名知情人士，芯片经销商告诉neocloud只要有任何算力租给中国公司就买不到英伟达GPU，此前口径为超过50%租给中国实体才不卖（未经官方确认）。新规原文门槛为向中国或D:5总部企业提供超过12,000,000 aggregate TPP算力。",
+      "impact": "厂商实际要求严于规则，做中美算力租赁的neocloud一旦有任何中国租户即可能断供。",
       "direction": "tighten",
-      "source": "快科技（新浪财经转载）",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-18/doc-inizcmfi4886810.shtml",
+      "source": "Newsquawk（转述CNBC）",
+      "url": "https://www.newsquawk.com/headlines/chip-sellers-told-neoclouds-they-will-not-be-able-to-buy-nvidia-nvda-chips-if-any-computing-capacity-is-rented-by-chinese-companies-according-to-cnbc-citing-sources",
       "first_seen": "2026-11-24",
-      "last_update": "2026-11-24",
-      "update_note": ""
+      "last_update": "2026-11-30",
+      "update_note": "传闻转租限制从超过50%收紧到零容忍，尚未经官方确认。"
     },
     {
       "id": "nvda-h200-china-shipment-halt",
@@ -68,14 +143,14 @@
       "jurisdiction": "CN",
       "topic": "china",
       "title": "中国商务部表态将反制美方新规",
-      "summary": "中国商务部表示，如美方坚持实施新规，中方将采取反制，具体措施尚未公布。",
-      "impact": "中美博弈存在升级风险，供给的不确定性加大。",
-      "direction": "neutral",
-      "source": "新加坡新闻网",
-      "url": "https://www.xinjiapo.news/news/450543",
+      "summary": "商务部2026年第63号公告对部分整机机器人、关键零部件、相关软件和技术（含机器人操作系统、模型训练技术）实施出口管制，12/29生效，理由为军民两用属性，公告未提美国云算力新规。是否属反制为分析人士推断。",
+      "impact": "对算力租赁无直接影响，但模型训练技术纳入管制可能波及相关跨境技术服务。",
+      "direction": "tighten",
+      "source": "Geopolitechs",
+      "url": "https://www.geopolitechs.org/p/mofcom-announcements-62-and-63-retaliation",
       "first_seen": "2026-11-24",
-      "last_update": "2026-11-24",
-      "update_note": ""
+      "last_update": "2026-11-30",
+      "update_note": "11/30发布机器人出口管制公告，时间紧随反制表态，但是否为反制无法证实。"
     },
     {
       "id": "us-five-country-license-diffusion-repeal",
@@ -98,20 +173,109 @@
       "jurisdiction": "US",
       "topic": "enforcement",
       "title": "美国商务部、司法部声明涉及新加坡 Megaspeed",
-      "summary": "美国商务部、司法部发表声明，涉及新加坡公司 Megaspeed（微博转载，置信度 low）。",
-      "impact": "显示美方加强对新加坡转运和代租渠道的执法。",
+      "summary": "BIS在马来西亚、新加坡、泰国新增7个实体（含MSFusion Sdn.、Swiftdata Pte. Ltd.、Megaspeed (Thailand) Co., Ltd.），11/23生效、11/25刊登联邦公报（91 FR 76148），许可审查政策为推定拒绝，理由是有把先进计算芯片转给未授权用户的重大风险。",
+      "impact": "东南亚转租/转运通道被直接点名封堵，与这些实体有算力或硬件往来的租赁方需立即排查。",
       "direction": "tighten",
-      "source": "微博转载",
-      "url": "https://www.sina.cn/weibo/detail/5366278695161008.html",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
       "first_seen": "2026-11-24",
-      "last_update": "2026-11-24",
-      "update_note": ""
+      "last_update": "2026-11-30",
+      "update_note": "11/23起7家Megaspeed相关企业列入实体清单；另据CBS，英伟达作为证人收到司法部传票，司法部长称无黄仁勋或英伟达违法证据，媒体报道SEC对英伟达做民事调查（SEC拒绝置评）。"
     }
   ],
-  "calendar": [],
+  "calendar": [
+    {
+      "date": "2026-12-01",
+      "title": "五国许可美国总部豁免首次月报截止（推算）",
+      "why": "按“次月首个工作日”推算，使用豁免的美国总部企业须首次报告11月交易。",
+      "source": "Gibson Dunn",
+      "url": "https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "众议院情报、外交、中国特别委员会闭门询问黄仁勋",
+      "why": "可能披露Megaspeed及转租渠道细节，影响后续立法与执法方向。",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-investigations/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "英伟达总法律顾问Tim Teter接受三委员会询问",
+      "why": "涉及英伟达合规与转租条款的法律口径。",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-investigations/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "参议院银行委员会公开听证，黄仁勋出席",
+      "why": "公开听证可能释放出口管制与远程访问政策新信号。",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-investigations/"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "远程访问新规在途货物宽限期结束（推算）",
+      "why": "11/19已在途货物须在30天内完成交易，之后按新规处理。",
+      "source": "Gibson Dunn",
+      "url": "https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "实体清单新增条目在途货物宽限期结束（前后，待核实）",
+      "why": "涉Megaspeed相关实体的在途货物届时须完成交付，二手来源未核实。",
+      "source": "Globalior",
+      "url": "https://www.globalior.com/sanctions-list-changes-november-2026/"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "商务部第63号公告（机器人出口管制）生效",
+      "why": "含模型训练技术的出口管制落地，或为对美反制的一部分。",
+      "source": "Geopolitechs",
+      "url": "https://www.geopolitechs.org/p/mofcom-announcements-62-and-63-retaliation"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "BIS关联方规则暂停期结束",
+      "why": "若不续期，关联方规则恢复将扩大受限主体范围，影响转租对象审查。",
+      "source": "Lexology（律所解读）",
+      "url": "https://www.lexology.com/library/detail.aspx?g=3e4ab41b-2764-479c-bb26-83fb35a786c3"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "中方24%加征关税等多项暂停措施到期（前后，推算）",
+      "why": "与美方关联方规则暂停期同时到期，双方是否续期是1月上旬关键风险点。",
+      "source": "Baker McKenzie",
+      "url": "https://sanctionsnews.bakermckenzie.com/china-suspension-of-24-additional-tariff-on-us-origin-goods-and-related-retaliatory-measures-extended-for-two-months/"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "远程访问新规征求意见截止（BIS-2026-0628）",
+      "why": "业界可借评论推动澄清美国境内机房适用性等问题。",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+    },
+    {
+      "date": "2027-02-17",
+      "title": "已服务中国企业的机房须取得许可证（推算）",
+      "why": "生效后90天须实际拿到许可，仅申请不算，涉华申请通常难以如期获批。",
+      "source": "Gibson Dunn",
+      "url": "https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/"
+    }
+  ],
   "today": {
-    "new": [],
-    "updated": [],
-    "note": "时间线刚建立，先装入 11 月 24 日存档里带链接的条目；下一次刷新开始每天检索新增。"
+    "new": [
+      "nvda-ceo-reinstated-compliance-committee",
+      "us-ca-ag-nvidia-subpoena",
+      "us-congress-nvidia-hearings",
+      "cn-mofcom-gallium-suspension-extended",
+      "us-dc-local-moratoria-1130"
+    ],
+    "updated": [
+      "us-doc-doj-megaspeed-statement",
+      "nvda-contract-sublease-restriction",
+      "us-bis-remote-access-rule",
+      "cn-mofcom-countermeasure-statement"
+    ],
+    "note": ""
   }
 }
