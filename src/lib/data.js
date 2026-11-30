@@ -51,12 +51,12 @@ export function candles(pts, g, end) {
 
 export async function loadAll() {
   const get = (u) => fetch(u, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  const [D, BF, idx, CI] = await Promise.all([get("/data/latest.json"), get("/data/backfill.json"), get("/data/history/index.json"), get("/data/cost_inputs.json")]);
+  const [D, BF, idx, CI, P] = await Promise.all([get("/data/latest.json"), get("/data/backfill.json"), get("/data/history/index.json"), get("/data/cost_inputs.json"), get("/data/policy.json")]);
   const days = Array.isArray(idx) ? idx.slice(-120) : [];
   const HIST = (await Promise.all(days.map((d) => get(`/data/history/${d}.json`).then((h) => h && { ...h, _day: d })))).filter(Boolean);
   const today = String(D?.updated_at || "").slice(0, 10);
   if (D && today && !HIST.some((h) => h._day === today)) HIST.push({ ...D, _day: today });
-  return { ...makeModel(D, BF, HIST), CI: CI || {} };
+  return { ...makeModel(D, BF, HIST), CI: CI || {}, P: P && Array.isArray(P.items) ? P : null };
 }
 
 export function makeModel(D, BF, HIST) {

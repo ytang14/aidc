@@ -4,6 +4,7 @@ import { Card, CardHeader } from "@/components/ui/card";
 import { RegionBadge, Badge } from "@/components/ui/badge";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import { REGION, TERM, BASIS, keyOf } from "@/lib/data";
+import { PolicyRow, policyOf } from "@/components/Policy";
 import { f2, usd, cn } from "@/lib/utils";
 
 const ROUTE = {
@@ -58,12 +59,14 @@ function Table({ head, children, min = 760 }) {
 export function Details({ M }) {
   const { D, FX } = M;
   const C = D.contracts || [];
+  const P = policyOf(M); // 累积的政策时间线；没有这个文件时退回当天的监管列表
+  const REG = P ? P.items : D.regulation;
   return (
     <Card>
       <CardHeader icon={ScrollText} title="明细与来源" desc="每个数字都有来源和日期。" />
       <Tabs defaultValue="reg">
         <TabsList className="mb-4">
-          <TabsTrigger value="reg">监管动态 · {D.regulation.length}</TabsTrigger>
+          <TabsTrigger value="reg">监管动态 · {REG.length}</TabsTrigger>
           <TabsTrigger value="ctr">长协明细 · {C.length}</TabsTrigger>
           <TabsTrigger value="buy">采购价 · {D.purchase.length}</TabsTrigger>
           <TabsTrigger value="rent">租赁价 · {D.rental.length}</TabsTrigger>
@@ -71,17 +74,7 @@ export function Details({ M }) {
         </TabsList>
         <TabsContent value="reg">
           <div className="divide-y divide-line">
-            {[...D.regulation].sort((a, b) => b.date.localeCompare(a.date)).map((r, i) => (
-              <div key={i} className="grid gap-1 py-3 sm:grid-cols-[96px_1fr] sm:gap-4">
-                <div className="num text-xs text-muted">{r.date}</div>
-                <div>
-                  <div className="flex flex-wrap items-center gap-2 font-medium"><RegionBadge region={r.jurisdiction} label={REGION[r.jurisdiction]} />{r.title}
-                    <span className={cn("text-[11px]", r.direction === "tighten" ? "text-bad" : r.direction === "loosen" ? "text-good" : "text-muted")}>{r.direction === "tighten" ? "收紧" : r.direction === "loosen" ? "放松" : "中性"}</span></div>
-                  <p className="mt-1 max-w-[80ch] text-[13px] text-ink-2">{r.summary}</p>
-                  <p className="mt-1 max-w-[80ch] text-[13px] text-ink-2">影响：{r.impact} · <Src x={r} /></p>
-                </div>
-              </div>
-            ))}
+            {[...REG].sort((a, b) => b.date.localeCompare(a.date)).map((r, i) => <PolicyRow key={r.id || i} r={r} P={P} />)}
           </div>
         </TabsContent>
         <TabsContent value="ctr">

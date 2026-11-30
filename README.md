@@ -6,6 +6,7 @@
 
 - 前端：Vite + React + Tailwind CSS v4，组件用 Radix UI 原语（shadcn/ui 同款写法），图标 lucide-react，图表为手写 SVG。
 - 数据：`public/data/latest.json`（当天）、`public/data/history/`（每日存档）、`public/data/backfill.json`（历史走势回填）。
+- 政策时间线：`public/data/policy.json`。`refresh.py` 在主流程之后单独检索一次政策与监管动态，按条目 id 累积（保留 120 天），只收带链接的条目；`today.new` / `today.updated` 标出当天新增和有进展的条目，`calendar` 是接下来有确定日期的事项。这一步出错或主流程超时会被跳过，不影响当天的价格数据。页面顶部的「今日新增」和「监管动态」标签页读这个文件。
 - 刷新：Vercel Cron 每天 22:17 UTC（北京时间约 06:17，Hobby 计划在该小时内任意时刻触发）调用 `api/refresh.js`，它用 `GH_DISPATCH_TOKEN` 触发 GitHub Actions 的 `daily-refresh`，运行 `refresh.py`（Claude + 联网检索 → 结构化 JSON），提交 `public/data/`，Vercel 自动重新构建部署。GitHub 自带定时已停用（延迟、漏跑），也可在 Actions 页手动运行。
 - 访问控制：`middleware.js`（Vercel Routing Middleware）对整站做 Basic Auth，凭据来自 Vercel 环境变量 `DASH_USER` / `DASH_PASS`。页面带 noindex。
 

@@ -7,6 +7,7 @@ import { LtaMatrix } from "@/components/LtaMatrix";
 import { Trend, Spread, TermCurves } from "@/components/Charts";
 import { Payback } from "@/components/Payback";
 import { Routes, Headlines, Details } from "@/components/Details";
+import { WhatsNew } from "@/components/Policy";
 
 function ThemeToggle() {
   const [dark, setDark] = useState(() => document.documentElement.dataset.theme === "dark" ||
@@ -57,6 +58,7 @@ export default function App() {
         {err && <p className="text-bad">数据加载失败：{err}</p>}
         {!M && !err && <p className="text-muted">加载中…</p>}
         {M && <>
+          <WhatsNew M={M} />
           <Kpis M={M} />
           <LtaMatrix M={M} />
           <div className="grid gap-5 lg:grid-cols-2"><Trend M={M} /><Spread M={M} /></div>
