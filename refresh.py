@@ -6,6 +6,8 @@
      购买价、监管动态，产出带来源的研究笔记。
   2. 再调用一次 Claude，用 JSON Schema 结构化输出把笔记整理成 data/latest.json 的格式。
   3. 写入 data/latest.json，并归档到 data/history/YYYY-MM-DD.json，更新 data/history/index.json。
+  4. 政策时间线：单独检索一次政策与监管动态，按条目 id 累积到 data/policy.json，
+     标出当天新增和有进展的条目，并列出接下来的日期。这一步出错不影响前三步的数据。
 
 用法：
   export ANTHROPIC_API_KEY=...        # 或已执行 `ant auth login`
@@ -19,14 +21,21 @@ from __future__ import annotations
 import datetime as dt
 import json
 import pathlib
+import re
 import sys
+import time
 
 import anthropic
 
 ROOT = pathlib.Path(__file__).resolve().parent
 DATA = ROOT / "public" / "data"
 HIST = DATA / "history"
+POLICY = DATA / "policy.json"
 MODEL = "claude-opus-5-5"
+
+POLICY_KEEP_DAYS = 120      # 时间线保留多久
+POLICY_BOOTSTRAP_MIN = 12   # 条目少于这个数时回看 14 天补齐，之后每天只看 3 天
+POLICY_SKIP_AFTER_S = 18 * 60  # 主流程超过这个时长就跳过政策检索，给提交数据留时间
 
 ITEM_PROPS = {
     "source": {"type": "string", "description": "来源名称"},
@@ -216,7 +225,194 @@ def carry_over(data: dict, prev: dict) -> dict:
     return data
 
 
+# ---------- 政策时间线 ----------
+POLICY_TOPICS = ["export-control", "enforcement", "congress", "vendor", "china", "third-country", "datacenter", "other"]
+
+POLICY_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["items", "calendar"],
+    "properties": {
+        "items": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False,
+            "required": ["id", "date", "jurisdiction", "topic", "title", "summary", "impact", "direction", "source", "url", "update_note"],
+            "properties": {
+                "id": {"type": "string", "description": "同一事件沿用已有条目的 id；新事件自拟：小写英文、数字和连字符"},
+                "date": {"type": "string", "description": "事件发生日期 YYYY-MM-DD"},
+                "jurisdiction": {"type": "string", "enum": ["US", "CN", "Other"]},
+                "topic": {"type": "string", "enum": POLICY_TOPICS},
+                "title": {"type": "string", "description": "不超过 30 字"},
+                "summary": {"type": "string", "description": "发生了什么，写清规则原文的口径，两句以内"},
+                "impact": {"type": "string", "description": "对算力租赁、转租通道或在美国建机房的影响，一句话"},
+                "direction": {"type": "string", "enum": ["tighten", "loosen", "neutral"]},
+                "source": {"type": "string"}, "url": {"type": "string"},
+                "update_note": {"type": "string", "description": "已有条目今天的新进展，一句话；新事件填空字符串"}}}},
+        "calendar": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False,
+            "required": ["date", "title", "why", "source", "url"],
+            "properties": {"date": {"type": "string", "description": "YYYY-MM-DD"},
+                           "title": {"type": "string"},
+                           "why": {"type": "string", "description": "为什么值得盯，一句话"},
+                           "source": {"type": "string"}, "url": {"type": "string"}}}},
+    },
+}
+
+POLICY_PROMPT = """今天是 {today}。你在为一个算力行情看板维护「政策与监管时间线」。读者在做中美之间的算力租赁，并在研究在美国建 AI 机房。
+请用 web_search / web_fetch 检索过去 {days} 天的新动态，以及未来 60 天内有确定日期的事项。范围：
+
+1. 美国：BIS 规则、FAQ、许可政策与远程访问（IaaS）规定，实体清单变动，商务部和司法部的执法与表态，
+   国会法案与听证（芯片出口、云算力、数据中心）。
+2. 厂商：英伟达、AMD 等的发运政策、合同条款、对 neocloud 和转租的合规要求。
+3. 中国：商务部、海关、网信办、工信部、发改委关于芯片进口、国产替代、算力与数据中心的政策和反制措施。
+4. 第三地：荷兰、日本、韩国、台湾、东南亚、中东、巴西的出口与转运规定。
+5. 美国机房建设：并网与电力（FERC、各州公用事业委员会）、州和地方的许可、税收优惠或暂停令、涉及外资的审查。
+
+要求：
+- 每条必须有可打开的 URL 和日期。一手来源优先（federalregister.gov、bis.gov、congress.gov、政府官网、
+  公司公告和财报电话会），其次是律所解读和主流媒体。找不到链接的不要写。
+- 分清「规则原文怎么写」和「市场上实际怎么执行」；传闻要写明是传闻。
+- 下面是时间线里已有的条目。同一事件有新进展时，写明是哪一条（给出它的 id）的进展；没有新进展的旧条目不要重复。
+- 另列「接下来的日期」：听证、规则生效日、宽限期截止、征求意见截止、已排期的表决。已知的日期仍然有效就保留。
+- 当天确实没有新动态就直说，不要凑数。
+
+已有条目（id | 日期 | 标题）：
+{known}
+
+已知的日期（日期 | 标题）：
+{calendar}
+"""
+
+POLICY_STRUCTURE_PROMPT = """把下面的政策研究笔记整理成 JSON。
+items：每条一个事件。与已有条目是同一事件的，id 必须用已有 id，并在 update_note 写今天的新进展；
+新事件自拟 id（小写英文、数字和连字符，如 us-bis-remote-access-rule），update_note 填空字符串。
+笔记里没有 URL 的条目不要输出，不要补写笔记里没有的事实。
+calendar：未来有确定日期的事项，日期写成 YYYY-MM-DD，同样必须有 URL。文字用中文。
+
+已有条目（id | 日期 | 标题）：
+{known}
+
+研究笔记：
+{notes}
+"""
+
+_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+_ITEM_FIELDS = ("date", "jurisdiction", "topic", "title", "summary", "impact", "direction", "source", "url")
+
+
+def _slug(s: str) -> str:
+    return re.sub(r"-{2,}", "-", re.sub(r"[^a-z0-9-]+", "-", (s or "").lower())).strip("-")[:80]
+
+
+def _https(u: str) -> bool:
+    return isinstance(u, str) and u.startswith("https://")
+
+
+def research_policy(client: anthropic.Anthropic, today: str, days: int, known: str, calendar: str) -> str:
+    messages = [{"role": "user", "content": POLICY_PROMPT.format(
+        today=today, days=days, known=known or "（无）", calendar=calendar or "（无）")}]
+    tools = [
+        {"type": "web_search_20260209", "name": "web_search", "max_uses": 12},
+        {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 10},
+    ]
+    for _ in range(4):  # pause_turn 续跑上限
+        with client.messages.stream(
+            model=MODEL, max_tokens=32000, messages=messages, tools=tools,
+            output_config={"effort": "high"},
+        ) as stream:
+            resp = stream.get_final_message()
+        if resp.stop_reason == "pause_turn":
+            messages = [messages[0], {"role": "assistant", "content": resp.content}]
+            continue
+        if resp.stop_reason == "refusal":
+            raise RuntimeError("policy research refused")
+        return "\n".join(b.text for b in resp.content if b.type == "text")
+    raise RuntimeError("policy research did not finish")
+
+
+def structure_policy(client: anthropic.Anthropic, notes: str, known: str) -> dict:
+    with client.messages.stream(
+        model=MODEL, max_tokens=32000,
+        output_config={"effort": "low", "format": {"type": "json_schema", "schema": POLICY_SCHEMA}},
+        messages=[{"role": "user", "content": POLICY_STRUCTURE_PROMPT.format(known=known or "（无）", notes=notes)}],
+    ) as stream:
+        resp = stream.get_final_message()
+    if resp.stop_reason == "refusal":
+        raise RuntimeError("policy structure refused")
+    return json.loads(next(b.text for b in resp.content if b.type == "text"))
+
+
+def merge_policy(prev: dict, out: dict, day: str, now: str) -> dict:
+    """把当天整理出的条目并进时间线。纯函数：新事件记 first_seen，旧事件只在有新进展时更新。"""
+    items = {it["id"]: dict(it) for it in prev.get("items", []) if it.get("id")}
+    new_ids: list[str] = []
+    upd_ids: list[str] = []
+    for it in out.get("items", []):
+        iid = _slug(it.get("id", ""))
+        if not iid or not _https(it.get("url", "")) or not _DATE.match(it.get("date", "")) or not it.get("title"):
+            continue  # 没有链接、日期或标题的不收
+        if iid in items:
+            note = (it.get("update_note") or "").strip()
+            if not note or iid in new_ids:
+                continue
+            old = items[iid]
+            for k in ("summary", "impact", "direction", "source", "url"):
+                if it.get(k):
+                    old[k] = it[k]
+            old["last_update"], old["update_note"] = day, note
+            if iid not in upd_ids:
+                upd_ids.append(iid)
+        else:
+            rec = {k: it.get(k, "") for k in _ITEM_FIELDS}
+            rec.update(id=iid, first_seen=day, last_update=day, update_note="")
+            items[iid] = rec
+            new_ids.append(iid)
+    cutoff = (dt.date.fromisoformat(day) - dt.timedelta(days=POLICY_KEEP_DAYS)).isoformat()
+    kept = [it for it in items.values() if max(it.get("date", ""), it.get("last_update", "")) >= cutoff]
+    kept.sort(key=lambda it: (it.get("date", ""), it.get("first_seen", ""), it["id"]), reverse=True)
+    live = {it["id"] for it in kept}
+
+    def clean(rows: list) -> list:
+        seen, res = set(), []
+        for c in rows:
+            d, key = c.get("date", ""), (c.get("date", ""), c.get("url", ""))
+            if _DATE.match(d) and d >= day and _https(c.get("url", "")) and c.get("title") and key not in seen:
+                seen.add(key)
+                res.append({k: c.get(k, "") for k in ("date", "title", "why", "source", "url")})
+        return sorted(res, key=lambda c: (c["date"], c["title"]))
+
+    cal = clean(out.get("calendar", [])) or clean(prev.get("calendar", []))  # 当天没给出日期就沿用还没过期的
+    return {
+        "updated_at": now, "day": day, "items": kept, "calendar": cal,
+        "today": {"new": [i for i in new_ids if i in live], "updated": [i for i in upd_ids if i in live], "note": ""},
+    }
+
+
+def policy_stage(client: anthropic.Anthropic, day: str) -> str:
+    """政策时间线：单独检索、单独结构化、累积到 policy.json。任何异常都只影响这一板块。"""
+    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    try:
+        prev = json.loads(POLICY.read_text(encoding="utf-8")) if POLICY.exists() else {}
+    except ValueError:
+        prev = {}
+    try:
+        days = 14 if len(prev.get("items", [])) < POLICY_BOOTSTRAP_MIN else 3
+        known = "\n".join(f"{it['id']} | {it.get('date', '')} | {it.get('title', '')}" for it in prev.get("items", []))
+        cal = "\n".join(f"{c.get('date', '')} | {c.get('title', '')}" for c in prev.get("calendar", []) if c.get("date", "") >= day)
+        notes = research_policy(client, day, days, known, cal)
+        merged = merge_policy(prev, structure_policy(client, notes, known), day, now)
+        (HIST / f"{day}.policy.notes.md").write_text(notes, encoding="utf-8")
+        status = f"{len(merged['today']['new'])} new, {len(merged['today']['updated'])} updated, {len(merged['items'])} total"
+    except Exception as e:  # noqa: BLE001  政策板块出错时保留旧时间线，不让当天数据白跑
+        merged = {
+            "updated_at": now, "day": day, "items": prev.get("items", []),
+            "calendar": [c for c in prev.get("calendar", []) if c.get("date", "") >= day],
+            "today": {"new": [], "updated": [], "note": "今天的政策检索没有跑成，时间线沿用上一期。"},
+        }
+        status = f"failed ({e!r}); kept {len(merged['items'])} items"
+    POLICY.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
+    return status
+
+
 def main() -> None:
+    t0 = time.monotonic()
     HIST.mkdir(parents=True, exist_ok=True)
     latest = DATA / "latest.json"
     previous = latest.read_text(encoding="utf-8") if latest.exists() else "（无）"
@@ -238,6 +434,10 @@ def main() -> None:
     (HIST / "index.json").write_text(json.dumps(days), encoding="utf-8")
     print(f"ok {day}: {len(data['rental'])} rental, {len(data['purchase'])} purchase, "
           f"{len(data['regulation'])} regulation")
+    if time.monotonic() - t0 > POLICY_SKIP_AFTER_S:
+        print("policy: skipped, main refresh ran long")
+    else:
+        print(f"policy: {policy_stage(client, day)}")
 
 
 if __name__ == "__main__":
