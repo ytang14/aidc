@@ -1,6 +1,6 @@
 // 数据加载与派生计算。所有价格统一换算成 USD / GPU·小时，人民币按中间价。
 
-export const KEYS = ["GB300","GB200","B300","B200","H200","H100","H800","H20","A100","A800","MI300X","MI355X","910C","910B","RTX 4090","RTX 5090"];
+export const KEYS = ["GB300","B300","GB200","B200","H200","H100","H800","H20","A100","A800","MI300X","MI355X","910C","910B","RTX 4090","RTX 5090"];
 export const REGION = { US: "美国", CN: "中国", Global: "全球", Other: "其他" };
 export const TERMS = ["spot", "1y", "3y", "5y"];
 export const TERM = { spot: "现货", "1y": "1 年", "3y": "3 年", "5y": "5 年" };

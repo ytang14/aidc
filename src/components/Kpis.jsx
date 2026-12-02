@@ -10,7 +10,7 @@ function Spark({ points, color }) {
   const d = points.map((p, i) => (i ? "L" : "M") + X(xs[i]).toFixed(1) + " " + Y(p.value).toFixed(1)).join(" ");
   const area = d + ` L${X(xs.at(-1))} ${H} L${X(xs[0])} ${H} Z`;
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="h-8 w-24 shrink-0" aria-hidden>
+    <svg viewBox={`0 0 ${W} ${H}`} className="h-8 w-16 shrink-0 2xl:w-20" aria-hidden>
       <path d={area} fill={color} opacity=".1" />
       <path d={d} fill="none" stroke={color} strokeWidth="2" strokeLinejoin="round" />
       <circle cx={X(xs.at(-1))} cy={Y(points.at(-1).value)} r="3" fill={color} />
@@ -25,7 +25,7 @@ function Kpi({ label, value, unit, delta, deltaTxt, src, spark }) {
     <div className="flex min-w-0 flex-col gap-1 rounded-xl border border-line bg-panel p-4 shadow-[var(--shadow)]">
       <div className="text-xs font-medium text-ink-2">{label}</div>
       <div className="flex items-end justify-between gap-2">
-        <div className="num text-[26px] leading-tight font-semibold tracking-tight whitespace-nowrap">
+        <div className="num text-[22px] leading-tight font-semibold tracking-tight whitespace-nowrap">
           {value}<span className="ml-1 text-xs font-normal text-ink-2">{unit}</span>
         </div>
         {spark}
@@ -43,7 +43,7 @@ function Kpi({ label, value, unit, delta, deltaTxt, src, spark }) {
 export function Kpis({ M }) {
   const { rentBy, seriesFor, FX } = M;
   const out = [];
-  for (const key of ["H100", "B200"]) {
+  for (const key of ["GB300", "B300", "GB200", "B200", "H200", "H100"]) {
     const r = rentBy("US", key);
     if (!r) continue;
     const all = seriesFor(key);
@@ -66,5 +66,11 @@ export function Kpis({ M }) {
   }
   const pb = paybackRows(M, 0.7, 0.3, "spot").filter((x) => isFinite(x.months)).sort((a, b) => a.months - b.months)[0];
   if (pb) out.push(<Kpi key="pb" label="最快回本（默认假设）" value={f2(pb.months, 1)} unit="个月" delta={null} deltaTxt={pb.label} src="现货租金 · 利用率 70% · 运营成本 $0.30/卡时" />);
-  return <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">{out}</div>;
+  const n = out.length - (out.at(-1)?.key === "pb" ? 1 : 0) - (out.some((x) => x.key === "cnus") ? 1 : 0);
+  return (
+    <div className="space-y-3">
+      <div className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">{out.slice(0, n)}</div>
+      {out.length > n && <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">{out.slice(n)}</div>}
+    </div>
+  );
 }
