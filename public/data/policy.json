@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-01T23:14:24+00:00",
-  "day": "2026-12-01",
+  "updated_at": "2026-12-02T23:17:45+00:00",
+  "day": "2026-12-02",
   "items": [
+    {
+      "date": "2026-12-02",
+      "jurisdiction": "US",
+      "topic": "export-control",
+      "title": "商务部对华芯片许可实际批准量曝光",
+      "summary": "Just Security引用众议院外交委员会数据称截至5/11商务部今年批准对华直售英伟达和AMD芯片超80万颗；华盛顿邮报11/20报道为批准58万颗英伟达芯片，两者口径不同。",
+      "impact": "规则严格程度与实际审批之间存在落差，许可政策走向存在不确定性。",
+      "direction": "neutral",
+      "source": "Just Security（二手）",
+      "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/",
+      "id": "us-doc-china-license-approvals",
+      "first_seen": "2026-12-02",
+      "last_update": "2026-12-02",
+      "update_note": ""
+    },
     {
       "date": "2026-11-30",
       "jurisdiction": "US",
@@ -37,45 +52,45 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "国会排期英伟达闭门会和听证",
-      "summary": "12/1闭门询问已举行，参加的只有外交委员会和中国特别委员会，情报委员会被排除，Jeffries称此为阻挠；Mast称黄仁勋宣誓作证，文字记录最快在24小时内公布。黄仁勋在开场陈述中否认向Alice Huang提供敏感信息，并称据他所知Megaspeed没有把芯片转运到中国。",
-      "impact": "国会对英伟达出货和转运链条的追查在持续，民主党1月接管两院后调查预计扩大，算力转租通道会受到更多审视。",
+      "summary": "12/01黄仁勋接受众议院11–12小时闭门询问，书面陈述称公司守规、据其所知Megaspeed未转运芯片，议员Meeks称其宣誓后承认部分芯片被转运至中国；12/02总法律顾问Tim Teter接受外交委员会和中国特别委员会转录询问。",
+      "impact": "国会对芯片流向中国的追查升级，转租与远程访问渠道的合规审视可能进一步加强。",
       "direction": "tighten",
-      "source": "NPR、CNBC、CBS、OANN",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "source": "CNBC（二手）",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
       "id": "us-congress-nvidia-hearings",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-01",
-      "update_note": "12/1闭门询问已举行，改为外交委员会和中国特别委员会两家参加，情报委员会被排除。"
+      "last_update": "2026-12-02",
+      "update_note": "12/01–12/02黄仁勋与Teter先后接受闭门询问，笔录未公开；CNBC称民主党将再传唤黄仁勋及政府官员，日期未定。"
     },
     {
       "date": "2026-11-23",
       "jurisdiction": "US",
       "topic": "enforcement",
       "title": "Megaspeed被列入实体清单",
-      "summary": "据Semafor和CBS报道，美国商务部于11/23将新加坡Megaspeed列入实体清单。联邦公报原文和在途货物宽限期尚未核实。",
-      "impact": "经由第三地中间商转租算力的通道风险上升。",
+      "summary": "马来西亚MITI称BIS列在马来西亚名下的PT Megaspeed International实为印尼子公司，并向本国数据中心发出警示。",
+      "impact": "东南亚数据中心对涉华转租的审查可能收紧。",
       "direction": "tighten",
-      "source": "Semafor",
-      "url": "https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist",
+      "source": "vlsi.kr（二手）",
+      "url": "https://www.vlsi.kr/en/bis-megaspeed-entity-list-flash-en/",
       "id": "us-bis-megaspeed-entity-list",
       "first_seen": "2026-12-01",
-      "last_update": "2026-12-01",
-      "update_note": ""
+      "last_update": "2026-12-02",
+      "update_note": "约11/25马来西亚MITI澄清实体归属并向本国数据中心发警示。"
     },
     {
       "date": "2026-11-23",
       "jurisdiction": "US",
       "topic": "vendor",
       "title": "黄仁勋复职，英伟达设出口管制委员会",
-      "summary": "据CBS转述公司公告，英伟达对出口芯片型号和数量设上限，要求美国以外部分AI云服务商安装Fleet Intelligence以核实芯片批次和位置并供商务部审计，交货后到客户现场检查，并新设向黄仁勋和董事会汇报的首席合规官。公司称在执行BIS远程访问新规，并支持国会立法为该规则提供明确授权。",
-      "impact": "美国以外的租赁和转租方预计会在合同中面对位置核验和现场检查条款，适用客户范围和数量上限尚未公开。",
+      "summary": "英伟达新设首席合规官和全球情报与国家安全副总裁两个职位，均直接向黄仁勋汇报。",
+      "impact": "对neocloud和转租客户合同条款是否变化尚无公开信息。",
       "direction": "tighten",
-      "source": "CBS News（转述GlobeNewswire公司公告）",
-      "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/",
+      "source": "Engadget（二手）",
+      "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
       "id": "nvda-ceo-reinstated-compliance-committee",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-01",
-      "update_note": "11/30英伟达公布扩大的出口管制合规计划，包括出货上限、Fleet Intelligence位置核验、现场检查和新设首席合规官。"
+      "last_update": "2026-12-02",
+      "update_note": "11/30英伟达新设首席合规官及全球情报与国家安全副总裁职位。"
     },
     {
       "id": "us-bessent-export-policy-unchanged",
@@ -113,14 +128,14 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS 远程访问规则生效（11/16 公布）",
-      "summary": "新规管制芯片用途，境外机房向中国企业提供超门槛算力算境内转让需先获许可；生效前已服务中国企业的机房须在90天内取得（非仅申请）许可，出口商须书面告知买方。条文写“全球任何地点”，是否适用美国境内机房Gibson Dunn列为待澄清问题。",
-      "impact": "已在服务中国客户的境外机房面临90天内拿证压力，美国境内机房适用性尚不明确。",
+      "summary": "FAQ 称90天宽限期（至2027-02-17）仅适用于截至11/19已向D:5实体提供超12,000,000 aggregate TPP远程访问的数据中心及仅限商业推荐系统用途者，需按§748.3(c)申请咨询意见；11/19后新开始的远程访问无宽限期，直接适用§744.24许可要求，运输途中豁免至12/21且不覆盖远程访问。",
+      "impact": "存量中资租户超阈值须在2/17前取得BIS书面意见，新签中资租户自11/19起即需许可；美国本土机房是否受§744.24约束尚不清楚，需咨询律师。",
       "direction": "tighten",
-      "source": "Gibson Dunn",
-      "url": "https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/",
+      "source": "BIS（一手）",
+      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
       "first_seen": "2026-11-24",
-      "last_update": "2026-11-30",
-      "update_note": "未找到BIS FAQ或指南；律所解读明确90天须取得许可证、出口商书面告知义务、商业推荐系统豁免需报送信息，美国境内适用性待澄清。"
+      "last_update": "2026-12-02",
+      "update_note": "12/01 BIS 发布 FAQ，明确宽限期范围、申请方式及互联数据中心算力合并计算，尚未见公开的咨询意见或审批案例。"
     },
     {
       "id": "nvda-contract-sublease-restriction",
@@ -188,62 +203,77 @@
       "jurisdiction": "US",
       "topic": "enforcement",
       "title": "美国商务部、司法部声明涉及新加坡 Megaspeed",
-      "summary": "BIS在马来西亚、新加坡、泰国新增7个实体（含MSFusion Sdn.、Swiftdata Pte. Ltd.、Megaspeed (Thailand) Co., Ltd.），11/23生效、11/25刊登联邦公报（91 FR 76148），许可审查政策为推定拒绝，理由是有把先进计算芯片转给未授权用户的重大风险。",
-      "impact": "东南亚转租/转运通道被直接点名封堵，与这些实体有算力或硬件往来的租赁方需立即排查。",
-      "direction": "tighten",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+      "summary": "据CNBC报道，司法部长Todd Blanche表示英伟达不在调查之列，原话完整上下文未读到。",
+      "impact": "英伟达本身的刑事风险暂获缓和，但Megaspeed相关执法仍在进行。",
+      "direction": "neutral",
+      "source": "CNBC（二手）",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
       "first_seen": "2026-11-24",
-      "last_update": "2026-11-30",
-      "update_note": "11/23起7家Megaspeed相关企业列入实体清单；另据CBS，英伟达作为证人收到司法部传票，司法部长称无黄仁勋或英伟达违法证据，媒体报道SEC对英伟达做民事调查（SEC拒绝置评）。"
+      "last_update": "2026-12-02",
+      "update_note": "12/02司法部长Blanche称英伟达不在调查之列（仅见标题与片段）。"
     }
   ],
   "calendar": [
     {
-      "date": "2026-12-02",
-      "title": "Tim Teter接受众议院外交委员会和中国特别委员会询问",
-      "why": "英伟达总法律顾问的证词可能涉及合规和转运问题；情报委员会已不再参加。",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+      "date": "2026-12-03",
+      "title": "参议院银行委员会听证“Protecting America's AI Advantage”，黄仁勋作证",
+      "why": "黄仁勋唯一列出的证人，可能涉及芯片转运与远程访问问题。",
+      "source": "political.org",
+      "url": "https://political.org/2026/12/02/nvidia-ceo-jensen-huang-faces-senate-banking-committee-thursday-as-chip-diversion-and-alleged-spy-probe-intensifies/"
     },
     {
-      "date": "2026-12-03",
-      "title": "参议院银行委员会公开听证：Protecting America's AI Advantage: Oversight of U.S. Export Controls（10:00 ET）",
-      "why": "黄仁勋是唯一证人，听证可能透露出口管制的后续方向。",
-      "source": "The Hill",
-      "url": "https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/"
+      "date": "2026-12-19",
+      "title": "远程访问规则运输途中货物豁免截止（Kirkland口径，BIS FAQ为12/21）",
+      "why": "两种口径不一，建议按更早的12/19安排。",
+      "source": "Kirkland",
+      "url": "https://www.kirkland.com/publications/kirkland-alert/2026/11/bis-closes-the-remote-access-gap"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "远程访问规则运输途中货物豁免截止（BIS FAQ口径）",
+      "why": "仅覆盖实物发运，不覆盖远程访问。",
+      "source": "BIS",
+      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Megaspeed实体清单运输途中货物豁免截止（二手）",
+      "why": "涉Megaspeed在途货物需在此前完成，待与联邦公报2026-23999核对。",
+      "source": "eximlynk",
+      "url": "https://eximlynk.com/news/exports-limited-to-seven-entities"
     },
     {
       "date": "2026-12-31",
-      "title": "佐治亚Bulloch County数据中心暂停令到期",
-      "why": "该县正在考虑是否延长暂停令。",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/videos/bulloch-county-consider-data-center-233620785.html"
-    },
-    {
-      "date": "2027-01-08",
-      "title": "佛州Nassau County数据中心报告公众意见截止",
-      "why": "意见截止后才会重新安排已推迟的听证会，暂停令仍然有效。",
-      "source": "News4JAX",
-      "url": "https://www.news4jax.com/news/local/2026/12/01/nassau-county-releases-data-center-report-postpones-public-hearings/"
+      "title": "申请成为BIS批准芯片设计商（approved IC designer）截止",
+      "why": "影响芯片设计商在新规下的资格。",
+      "source": "Fenwick",
+      "url": "https://www.fenwick.com/insights/publications/bis-announces-new-export-controls-remote-access-ai-chips"
     },
     {
       "date": "2027-01-18",
-      "title": "BIS远程访问新规征求意见截止（日期待核实）",
-      "why": "Hogan Lovells写的是1/18，时间线里是1/19，且1/18是联邦假日，应以联邦公报原文为准。",
-      "source": "Hogan Lovells",
-      "url": "https://www.hlc.com/en/publications/bis-issues-new-controls-targeting-remote-access-to-advanced-us-computing-power"
+      "title": "BIS远程访问规则征求意见截止（BIS-2026-0628）",
+      "why": "算力租赁方可借此提交意见影响最终规则。",
+      "source": "Covington",
+      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule"
+    },
+    {
+      "date": "2027-02-17",
+      "title": "存量中资远程访问90天宽限期截止",
+      "why": "超阈值存量中资客户须在此前取得BIS书面意见。",
+      "source": "BIS",
+      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
     }
   ],
   "today": {
     "new": [
-      "us-bis-megaspeed-entity-list"
+      "us-doc-china-license-approvals"
     ],
     "updated": [
-      "nvda-ceo-reinstated-compliance-committee",
+      "us-bis-remote-access-rule",
       "us-congress-nvidia-hearings",
-      "nvda-h200-china-shipment-halt",
-      "us-dc-local-moratoria-1130"
+      "us-doc-doj-megaspeed-statement",
+      "nvda-ceo-reinstated-compliance-committee",
+      "us-bis-megaspeed-entity-list"
     ],
     "note": ""
   }
