@@ -139,18 +139,18 @@
     },
     {
       "id": "nvda-contract-sublease-restriction",
-      "date": "2026-11-18",
+      "date": "2026-11-26",
       "jurisdiction": "US",
       "topic": "vendor",
-      "title": "英伟达合同条款限制向受限企业转租",
-      "summary": "据CNBC援引两名知情人士，芯片经销商告诉neocloud只要有任何算力租给中国公司就买不到英伟达GPU，此前口径为超过50%租给中国实体才不卖（未经官方确认）。新规原文门槛为向中国或D:5总部企业提供超过12,000,000 aggregate TPP算力。",
+      "title": "芯片销售方告知 neocloud：只要有算力租给中国公司就买不到英伟达芯片",
+      "summary": "CNBC 11/26 报道，两名知情人士称，新规公布后芯片销售方向 neocloud 传达：只要有任何算力会租给中国公司，就买不到英伟达芯片；报道称此前英伟达的口径是不卖给把超过50% GPU 租给中国公司的客户。报道用词是“messaging”，没有说是否写入合同；英伟达和 BIS 未立即回应置评。新规原文门槛为向中国或D:5总部企业提供超过12,000,000 aggregate TPP算力。",
       "impact": "厂商实际要求严于规则，做中美算力租赁的neocloud一旦有任何中国租户即可能断供。",
       "direction": "tighten",
-      "source": "Newsquawk（转述CNBC）",
-      "url": "https://www.newsquawk.com/headlines/chip-sellers-told-neoclouds-they-will-not-be-able-to-buy-nvidia-nvda-chips-if-any-computing-capacity-is-rented-by-chinese-companies-according-to-cnbc-citing-sources",
+      "source": "CNBC（原文页未能直接读取，日期取自原文链接，措辞据 Longbridge 11/26 转载核对）",
+      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
       "first_seen": "2026-11-24",
-      "last_update": "2026-11-30",
-      "update_note": "传闻转租限制从超过50%收紧到零容忍，尚未经官方确认。"
+      "last_update": "2026-12-04",
+      "update_note": "12/04 核对：报道日期由 11-18 更正为 11-26，来源由 Newsquawk 转述改为 CNBC 原文链接；标题去掉“合同条款”，报道没有说这是合同条款。"
     },
     {
       "id": "nvda-h200-china-shipment-halt",
