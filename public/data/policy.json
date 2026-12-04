@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-02T23:17:45+00:00",
-  "day": "2026-12-02",
+  "updated_at": "2026-12-04T23:16:44+00:00",
+  "day": "2026-12-04",
   "items": [
+    {
+      "date": "2026-12-04",
+      "jurisdiction": "Other",
+      "topic": "other",
+      "title": "TrendForce下调2027年AI服务器出货预测",
+      "summary": "TrendForce称BIS新规对东亚和东南亚neocloud冲击最大，将2027年AI服务器出货增速从36%下调至约30%；并提及有报道称英伟达要求暂停向东南亚等受限地区出货（传闻，无一手来源）。",
+      "impact": "东南亚neocloud扩容和GPU相关融资承压。",
+      "direction": "tighten",
+      "source": "TrendForce新闻稿（GlobeNewswire）",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html",
+      "id": "trendforce-ai-server-forecast-cut",
+      "first_seen": "2026-12-04",
+      "last_update": "2026-12-04",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "jurisdiction": "Other",
+      "topic": "third-country",
+      "title": "台湾组装厂暂停英伟达AI服务器出货（媒体报道）",
+      "summary": "据CASRAI转述Nikkei Asia 12/2报道，仁宝、华硕等组装厂的英伟达AI服务器出货暂停，等待合规审查；买方须按英伟达收紧后的流程重新接受资金来源、公司结构和中资持股尽调。原文未核实。",
+      "impact": "供应链以尽调卡货，海外neocloud和转租方拿货周期拉长、门槛提高。",
+      "direction": "tighten",
+      "source": "CASRAI（转述Nikkei Asia）",
+      "url": "https://casrai.org/news/us-chip-export-controls-pressure-taiwan-suppliers-2026",
+      "id": "tw-assemblers-nvidia-server-shipment-pause",
+      "first_seen": "2026-12-04",
+      "last_update": "2026-12-04",
+      "update_note": ""
+    },
     {
       "date": "2026-12-02",
       "jurisdiction": "US",
@@ -22,15 +52,30 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "多地酝酿数据中心暂停令（二手来源）",
-      "summary": "佛州Nassau County发布调研报告并推迟听证会，6/8通过的暂停令仍然有效，公众意见收到2027/1/8；Orange County在审议12个月暂停令草案，南卡Greenville County有议员提议暂停一年。佐治亚Columbia County决定修改条例而不暂停，Bulloch County在考虑延长12/31到期的暂停令。",
-      "impact": "东南部多个县正在收紧或审议新的数据中心申请，在美选址需逐县核查暂停令状态。",
+      "summary": "得州Denton 12/1以6-0通过90天暂停令，康州Cromwell 12/3通过6个月暂停令，Windsor村12/3通过12个月暂停令至2027-12-03；伊利诺伊州参议院12/2提出全州暂停法案，尚未进入委员会。Ballotpedia称截至12/2有6个州仍有有效的部分暂停措施。",
+      "impact": "在美选址的地方许可和供电协议风险上升，需纳入时间表。",
       "direction": "tighten",
-      "source": "News4JAX、Yahoo、Hot Augusta",
-      "url": "https://www.news4jax.com/news/local/2026/12/01/nassau-county-releases-data-center-report-postpones-public-hearings/",
+      "source": "Community Impact / CT Mirror / Ballotpedia",
+      "url": "https://news.ballotpedia.org/2026/12/03/six-states-have-active-moratoriums-on-data-center-permitting-or-tax-incentives/",
       "id": "us-dc-local-moratoria-1130",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-01",
-      "update_note": "原来的二手来源已替换为具体县的一手地方媒体报道。"
+      "last_update": "2026-12-04",
+      "update_note": "由酝酿转为已通过：Denton、Cromwell、Windsor正式通过暂停令，伊利诺伊提出全州暂停法案。"
+    },
+    {
+      "id": "nvda-contract-sublease-restriction",
+      "date": "2026-11-26",
+      "jurisdiction": "US",
+      "topic": "vendor",
+      "title": "芯片销售方告知 neocloud：只要有算力租给中国公司就买不到英伟达芯片",
+      "summary": "CNBC 11/26 报道，两名知情人士称，新规公布后芯片销售方向 neocloud 传达：只要有任何算力会租给中国公司，就买不到英伟达芯片；报道称此前英伟达的口径是不卖给把超过50% GPU 租给中国公司的客户。报道用词是“messaging”，没有说是否写入合同；英伟达和 BIS 未立即回应置评。新规原文门槛为向中国或D:5总部企业提供超过12,000,000 aggregate TPP算力。",
+      "impact": "厂商实际要求严于规则，做中美算力租赁的neocloud一旦有任何中国租户即可能断供。",
+      "direction": "tighten",
+      "source": "CNBC（原文页未能直接读取，日期取自原文链接，措辞据 Longbridge 11/26 转载核对）",
+      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+      "first_seen": "2026-11-24",
+      "last_update": "2026-12-04",
+      "update_note": "12/04 核对：报道日期由 11-18 更正为 11-26，来源由 Newsquawk 转述改为 CNBC 原文链接；标题去掉“合同条款”，报道没有说这是合同条款。"
     },
     {
       "date": "2026-11-25",
@@ -52,15 +97,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "国会排期英伟达闭门会和听证",
-      "summary": "12/01黄仁勋接受众议院11–12小时闭门询问，书面陈述称公司守规、据其所知Megaspeed未转运芯片，议员Meeks称其宣誓后承认部分芯片被转运至中国；12/02总法律顾问Tim Teter接受外交委员会和中国特别委员会转录询问。",
-      "impact": "国会对芯片流向中国的追查升级，转租与远程访问渠道的合规审视可能进一步加强。",
-      "direction": "tighten",
-      "source": "CNBC（二手）",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "summary": "12/1黄仁勋接受众议院外委会和中国特别委员会闭门问询，称未向其认为会转运中国的客户出售受管制芯片；12/3参议院银行委员会举行出口管制监督公开听证，Banks追问英伟达游说反对GAIN AI Act，Warren称其可能违法。听证无新法案表决或排期。",
+      "impact": "国会压力持续，可能推动更严的转租和走私执法，但暂无立法变化。",
+      "direction": "neutral",
+      "source": "Senate Banking Committee",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
       "id": "us-congress-nvidia-hearings",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-02",
-      "update_note": "12/01–12/02黄仁勋与Teter先后接受闭门询问，笔录未公开；CNBC称民主党将再传唤黄仁勋及政府官员，日期未定。"
+      "last_update": "2026-12-04",
+      "update_note": "12/1众院闭门问询、12/3参院银行委员会公开听证已举行；卢特尼克12/2同意于12/17公开作证。"
     },
     {
       "date": "2026-11-23",
@@ -128,29 +173,14 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS 远程访问规则生效（11/16 公布）",
-      "summary": "FAQ 称90天宽限期（至2027-02-17）仅适用于截至11/19已向D:5实体提供超12,000,000 aggregate TPP远程访问的数据中心及仅限商业推荐系统用途者，需按§748.3(c)申请咨询意见；11/19后新开始的远程访问无宽限期，直接适用§744.24许可要求，运输途中豁免至12/21且不覆盖远程访问。",
-      "impact": "存量中资租户超阈值须在2/17前取得BIS书面意见，新签中资租户自11/19起即需许可；美国本土机房是否受§744.24约束尚不清楚，需咨询律师。",
+      "summary": "12/1版FAQ明确：90天宽限期仅适用于截至11/19向D:5/澳门企业提供算力超1,200万TPP或仅因提供商业推荐系统违反§744.23的情形，须在2027-02-17前按§748.3(c)申请咨询意见授权；11/19后新开始的对D:5远程访问无宽限期，直接适用§744.24许可要求，其他违规应提交自愿披露。运输途中条款仅适用于11/19已在途的实物货物且须在12/21前完成，总量不超过1,200万TPP的无需授权。",
+      "impact": "已向D:5客户提供远程算力且超1,200万TPP的海外机房须在2/17前提交申请，新增中资租户无宽限期，转租通道基本关闭。",
       "direction": "tighten",
-      "source": "BIS（一手）",
+      "source": "BIS FAQ",
       "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
       "first_seen": "2026-11-24",
-      "last_update": "2026-12-02",
-      "update_note": "12/01 BIS 发布 FAQ，明确宽限期范围、申请方式及互联数据中心算力合并计算，尚未见公开的咨询意见或审批案例。"
-    },
-    {
-      "id": "nvda-contract-sublease-restriction",
-      "date": "2026-11-26",
-      "jurisdiction": "US",
-      "topic": "vendor",
-      "title": "芯片销售方告知 neocloud：只要有算力租给中国公司就买不到英伟达芯片",
-      "summary": "CNBC 11/26 报道，两名知情人士称，新规公布后芯片销售方向 neocloud 传达：只要有任何算力会租给中国公司，就买不到英伟达芯片；报道称此前英伟达的口径是不卖给把超过50% GPU 租给中国公司的客户。报道用词是“messaging”，没有说是否写入合同；英伟达和 BIS 未立即回应置评。新规原文门槛为向中国或D:5总部企业提供超过12,000,000 aggregate TPP算力。",
-      "impact": "厂商实际要求严于规则，做中美算力租赁的neocloud一旦有任何中国租户即可能断供。",
-      "direction": "tighten",
-      "source": "CNBC（原文页未能直接读取，日期取自原文链接，措辞据 Longbridge 11/26 转载核对）",
-      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-      "first_seen": "2026-11-24",
       "last_update": "2026-12-04",
-      "update_note": "12/04 核对：报道日期由 11-18 更正为 11-26，来源由 Newsquawk 转述改为 CNBC 原文链接；标题去掉“合同条款”，报道没有说这是合同条款。"
+      "update_note": "BIS于12/1发布FAQ，细化90天宽限期适用范围、2/17授权截止和1,200万TPP豁免门槛。"
     },
     {
       "id": "nvda-h200-china-shipment-halt",
@@ -215,65 +245,36 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-03",
-      "title": "参议院银行委员会听证“Protecting America's AI Advantage”，黄仁勋作证",
-      "why": "黄仁勋唯一列出的证人，可能涉及芯片转运与远程访问问题。",
-      "source": "political.org",
-      "url": "https://political.org/2026/12/02/nvidia-ceo-jensen-huang-faces-senate-banking-committee-thursday-as-chip-diversion-and-alleged-spy-probe-intensifies/"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "远程访问规则运输途中货物豁免截止（Kirkland口径，BIS FAQ为12/21）",
-      "why": "两种口径不一，建议按更早的12/19安排。",
-      "source": "Kirkland",
-      "url": "https://www.kirkland.com/publications/kirkland-alert/2026/11/bis-closes-the-remote-access-gap"
+      "date": "2026-12-17",
+      "title": "卢特尼克在参议院银行委员会公开作证",
+      "why": "商务部长首次公开回应出口管制执法，可能透露许可和执法新口径。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
     },
     {
       "date": "2026-12-21",
       "title": "远程访问规则运输途中货物豁免截止（BIS FAQ口径）",
-      "why": "仅覆盖实物发运，不覆盖远程访问。",
-      "source": "BIS",
+      "why": "11/19已在途的实物货物须在此前完成交付，12/1版FAQ再次确认。",
+      "source": "BIS FAQ",
       "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
     },
     {
-      "date": "2026-12-23",
-      "title": "Megaspeed实体清单运输途中货物豁免截止（二手）",
-      "why": "涉Megaspeed在途货物需在此前完成，待与联邦公报2026-23999核对。",
-      "source": "eximlynk",
-      "url": "https://eximlynk.com/news/exports-limited-to-seven-entities"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "申请成为BIS批准芯片设计商（approved IC designer）截止",
-      "why": "影响芯片设计商在新规下的资格。",
-      "source": "Fenwick",
-      "url": "https://www.fenwick.com/insights/publications/bis-announces-new-export-controls-remote-access-ai-chips"
-    },
-    {
-      "date": "2027-01-18",
-      "title": "BIS远程访问规则征求意见截止（BIS-2026-0628）",
-      "why": "算力租赁方可借此提交意见影响最终规则。",
-      "source": "Covington",
-      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule"
-    },
-    {
       "date": "2027-02-17",
-      "title": "存量中资远程访问90天宽限期截止",
-      "why": "超阈值存量中资客户须在此前取得BIS书面意见。",
-      "source": "BIS",
+      "title": "存量D:5远程访问90天宽限期截止",
+      "why": "超1,200万TPP的存量D:5远程算力须在此前取得咨询意见授权。",
+      "source": "BIS FAQ",
       "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
     }
   ],
   "today": {
     "new": [
-      "us-doc-china-license-approvals"
+      "tw-assemblers-nvidia-server-shipment-pause",
+      "trendforce-ai-server-forecast-cut"
     ],
     "updated": [
       "us-bis-remote-access-rule",
       "us-congress-nvidia-hearings",
-      "us-doc-doj-megaspeed-statement",
-      "nvda-ceo-reinstated-compliance-committee",
-      "us-bis-megaspeed-entity-list"
+      "us-dc-local-moratoria-1130"
     ],
     "note": ""
   }
