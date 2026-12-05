@@ -1,76 +1,76 @@
 {
-  "updated_at": "2026-12-04T23:14:20+00:00",
+  "updated_at": "2026-12-05T23:13:00+00:00",
   "sofr": 3.93,
   "sofr_as_of": "2026-12-03",
-  "sofr_source": "纽约联储（经 sofrrate.com、BlueGamma 转载；12/2 为 3.99%）",
+  "sofr_source": "纽约联储（经 sofrrate.com 转载；12/4 的利率 12/7 公布，本期未能直接核对纽约联储官网）",
   "sofr_url": "https://www.sofrrate.com/",
   "fx_usdcny": 6.705,
   "fx_as_of": "2026-12-04",
-  "fx_source": "中国外汇交易中心（中新网转载）",
+  "fx_source": "中国外汇交易中心（中新网、中国经济网转载；12/5 周六不定盘）",
   "fx_url": "https://www.chinanews.com.cn/cj/2026/12-04/10742445.shtml",
   "headline": [
-    "Ornn 12/3：H200 跌4.7%至6.44，B300持平10.73",
-    "国内H200 5年闭口14.8万–15.6万元/台·月，3年期16.X万",
-    "BIS 12/1 FAQ：新增给中资算力无90天宽限期",
-    "印尼、马来西亚、新加坡、泰国、巴西改为需许可逐案审批",
-    "SOFR 3.93%（12/3）；人民币中间价6.7050，四年多来最高"
+    "Ornn 12/4：H200跌5.7%至6.07，H100涨3.8%至3.03，B300持平10.74",
+    "B300挂牌中位跌3.8%至10.53，spot低至5.84，贴近3年批发价5.54",
+    "国内H200：3年期16万+、5年闭口14.8万元/台·月；深圳戴尔现货68X万",
+    "参院银行委员会主席同意将对华芯片限制写入NDAA；英伟达10-Q延迟",
+    "WSJ称OpenAI营收低于目标近20%，12/4算力链大跌"
   ],
   "rental": [
     {
       "region": "US",
       "gpu": "H100 SXM",
       "gpu_key": "H100",
-      "price": 2.92,
+      "price": 3.03,
       "low": 1.54,
       "high": 12.29,
       "unit": "USD/GPU·h",
       "source": "Ornn OCPI 成交指数；地板价和超大云价取自 SAVRN",
       "url": "https://data.ornn.com/",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "high",
-      "note": "比上期 2.87（12/1）涨 1.7%，12/2 为 2.98。地板价为 Jarvislabs spot 1.54；超大云为 Azure ND H100 v5 美国东部按需价 12.29（SAVRN 12/3）。SAVRN 挂牌中位从 3.50 升至 3.59。AWS Capacity Block 5.97。Mysteel 国际指数 12/4 为 3.55"
+      "note": "较上期2.92涨3.8%。地板价为Jarvislabs spot 1.54；超大云为Azure ND H100 v5美国东部按需12.29。SAVRN挂牌中位由3.59升至3.79"
     },
     {
       "region": "US",
       "gpu": "H200",
       "gpu_key": "H200",
-      "price": 6.44,
+      "price": 6.07,
       "low": 2.29,
       "high": 10.6,
       "unit": "USD/GPU·h",
       "source": "Ornn OCPI 成交指数；地板价和超大云价取自 SAVRN",
       "url": "https://data.ornn.com/",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "high",
-      "note": "比上期 6.76 跌 4.7%，12/2 为 6.69。地板价为 Jarvislabs spot；超大云为 Azure/GCP 10.60。Azure 的 H200 按需价仍低于 H100（10.60 对 12.29），属于 Azure 一直没下调 H100 挂牌价造成的真实倒挂。SAVRN 挂牌中位 5.00，Mysteel 国际 4.67，AWS CB 6.87"
+      "note": "较上期6.44跌5.7%，接近30天区间（5.79–7.75）下沿。Azure H200按需低于H100属真实倒挂。SAVRN挂牌中位5.00持平"
     },
     {
       "region": "US",
       "gpu": "B200",
       "gpu_key": "B200",
-      "price": 8.77,
+      "price": 8.71,
       "low": 4.23,
       "high": 14.24,
       "unit": "USD/GPU·h",
       "source": "Ornn OCPI 成交指数；地板价和超大云价取自 SAVRN",
       "url": "https://data.ornn.com/",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "high",
-      "note": "比上期 8.95 跌 2.0%，12/2 为 8.92。地板价为 UpCloud spot；超大云为 AWS 美国东部按需价 14.24。SAVRN 挂牌中位 7.99，Mysteel 国际 8.59。媒体报道 B200 租金近三个月仍在上涨（TechCrunch 经 Superpower Daily 转引，置信度低）"
+      "note": "较上期8.77跌0.7%。地板价为UpCloud spot 4.23（Civo 3.79为36个月预留价不计入）；超大云为AWS p6-b200按需14.24"
     },
     {
       "region": "US",
       "gpu": "B300",
       "gpu_key": "B300",
-      "price": 10.73,
-      "low": 5.99,
+      "price": 10.74,
+      "low": 5.84,
       "high": 17.8,
       "unit": "USD/GPU·h",
       "source": "Ornn OCPI 成交指数；地板价和超大云价取自 SAVRN",
       "url": "https://data.ornn.com/",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "confidence": "high",
-      "note": "比上期 10.71 涨 0.2%，12/2 为 10.76。地板价为 UpCloud spot；CoreWeave 4.48 和 Daytona 4.08 均已失效，不采用。超大云为 AWS 按需价 17.80（CB 16.15）。SAVRN 挂牌中位 10.95。B300 > B200，排序正常"
+      "note": "较上期10.73基本持平。地板价为Spheron spot 5.84，接近3年期批发中位5.54；超大云为AWS按需17.80。SAVRN挂牌中位跌3.8%至10.53"
     },
     {
       "region": "US",
@@ -82,9 +82,9 @@
       "unit": "USD/GPU·h",
       "source": "SAVRN 挂牌中位",
       "url": "https://savrn.com/ai-index/pricing/gpus/gb200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium",
-      "note": "持平。中位只有 3 个挂牌报价，和 Ornn 的成交价口径不同，所以低于 B300 不算倒挂。地板价为 Azure 韩国南部 spot；超大云为 Azure 美国东部按需价（韩国南部 31.10）。AWS CB 10.58。SAVRN 新增批发参考价 3.63"
+      "note": "持平，中位仅3个报价，样本少；略低于B300挂牌中位属样本问题。地板价为Azure韩国南部spot，超大云为Azure美国东部按需"
     },
     {
       "region": "US",
@@ -96,23 +96,23 @@
       "unit": "USD/GPU·h",
       "source": "SAVRN 挂牌中位",
       "url": "https://savrn.com/ai-index/pricing/gpus/gb300",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium",
-      "note": "持平，中位为 4 个按需报价。地板价为 Verda spot 7.504。high 为 OCI 18.00，但这是 9/10 的旧数据；Fireworks 20.00。SAVRN 批发估算 3.97。与 GB200 的超大云价对比时只比 OCI 自家（GB300 18 > GB200 16），不拿 OCI 和 Azure 比"
+      "note": "持平，中位为4个按需报价。地板价为Verda spot；high为OCI 18.00，系9/10旧数据"
     },
     {
       "region": "US",
       "gpu": "A100 SXM4",
       "gpu_key": "A100",
-      "price": 0.99,
-      "low": 0.89,
-      "high": 5.07,
+      "price": 0.98,
+      "low": 0.8,
+      "high": 3.72,
       "unit": "USD/GPU·h",
-      "source": "Ornn OCPI 成交指数；地板价取自 getdeploying",
+      "source": "Ornn OCPI 成交指数；地板价和超大云价取自 getdeploying",
       "url": "https://data.ornn.com/",
-      "as_of": "2026-12-03",
-      "confidence": "high",
-      "note": "比上期 1.01 跌 2.0%。地板价为 getdeploying 12/4 的 Packet.ai PCIe 按需价 0.89（中位 1.93）。high 为 GCP 5.07，本期没能重新核对，沿用。SAVRN 的 A100 页抓取失败"
+      "as_of": "2026-12-04",
+      "confidence": "medium",
+      "note": "较上期0.99跌1.0%。high改为GCP A100按需最低价3.72（可能为40GB），口径变化不代表下跌。SAVRN页未能重新核对"
     },
     {
       "region": "US",
@@ -124,9 +124,9 @@
       "unit": "USD/GPU·h",
       "source": "SAVRN 挂牌中位",
       "url": "https://savrn.com/ai-index/pricing/gpus/mi300x",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium",
-      "note": "持平。地板价为 Azure spot（8.87 美元/8 卡），超大云为 Azure 按需价。Mysteel 国际 12/4 为 2.83"
+      "note": "持平。地板价为Azure spot，超大云为Azure按需"
     },
     {
       "region": "CN",
@@ -136,25 +136,25 @@
       "low": 25.34,
       "high": 27.4,
       "unit": "CNY/卡·h",
-      "source": "SMM 午评（成渝 1 台起租 15.6 万）；低价取自 Mysteel 标题（384 台 5 年闭口 14.8 万）；高价取自 Mysteel 标题（128 台现货 3 年期 16.X 万）",
-      "url": "https://news.metal.com/newscontent/QB56HHCEGW24NONNYWKLN2EOB33RI2F6IPUDELQ-smm-computing-power-midday-review-a100-chengdu-chongqing-lower-edge-retreats-to-35000-h200-spot-rental-quoted-at-156000-per-unit",
-      "as_of": "2026-12-03",
+      "source": "SMM（成渝15.6万，12/3）；低价取自Mysteel 384台5年闭口14.8万；高价取自Mysteel 128台3年期16万+",
+      "url": "https://suanli.mysteel.com/a/26120410/02CE2E71E402926B.html",
+      "as_of": "2026-12-04",
       "confidence": "medium",
-      "note": "15.6 万÷8÷730。比上期 27.4（16 万现货）低 2.5%，但口径变了（本期代表价是 5 年合同），不能算真实下跌。SMM 12/3：1 台起租比 128 台批量贵 2%，规模不再换来折扣；12/3 另有长租求租预算 15 万。折美元约 3.98，低于美国 Ornn 6.44"
+      "note": "持平，SMM 12/4未能核对，384台原文未能重新核对。Mysteel日报H200整机包月评估价17.32元/卡·时（约10.1万/台·月），远低于大单报价，口径存疑，未纳入区间"
     },
     {
       "region": "CN",
       "gpu": "H100 80G",
       "gpu_key": "H100",
       "price": 19.14,
-      "low": 14.76,
+      "low": 11.55,
       "high": 19.62,
       "unit": "CNY/卡·h",
-      "source": "Mysteel 指数（单卡按需）；低价取自 SMM 长三角整机包月",
-      "url": "https://suanli.mysteel.com/",
+      "source": "Mysteel 指数（单卡按需）；低价取自Mysteel长三角整机包月",
+      "url": "https://suanli.mysteel.com/a/26120417/E4393C4D9D24576A.html",
       "as_of": "2026-12-04",
       "confidence": "medium",
-      "note": "Mysteel 12/4 单卡按需 19.14 持平，单卡包月 19.62。SMM 12/3 19 项指数中 18 项持平，长三角 14.76 不变。price/high 是单卡零售口径，low 是整机批发口径，三者不可直接比较"
+      "note": "持平。地区评估价与大单报价相差约30%，不要混用"
     },
     {
       "region": "CN",
@@ -164,11 +164,11 @@
       "low": 11.99,
       "high": 12.38,
       "unit": "CNY/卡·h",
-      "source": "Mysteel 指数（单卡按需）；低价取自 SMM 快讯（整机 7 万，12/1）",
+      "source": "Mysteel 指数；低价取自SMM（沿用）",
       "url": "https://suanli.mysteel.com/",
       "as_of": "2026-12-04",
       "confidence": "medium",
-      "note": "本期新增 Mysteel 单卡指数 12.38，比上期 11.99 高 3.3%，属于口径差异（单卡对整机）"
+      "note": "持平"
     },
     {
       "region": "CN",
@@ -176,13 +176,13 @@
       "gpu_key": "A100",
       "price": 8.59,
       "low": 4.97,
-      "high": 8.59,
+      "high": 10.2,
       "unit": "CNY/卡·h",
-      "source": "Mysteel 指数（单卡按需）；低价取自 SMM 京津冀整机下沿",
-      "url": "https://suanli.mysteel.com/",
+      "source": "Mysteel 指数；低价取自SMM京津冀整机；高价取自Mysteel京津冀单卡按需",
+      "url": "https://suanli.mysteel.com/a/26120417/E4393C4D9D24576A.html",
       "as_of": "2026-12-04",
       "confidence": "medium",
-      "note": "Mysteel 单卡按需 8.59、包月 8.02。比上期 8.84 低 2.8%，上期具体是哪个口径没有注明。SMM 12/3：成渝下沿从 3.6 万降到 3.5 万（-2.8%，折 5.99），长三角下沿 3.375 万，珠三角 3.1 万，京津冀 2.9 万（折 4.97）"
+      "note": "持平"
     },
     {
       "region": "CN",
@@ -190,13 +190,13 @@
       "gpu_key": "A800",
       "price": 5.99,
       "low": 5.65,
-      "high": 7.08,
+      "high": 7.59,
       "unit": "CNY/卡·h",
-      "source": "SMM 指数（长三角整机包月）；高价取自 Mysteel 单卡按需",
-      "url": "https://hq.smm.cn/aidc",
+      "source": "Mysteel 12/4（20台、2年起租3.5万）；低价取自SMM（沿用）；高价取自Mysteel京津冀单卡按需",
+      "url": "https://suanli.mysteel.com/a/26120414/8B86D08B5ED6DCF4.html",
       "as_of": "2026-12-04",
       "confidence": "medium",
-      "note": "SMM 持平。Mysteel 12/4：单卡包月 6.52、按需 7.08；20 台两年期 3.5 万（标题），折 5.99"
+      "note": "3.5万÷8÷730"
     },
     {
       "region": "CN",
@@ -206,11 +206,11 @@
       "low": 6.68,
       "high": 8.51,
       "unit": "CNY/卡·h",
-      "source": "SMM 指数（成渝整机包月）",
+      "source": "SMM 指数（沿用）",
       "url": "https://hq.smm.cn/aidc",
       "as_of": "2026-12-03",
       "confidence": "medium",
-      "note": "持平。Mysteel 12/4 的 H20 96G 单卡包月 6.76、按需 7.41，显存规格不同，不放进区间"
+      "note": "沿用，SMM 12/4未能核对"
     },
     {
       "region": "CN",
@@ -218,13 +218,27 @@
       "gpu_key": "RTX 4090",
       "price": 1.8,
       "low": 1.42,
-      "high": 1.96,
+      "high": 2.47,
       "unit": "CNY/卡·h",
-      "source": "Mysteel 指数（单卡包月）；低价取自 SMM 快讯（整机 8300 元/台·月）",
+      "source": "Mysteel 指数；低价取自SMM（沿用）；高价取自Mysteel粤港澳单卡按需",
+      "url": "https://suanli.mysteel.com/a/26120417/E4393C4D9D24576A.html",
+      "as_of": "2026-12-04",
+      "confidence": "medium",
+      "note": "持平"
+    },
+    {
+      "region": "CN",
+      "gpu": "RTX 5090 32G",
+      "gpu_key": "RTX 5090",
+      "price": 3.11,
+      "low": 2.65,
+      "high": 3.69,
+      "unit": "CNY/卡·h",
+      "source": "Mysteel 指数；低价取自SMM（12/3）；高价取自Mysteel长三角单卡按需",
       "url": "https://suanli.mysteel.com/",
       "as_of": "2026-12-04",
       "confidence": "medium",
-      "note": "比上期 1.77 涨 1.7%。Mysteel 按需 1.96。SMM 12/3：48 台、2 个月的短租急单可接受略高于市价；成渝 32 台求租预算 7800（1.34）"
+      "note": "本期新增"
     },
     {
       "region": "CN",
@@ -234,11 +248,11 @@
       "low": 1.74,
       "high": 3.65,
       "unit": "CNY/卡·h",
-      "source": "SMM 指数（京津冀整机包月；区间取自西部和成渝）",
+      "source": "SMM 指数（沿用）",
       "url": "https://hq.smm.cn/aidc",
       "as_of": "2026-12-03",
       "confidence": "medium",
-      "note": "持平。Mysteel 12/4 的 910B 32G 单卡包月只有 0.65，规格不同，数值也异常低，不采用"
+      "note": "沿用"
     },
     {
       "region": "CN",
@@ -248,11 +262,11 @@
       "low": 9.25,
       "high": 9.42,
       "unit": "CNY/卡·h",
-      "source": "Mysteel（11/12 年签 5.4 万，沿用）",
+      "source": "Mysteel（11/12年签5.4万，沿用）",
       "url": "https://suanli.mysteel.com/a/26111210/CB7199936550469C.html",
       "as_of": "2026-11-12",
       "confidence": "low",
-      "note": "沿用。按每台 8 卡折算"
+      "note": "沿用；每台按8卡"
     },
     {
       "region": "CN",
@@ -262,11 +276,11 @@
       "low": 26.67,
       "high": 26.67,
       "unit": "CNY/卡·h",
-      "source": "行云科技 5 年合同（沿用）",
+      "source": "行云科技5年合同（沿用）",
       "url": "http://stock.10jqka.com.cn/20261123/c682124776.shtml",
       "as_of": "2026-11-23",
       "confidence": "low",
-      "note": "沿用。32 套、含税 2.99 亿元，假设每套 8 卡"
+      "note": "沿用；每套按8卡假设"
     }
   ],
   "purchase": [
@@ -278,11 +292,25 @@
       "price": 300000,
       "unit": "USD",
       "channel": "渠道价",
-      "source": "Thunder Compute（2026年12月版，沿用）",
+      "source": "Thunder Compute（12/2 更新）",
       "url": "https://www.thundercompute.com/blog/nvidia-h200-pricing",
-      "as_of": "2026-12",
+      "as_of": "2026-12-02",
       "confidence": "low",
-      "note": "沿用；每卡 3.75 万美元"
+      "note": "每卡 3.75 万美元"
+    },
+    {
+      "region": "US",
+      "item": "Bizon X9000 G3 HGX H200 8卡（起售价）",
+      "gpu": "H200",
+      "cards": 8,
+      "price": 252737,
+      "unit": "USD",
+      "channel": "美国厂商挂牌",
+      "source": "Bizon",
+      "url": "https://bizon-tech.com/bizon-x9000.html",
+      "as_of": "2026-12-05",
+      "confidence": "medium",
+      "note": "本期新增；每卡约 3.16 万美元；交期 7–10 天"
     },
     {
       "region": "US",
@@ -296,7 +324,7 @@
       "url": "https://www.thundercompute.com/blog/nvidia-h200-pricing",
       "as_of": "2026-12",
       "confidence": "low",
-      "note": "沿用；区间 3.2 万–4.7 万美元，取下限"
+      "note": "区间 3.2 万–4.7 万，取下限"
     },
     {
       "region": "US",
@@ -310,7 +338,7 @@
       "url": "",
       "as_of": "",
       "confidence": "low",
-      "note": "沿用"
+      "note": "沿用，无 URL，来源未注明"
     },
     {
       "region": "US",
@@ -324,7 +352,7 @@
       "url": "https://tech-insider.org/nvidia-blackwell-gpu-pricing/",
       "as_of": "2026-11-12",
       "confidence": "medium",
-      "note": "沿用；每卡 65,320 美元"
+      "note": "每卡 65,320 美元"
     },
     {
       "region": "US",
@@ -334,11 +362,11 @@
       "price": 650000,
       "unit": "USD",
       "channel": "经销商",
-      "source": "Thunder Compute（沿用）",
+      "source": "Thunder Compute（2026 年 12 月版）",
       "url": "https://www.thundercompute.com/blog/nvidia-b300-pricing",
-      "as_of": "2026-11-20",
+      "as_of": "2026-12-04",
       "confidence": "low",
-      "note": "沿用；区间 55 万–65 万美元"
+      "note": "区间 55 万–65 万美元未变"
     },
     {
       "region": "US",
@@ -348,11 +376,11 @@
       "price": 50000,
       "unit": "USD",
       "channel": "经销商",
-      "source": "Thunder Compute（沿用）",
+      "source": "Thunder Compute（2026 年 12 月版）",
       "url": "https://www.thundercompute.com/blog/nvidia-b300-pricing",
-      "as_of": "2026-11-20",
+      "as_of": "2026-12-04",
       "confidence": "low",
-      "note": "沿用；区间 5 万–6 万美元，取下限"
+      "note": "区间 5 万–6 万，取下限"
     },
     {
       "region": "US",
@@ -366,7 +394,7 @@
       "url": "https://tech-insider.org/nvidia-blackwell-gpu-pricing/",
       "as_of": "2026-11-12",
       "confidence": "medium",
-      "note": "沿用；每卡 55,905 美元"
+      "note": "每卡 55,905 美元"
     },
     {
       "region": "US",
@@ -422,7 +450,7 @@
       "url": "https://www.ancapex.io/gb300-nvl72-price",
       "as_of": "2026-11-24",
       "confidence": "medium",
-      "note": "沿用；每卡约 69,400 美元"
+      "note": "每卡约 69,400 美元"
     },
     {
       "region": "US",
@@ -436,7 +464,7 @@
       "url": "https://www.spheron.network/blog/gb300-nvl72-vs-gb200-nvl72-pricing-availability-2026/",
       "as_of": "2026-11-06",
       "confidence": "low",
-      "note": "沿用；每卡 4.3 万美元"
+      "note": "每卡 4.3 万美元"
     },
     {
       "region": "Global",
@@ -450,21 +478,21 @@
       "url": "",
       "as_of": "",
       "confidence": "low",
-      "note": "沿用；报价 280 万–360 万美元；没有 URL，置信度下调为低"
+      "note": "报价 280 万–360 万；无 URL"
     },
     {
       "region": "CN",
-      "item": "H200 8卡整机（戴尔拆新机，深圳11台）",
+      "item": "H200 8卡整机（深圳戴尔现货）",
       "gpu": "H200",
       "cards": 8,
       "price": 6800000,
       "unit": "CNY",
-      "channel": "现货报价（含税）",
-      "source": "Mysteel（标题，沿用）",
-      "url": "https://suanli.mysteel.com/",
-      "as_of": "2026-11-26",
+      "channel": "现货报价（含税，签合同）",
+      "source": "Mysteel 日报",
+      "url": "https://suanli.mysteel.com/a/26120417/E4393C4D9D24576A.html",
+      "as_of": "2026-12-04",
       "confidence": "medium",
-      "note": "沿用；标题来源；每卡 85 万元，按 6.7050 折约 12.7 万美元，是美国渠道价的约 3.4 倍"
+      "note": "报价 680 万–689 万元/台，取下限；每卡约 85 万元，折约 12.7 万美元，是美国渠道价的约 3.4 倍"
     },
     {
       "region": "CN",
@@ -474,11 +502,11 @@
       "price": 6950000,
       "unit": "CNY",
       "channel": "现货报价",
-      "source": "Mysteel（标题，经搜索摘要转引）",
+      "source": "Mysteel（沿用）",
       "url": "https://suanli.mysteel.com/a/26100813/441C72779FE691C6.html",
       "as_of": "2026-11-19",
       "confidence": "medium",
-      "note": "标题来源；本期新增条目（11/19 的旧数据）"
+      "note": "沿用"
     },
     {
       "region": "CN",
@@ -506,7 +534,7 @@
       "url": "https://hq.smm.cn/aidc/content/7RR45Z2OIDEVAX47DY4R7SKXAHUVNGNUXSEAHSA",
       "as_of": "2026-11-26",
       "confidence": "medium",
-      "note": "沿用；每台卡数未披露"
+      "note": "卡数未披露"
     },
     {
       "region": "CN",
@@ -516,11 +544,11 @@
       "price": 6000000,
       "unit": "CNY",
       "channel": "灰色市场报价",
-      "source": "X 用户转述路透报道（沿用）",
+      "source": "X 用户转述路透（沿用）",
       "url": "https://x.com/tuolaji2024/status/2122169812952740161",
       "as_of": "2026-11-16",
       "confidence": "low",
-      "note": "沿用；违反美国出口管制"
+      "note": "违反美国出口管制"
     },
     {
       "region": "CN",
@@ -530,11 +558,25 @@
       "price": 1900000,
       "unit": "CNY",
       "channel": "现货挂牌",
-      "source": "Mysteel（11/16 摘要）；SMM 日评标题",
+      "source": "Mysteel（沿用）",
       "url": "https://suanli.mysteel.com/a/26111609/F9786CD324B8BAF2.html",
       "as_of": "2026-11-16",
       "confidence": "medium",
-      "note": "卡数按 8 卡假设（二手来源这么写），每卡约 23.75 万元"
+      "note": "每卡约 23.75 万元"
+    },
+    {
+      "region": "CN",
+      "item": "昇腾910C 8卡服务器（集采价测算）",
+      "gpu": "910C",
+      "cards": 8,
+      "price": 2150000,
+      "unit": "CNY",
+      "channel": "集采价",
+      "source": "X 用户 @MaxForAI 转述研报",
+      "url": "https://x.com/MaxForAI/status/2122902915828592714",
+      "as_of": "2026-11-18",
+      "confidence": "low",
+      "note": "本期新增；同一测算中 950DT 约 297 万、910B4 约 65 万"
     },
     {
       "region": "CN",
@@ -544,11 +586,11 @@
       "price": 2500000,
       "unit": "CNY",
       "channel": "整包采购单价",
-      "source": "Mysteel（11/16 摘要）",
+      "source": "Mysteel（沿用）",
       "url": "https://suanli.mysteel.com/a/26111609/F9786CD324B8BAF2.html",
       "as_of": "2026-11-16",
       "confidence": "medium",
-      "note": "整包约 1.2 亿元；卡数未披露"
+      "note": "卡数未披露"
     },
     {
       "region": "CN",
@@ -558,11 +600,11 @@
       "price": 340000,
       "unit": "CNY",
       "channel": "二手报价",
-      "source": "Mysteel（11/16 摘要）",
+      "source": "Mysteel（沿用）",
       "url": "https://suanli.mysteel.com/a/26111609/F9786CD324B8BAF2.html",
       "as_of": "2026-11-16",
       "confidence": "medium",
-      "note": "卡数按 8 卡假设；带三年延保的 64GB 新机为 60 万元"
+      "note": "卡数按 8 卡假设"
     },
     {
       "region": "CN",
@@ -572,11 +614,11 @@
       "price": 4200000,
       "unit": "CNY",
       "channel": "以租代购总价",
-      "source": "Mysteel（标题）",
-      "url": "https://suanli.mysteel.com/",
+      "source": "Mysteel",
+      "url": "https://suanli.mysteel.com/a/26120316/0D760E467A6EA028.html",
       "as_of": "2026-12-03",
       "confidence": "medium",
-      "note": "标题来源；12 台现货，卡数未披露"
+      "note": "12 台现货"
     },
     {
       "region": "CN",
@@ -586,11 +628,11 @@
       "price": 146500,
       "unit": "CNY",
       "channel": "含税报价",
-      "source": "Mysteel（标题）",
-      "url": "https://suanli.mysteel.com/",
+      "source": "Mysteel",
+      "url": "https://suanli.mysteel.com/a/26120316/840EE8DD97897894.html",
       "as_of": "2026-12-03",
       "confidence": "medium",
-      "note": "标题来源；区间 14.65 万–17.1 万元，按版本不同，取下限"
+      "note": "区间 14.65 万–17.1 万，取下限"
     },
     {
       "region": "CN",
@@ -618,7 +660,7 @@
       "url": "",
       "as_of": "2026-11-27",
       "confidence": "low",
-      "note": "沿用；卡数按 8 卡假设"
+      "note": "沿用"
     },
     {
       "region": "CN",
@@ -632,7 +674,7 @@
       "url": "",
       "as_of": "",
       "confidence": "low",
-      "note": "沿用；违反美国出口管制；卡数按 8 卡假设"
+      "note": "违反美国出口管制"
     },
     {
       "region": "CN",
@@ -642,11 +684,11 @@
       "price": 90000,
       "unit": "CNY",
       "channel": "渠道价",
-      "source": "沿用上期",
+      "source": "沿用上期（来源未注明）",
       "url": "",
       "as_of": "",
       "confidence": "low",
-      "note": "沿用；9 月数据，已过时"
+      "note": "9 月数据，已过时"
     },
     {
       "region": "CN",
@@ -660,7 +702,7 @@
       "url": "https://www.36kr.com/p/4063602885039238",
       "as_of": "2026-11-19",
       "confidence": "low",
-      "note": "沿用；36 氪称是 8 卡机；已合并上期的重复条目"
+      "note": "已删除上期的重复条目"
     },
     {
       "region": "Global",
@@ -670,11 +712,11 @@
       "price": 860000,
       "unit": "USD",
       "channel": "香港现货（中转通道已关闭）",
-      "source": "Mysteel 周报（10/30，经摘要）",
+      "source": "Mysteel 周报（沿用）",
       "url": "https://suanli.mysteel.com/a/26103019/18D7394C0E8B5B46.html",
       "as_of": "2026-10-30",
       "confidence": "low",
-      "note": "报价 84+2 万美元，128 台不拆分出售，已过时；替换上期 9/29 的 75 万美元"
+      "note": "已过时"
     },
     {
       "region": "CN",
@@ -705,7 +747,7 @@
       "method": "Civo 12 个月 2.69；Impossible Cloud 美国 12 个月 1.89；DigitalOcean 12 个月 3.26",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/h100",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -718,10 +760,10 @@
       "unit": "USD/GPU·h",
       "channel": "hyperscaler",
       "basis": "published",
-      "method": "GCP a3-high 1 年 CUD 7.67，a3-mega 8.03；Azure 1 年预留 7.08–7.87",
+      "method": "GCP a3-high 1 年 CUD 7.67、a3-mega 8.03；Azure 1 年预留 7.08–7.87",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/h100",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "high"
     },
     {
@@ -734,10 +776,10 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "published",
-      "method": "Civo 36 个月 2.49；上沿为 Astra 欧盟 128 节点 3 年租约 3.65（SAVRN 标为未找到）",
+      "method": "Civo 36 个月 2.49；上沿 Astra 欧盟 3 年 3.65（页面已找不到）",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/h100",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -753,23 +795,23 @@
       "method": "GCP 3 年 CUD 4.86；Azure 3 年预留 4.86–5.40",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/h100",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "high"
     },
     {
       "region": "US",
       "gpu_key": "H100",
       "term": "5y",
-      "price": 2.17,
-      "low": 2.02,
+      "price": 2.15,
+      "low": 1.99,
       "high": 2.32,
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "estimate",
-      "method": "3 年价 2.49 ×（1−7% 至 19%）；折扣率取 Impossible Cloud B300 同一报价下 5 年相对 3 年的降幅",
+      "method": "3 年价 2.49 ×（1−7% 至 20%），折扣率取自 Impossible Cloud B300 同一报价 5 年相对 3 年的降幅",
       "source": "SAVRN 推算",
       "url": "https://savrn.com/ai-index/pricing/gpus/b300",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "low"
     },
     {
@@ -782,10 +824,10 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "published",
-      "method": "Civo 12 个月 3.19；DigitalOcean 12 个月 3.40；TheAI Cloud 1 年 3.20（SAVRN 标为未找到）",
+      "method": "Civo 12 个月 3.19；DigitalOcean 12 个月 3.40",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/h200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -801,7 +843,7 @@
       "method": "Azure 1 年预留 5.82；GCP a3-ultra 1 年 CUD 7.31",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/h200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "high"
     },
     {
@@ -814,10 +856,10 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "published",
-      "method": "Civo 36 个月 2.99；Impossible Cloud 美国 24 个月 3.16；Astra 美国 2 号机房 128 节点 3 年 3.65（SAVRN 标为未找到）",
+      "method": "Civo 36 个月 2.99；Impossible Cloud 美国 24 个月 3.16；Astra 美国 3 年 3.65（页面已找不到）",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/h200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -833,23 +875,23 @@
       "method": "GCP 3 年 CUD 4.65；Azure 3 年预留 5.28",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/h200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "high"
     },
     {
       "region": "US",
       "gpu_key": "H200",
       "term": "5y",
-      "price": 2.6,
-      "low": 2.42,
+      "price": 2.59,
+      "low": 2.39,
       "high": 2.78,
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "estimate",
-      "method": "3 年价 2.99 ×（1−7% 至 19%）",
+      "method": "3 年价 2.99 ×（1−7% 至 20%），折扣率来源同 H100 5 年",
       "source": "SAVRN 推算",
       "url": "https://savrn.com/ai-index/pricing/gpus/b300",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "low"
     },
     {
@@ -862,10 +904,10 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "published",
-      "method": "Civo 4.49；Impossible Cloud 欧洲 4.21；Cirrascale 年约 4.79；TheAI Cloud 4.85；Impossible Cloud 欧洲 64 卡 6.02。price 改用美国 Civo",
+      "method": "Civo 12 个月 4.49；Impossible Cloud 欧洲 4.21 和 6.02（64 卡）",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/b200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -881,7 +923,7 @@
       "method": "GCP a4 1 年 CUD",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/b200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "high"
     },
     {
@@ -897,7 +939,7 @@
       "method": "Civo 36 个月 3.79；24 个月 3.99",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/b200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -913,7 +955,7 @@
       "method": "AWS 3 年 Savings Plan 6.15（沿用）；GCP 3 年 CUD 7.09",
       "source": "AWS（经 Holori）/ SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/b200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -942,10 +984,10 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "published",
-      "method": "Civo 12 个月 6.49；区间含 Avian 5.45（沿用）、TheAI Cloud 6.05、Impossible Cloud 亚太 7.62、DigitalOcean 7.94、Impossible Cloud 欧洲 9.37",
+      "method": "Civo 12 个月 6.49；区间含 Avian 5.45（沿用）、Impossible Cloud 亚太 7.62、DigitalOcean 7.94、Impossible Cloud 欧洲 9.37",
       "source": "SAVRN / Avian",
       "url": "https://savrn.com/ai-index/pricing/gpus/b300",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -958,10 +1000,10 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "published",
-      "method": "美国和北美 36 个月报价 8 个取中位：5.00、5.37、5.49、5.53、5.55、5.60、5.88、6.11；样本与上期相同",
+      "method": "美国和北美 36 个月报价 8 个取中位：5.00、5.37、5.49、5.53、5.55、5.60、5.88、6.11；36–60 个月 6.32 两单未纳入",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/b300",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -993,7 +1035,7 @@
       "method": "美国和北美 60 个月报价取中位：4.32、4.49、5.11、5.46、5.65",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/b300",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -1009,7 +1051,7 @@
       "method": "Azure 1 年预留：美国东部 17.31，韩国南部 19.90",
       "source": "SAVRN / Azure",
       "url": "https://savrn.com/ai-index/pricing/gpus/gb200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "high"
     },
     {
@@ -1025,7 +1067,7 @@
       "method": "Azure 3 年预留：美国东部 11.90，韩国南部 13.68",
       "source": "SAVRN / Azure",
       "url": "https://savrn.com/ai-index/pricing/gpus/gb200",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "high"
     },
     {
@@ -1038,7 +1080,7 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "published",
-      "method": "沿用：computecensus 标的 12 个月价，和 AWS Capacity Block 价相同，疑为同一报价",
+      "method": "沿用：computecensus 12 个月价，与 AWS CB 价相同，疑为同一报价",
       "source": "Compute Census",
       "url": "https://computecensus.com/gpu-prices/",
       "as_of": "2026-11-27",
@@ -1054,10 +1096,10 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "estimate",
-      "method": "按需价 15.01 ×（1−8% 至 15%），price 取下限。参考 Verda 24 个月价为按需价 7.5 折（11.26）",
+      "method": "按需价 15.01 ×（1−8% 至 15%），price 取下限；参考 Verda 24 个月价 11.26",
       "source": "SAVRN 推算",
       "url": "https://savrn.com/ai-index/pricing/gpus/gb300",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "low"
     },
     {
@@ -1070,10 +1112,10 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "published",
-      "method": "Astra Intellectus 3 年租约，30 个机柜，机房在欧盟；上沿为 Verda 24 个月价 11.26",
+      "method": "Astra 3 年租约，30 个机柜，机房在欧盟；上沿为 Verda 24 个月价 11.26",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/gb300",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -1086,7 +1128,7 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "deal",
-      "method": "沿用：HIVE、Nebius–微软、IREN–微软等 5 年大单折算；SAVRN 批发估算 3.97（12/3 复核）",
+      "method": "沿用：HIVE、Nebius–微软、IREN–微软等 5 年大单折算；SAVRN 批发估算 3.97",
       "source": "HIVE / Nebius / IREN 公告",
       "url": "https://theblock.co/news/business/2026-08-17-bitcoin-miner-hive-inks-five-year-350-million-ai-cloud-contract-411940",
       "as_of": "2026-08-17",
@@ -1102,10 +1144,10 @@
       "unit": "USD/GPU·h",
       "channel": "market",
       "basis": "published",
-      "method": "DigitalOcean 12 个月 1.91；Cirrascale 年约 3.08；Azure 1 年预留 3.84",
+      "method": "DigitalOcean 12 个月 1.91；Cirrascale 年约 3.08（页面已找不到）；Azure 1 年预留 3.84",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/mi300x",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "medium"
     },
     {
@@ -1121,7 +1163,7 @@
       "method": "Azure 3 年预留，55.3772 万美元/8 卡/3 年",
       "source": "SAVRN",
       "url": "https://savrn.com/ai-index/pricing/gpus/mi300x",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-05",
       "confidence": "high"
     },
     {
@@ -1134,9 +1176,9 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "published",
-      "method": "四川 128 台 15.3 万（SMM 12/2）÷8÷730=26.20；下沿 384 台可搬迁 14.8 万（Mysteel 12/4 标题）；上沿成渝 1 台起租 15.6 万（SMM 12/3）",
+      "method": "四川 128 台 15.3 万（SMM 12/2）÷8÷730=26.20；下沿 384 台 5 年闭口 14.8 万（Mysteel 12/4，原文未重新核对）；上沿成渝 15.6 万（SMM 12/3）",
       "source": "SMM / Mysteel",
-      "url": "https://news.metal.com/newscontent/QB56HHCEGW24NONNYWKLN2EOB33RI2F6IPUDELQ-smm-computing-power-midday-review-a100-chengdu-chongqing-lower-edge-retreats-to-35000-h200-spot-rental-quoted-at-156000-per-unit",
+      "url": "https://suanli.mysteel.com/a/26120414/585FA0808E916003.html",
       "as_of": "2026-12-04",
       "confidence": "medium"
     },
@@ -1150,9 +1192,9 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "published",
-      "method": "Mysteel 12/4 标题：128 台现货 3 年期报 16.X 万，按 16.0–16.9 万÷8÷730。取代上期 11/17 的 14 万，上期 3 年价低于 5 年价的倒挂已消失",
-      "source": "Mysteel（标题）",
-      "url": "https://suanli.mysteel.com/",
+      "method": "Mysteel 12/4：128 台现货、36 个月、押二付一且预付，16.X 万，按 16.0–16.9 万÷8÷730；有效期到 12/9",
+      "source": "Mysteel",
+      "url": "https://suanli.mysteel.com/a/26120410/02CE2E71E402926B.html",
       "as_of": "2026-12-04",
       "confidence": "medium"
     },
@@ -1166,7 +1208,7 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "published",
-      "method": "沿用：环京 1 年期约 15.8 万÷8÷730；比 12/4 的 3 年价略低，是时点差异",
+      "method": "沿用：环京 1 年期约 15.8 万÷8÷730",
       "source": "SMM 快讯",
       "url": "https://hq.smm.cn/aidc",
       "as_of": "2026-11-30",
@@ -1182,7 +1224,7 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "published",
-      "method": "沿用：西北年签 8.7 万÷8÷730。10/9 的旧数据，低于 3 年、5 年价是时点倒挂",
+      "method": "沿用：西北年签 8.7 万÷8÷730（10/9 旧数据，与 3/5 年价倒挂系时点造成）",
       "source": "SMM",
       "url": "https://news.metal.com/newscontent/104148579",
       "as_of": "2026-10-09",
@@ -1214,9 +1256,9 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "published",
-      "method": "连云港 128 台 5 年闭口 9.6 万（Mysteel 12/3 标题）÷8÷730；下沿成渝 5 年 9.2 万（SMM 12/3）",
+      "method": "连云港 128 台 5 年闭口 9.6 万÷8÷730；下沿成渝 5 年 9.2 万（SMM 12/3）",
       "source": "Mysteel / SMM",
-      "url": "https://news.metal.com/newscontent/QB56HHCEGW24NONNYWKLN2EOB33RI2F6IPUDELQ-smm-computing-power-midday-review-a100-chengdu-chongqing-lower-edge-retreats-to-35000-h200-spot-rental-quoted-at-156000-per-unit",
+      "url": "https://suanli.mysteel.com/a/26120317/6DD77FB04E553BEB.html",
       "as_of": "2026-12-03",
       "confidence": "medium"
     },
@@ -1246,7 +1288,7 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "estimate",
-      "method": "沿用：1 年价 10.1 ×（1−0% 至 5%）",
+      "method": "1 年价 10.1 ×（1−0% 至 5%），沿用",
       "source": "SMM 推算",
       "url": "https://news.metal.com/newscontent/104179347",
       "as_of": "2026-11-24",
@@ -1286,6 +1328,22 @@
     },
     {
       "region": "CN",
+      "gpu_key": "A800",
+      "term": "3y",
+      "price": 5.99,
+      "low": 5.99,
+      "high": 5.99,
+      "unit": "CNY/卡·h",
+      "channel": "market",
+      "basis": "published",
+      "method": "20 台现货、2 年起租 3.5 万÷8÷730（Mysteel 12/4）；实际 2 年期，归入 3 年档",
+      "source": "Mysteel",
+      "url": "https://suanli.mysteel.com/a/26120414/8B86D08B5ED6DCF4.html",
+      "as_of": "2026-12-04",
+      "confidence": "medium"
+    },
+    {
+      "region": "CN",
       "gpu_key": "RTX 5090",
       "term": "3y",
       "price": 2.89,
@@ -1294,9 +1352,9 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "published",
-      "method": "128 台现货 3 年闭口 1.69 万÷8÷730（Mysteel 12/4 标题）",
-      "source": "Mysteel（标题）",
-      "url": "https://suanli.mysteel.com/",
+      "method": "陕西 128 台 512G 现货 3 年闭口 1.69 万÷8÷730",
+      "source": "Mysteel",
+      "url": "https://suanli.mysteel.com/a/26120411/4E3DC0E04970F9C0.html",
       "as_of": "2026-12-04",
       "confidence": "medium"
     },
@@ -1320,8 +1378,8 @@
       "region": "CN",
       "gpu_key": "910B",
       "term": "3y",
-      "price": 2.55,
-      "low": 2.4,
+      "price": 2.52,
+      "low": 2.39,
       "high": 2.65,
       "unit": "CNY/卡·h",
       "channel": "market",
@@ -1342,7 +1400,7 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "published",
-      "method": "沿用：560T 年签 5.4 万÷8÷730，每台按 8 卡",
+      "method": "沿用：560T 年签 5.4 万÷8÷730",
       "source": "Mysteel",
       "url": "https://suanli.mysteel.com/a/26111210/CB7199936550469C.html",
       "as_of": "2026-11-12",
@@ -1352,13 +1410,13 @@
       "region": "CN",
       "gpu_key": "910C",
       "term": "3y",
-      "price": 9.0,
-      "low": 8.3,
-      "high": 9.42,
+      "price": 8.8,
+      "low": 8.33,
+      "high": 9.25,
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "estimate",
-      "method": "1 年价 9.25 ×（1−0% 至 10%），上沿取 9.42",
+      "method": "1 年价 9.25 ×（1−0% 至 10%）",
       "source": "Mysteel 推算",
       "url": "https://suanli.mysteel.com/a/26111210/CB7199936550469C.html",
       "as_of": "2026-11-12",
@@ -1374,7 +1432,7 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "deal",
-      "method": "沿用：行云科技与豆神智算签约，32 套、含税 2.99 亿元、5 年，假设每套 8 卡",
+      "method": "沿用：行云科技与豆神智算 32 套、含税 2.99 亿元、5 年，每套按 8 卡假设",
       "source": "行云科技公告（同花顺转载）",
       "url": "http://stock.10jqka.com.cn/20261123/c682124776.shtml",
       "as_of": "2026-11-23",
@@ -1390,7 +1448,7 @@
       "unit": "CNY/卡·h",
       "channel": "market",
       "basis": "deal",
-      "method": "金刚光伏孙公司与客户 B 签约：64 套智算服务器及配套，约 2.48 亿元、60 个月，即 2.48 亿÷64÷60≈6.46 万元/套·月，假设每套 8 卡÷730。机型未披露，可能是 A 系列或国产卡",
+      "method": "沿用：金刚光伏孙公司 64 套、约 2.48 亿元、60 个月，每套按 8 卡假设",
       "source": "同花顺问财摘要",
       "url": "http://news.10jqka.com.cn/20261201/c682399076.shtml",
       "as_of": "2026-12-01",
@@ -1399,61 +1457,81 @@
   ],
   "regulation": [
     {
+      "date": "2026-12-04",
+      "jurisdiction": "US",
+      "title": "参院银行委员会主席 Tim Scott 同意把对华芯片和设备限制写进 NDAA",
+      "summary": "Bloomberg 报道，国会离通过更严格的对华限制更近一步，涉及英伟达 AI 芯片和 ASML 设备，相关条款将并入必须通过的国防授权法案。具体条款（包括是否含远程访问）本期只看到摘要。",
+      "impact": "美国境内机房租给中资和第三方转租的立法风险明显上升；2027/1/3 本届国会结束前可能落地。",
+      "direction": "tighten",
+      "source": "Bloomberg",
+      "url": "https://bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+    },
+    {
+      "date": "2026-12-01",
+      "jurisdiction": "US",
+      "title": "英伟达停止游说反对 NDAA 芯片出口限制（Politico）",
+      "summary": "英伟达不再试图阻止拟写进 FY2027 NDAA 的芯片出口限制法案，其中包括《远程访问安全法》。",
+      "impact": "法案通过的阻力减小。",
+      "direction": "tighten",
+      "source": "FourWeekMBA 转述 Politico；CASRAI",
+      "url": "https://fourweekmba.com/ai-nvidia-eases-its-fight-on-ndaa-chip-curbs-politico-reports/"
+    },
+    {
       "date": "2026-12-03",
       "jurisdiction": "US",
-      "title": "黄仁勋出席参议院银行委员会公开听证",
-      "summary": "听证主题为监督美国出口管制，历时约 3 小时 12 分钟。议员重点追问芯片走私及相关关系问题。（本期仅见摘要）",
-      "impact": "国会推动把远程访问写入法律的压力上升；第三方转租和海外给中资用的通道审查会更严。",
+      "title": "报道：英伟达不向把一半以上 GPU 租给中资的客户供货",
+      "summary": "CNBC 援引消息源：英伟达不向超过 50% GPU 出租给中国企业的客户供货；远程访问新规已于 11/19 生效。",
+      "impact": "第三方转租的运营商会被要求压低中资客户占比，否则可能失去新卡供应。",
       "direction": "tighten",
-      "source": "ABC News；CBS News",
+      "source": "CNBC",
+      "url": "https://cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
+    },
+    {
+      "date": "2026-12-04",
+      "jurisdiction": "US",
+      "title": "英伟达延迟提交三季度 10-Q，披露财务内控存在重大缺陷",
+      "summary": "董事会对黄仁勋的调查发现财务报告内控存在重大缺陷，公司提交了延迟申报通知。",
+      "impact": "不直接影响供给，但出口合规和渠道审查可能更严。",
+      "direction": "neutral",
+      "source": "StockAnalysis；Mysteel 12/5 标题",
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+    },
+    {
+      "date": "2026-12-03",
+      "jurisdiction": "US",
+      "title": "黄仁勋出席参议院银行委员会听证（沿用）",
+      "summary": "议员重点追问芯片走私和出口管制执行。",
+      "impact": "推动远程访问立法。",
+      "direction": "tighten",
+      "source": "ABC News",
       "url": "https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia/?id=138611876"
     },
     {
       "date": "2026-12-01",
       "jurisdiction": "US",
-      "title": "BIS 发布远程访问规则 FAQ：新增活动没有 90 天宽限期",
-      "summary": "FAQ 确认：对新增或扩大给中资的算力访问不设 90 天宽限期，与芯片何时出口无关。存量超过门槛的机房须在 2027/2/17 前通过咨询意见申请授权，BIS 可以附报告条件批准，也可以拒绝。据报道，台湾服务器厂商因此暂停部分 AI 出货。",
-      "impact": "海外机房给中资用的通道实际上要先拿许可；台湾和东南亚的整机交付节奏放缓。",
+      "title": "BIS 远程访问规则 FAQ：新增活动没有 90 天宽限期（沿用）",
+      "summary": "给中资的新增算力访问不设宽限期；存量须在 2027/2/17 前申请授权；台湾服务器厂商暂停部分出货。",
+      "impact": "海外机房给中资用的通道实际上要先拿许可。",
       "direction": "tighten",
-      "source": "Watson Farley & Williams（12/4）；CASRAI；remio",
+      "source": "WFW；CASRAI",
       "url": "https://www.wfw.com/articles/ai-data-centres-in-asia-when-your-customers-trigger-a-us-export-licence/"
     },
     {
       "date": "2026-11-19",
       "jurisdiction": "US",
-      "title": "BIS 远程访问临时最终规则（91 FR 74970）生效",
-      "summary": "向美国境外机房供货时，如果知道该机房给总部在中国、澳门或其他 D:5 国家的企业（按最终母公司认定，香港算中国）提供的算力合计超过 1200 万 TPP（约 760 张 H100 或 200 张 B300），就需要许可。互联共享的多个机房合并计算，通过转售商或合资企业不能规避。仅用于商品推荐系统的用途可豁免但须报备。印尼、马来西亚、新加坡、泰国、巴西改为需许可、逐案审批，美资母公司的收货方按月报告后可豁免。11/19 前已在途货物须在 12/21 前完成交付。（原文仅见摘要）",
-      "impact": "海外机房给中资用改为需许可；从东南亚进货对中资实际上关闭；机房客户尽调缺失会被视为风险信号，供应商可能拒绝发货。",
+      "title": "BIS 远程访问临时最终规则生效（沿用）",
+      "summary": "海外机房给中资提供的算力超过 1200 万 TPP 需许可；印尼、马来西亚、新加坡、泰国、巴西改为逐案审批；在途货物须在 12/21 前完成交付。Compliance Week 12/3 提示，为相关企业融资的银行也面临合规风险。",
+      "impact": "东南亚给中资进货实际上关闭；融资端尽调加严。",
       "direction": "tighten",
-      "source": "WFW；Fenwick；SemiAnalysis",
-      "url": "https://www.wfw.com/articles/ai-data-centres-in-asia-when-your-customers-trigger-a-us-export-licence/"
-    },
-    {
-      "date": "2026-12-04",
-      "jurisdiction": "US",
-      "title": "《远程访问安全法》（H.R.2683）待参议院审议",
-      "summary": "众议院已于 2026/1/12 以 369 比 22 通过，参议院有同类法案 S.3519，支持者正推动并入 NDAA。法案会把远程访问（包括访问美国境内机房）明确纳入 BIS 许可和处罚范围。若在 2027/1/3 本届国会结束前未通过则自动失效。",
-      "impact": "美国境内机房租给中资目前不在新规范围内，但一旦法案通过就会被覆盖。",
-      "direction": "tighten",
-      "source": "Watson Farley & Williams",
-      "url": "https://www.wfw.com/articles/ai-data-centres-in-asia-when-your-customers-trigger-a-us-export-licence/"
-    },
-    {
-      "date": "2026-11-30",
-      "jurisdiction": "US",
-      "title": "英伟达扩大出口合规与芯片追踪计划（沿用）",
-      "summary": "要求非美国云服务商使用 Fleet Intelligence 追踪工具。Mysteel 解读认为 GPU 交付将转向全程可审计。",
-      "impact": "转租链条更透明；这是企业政策，不是 BIS 规则。",
-      "direction": "tighten",
-      "source": "CNBC；Mysteel 解读（12/2 标题）",
-      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+      "source": "WFW；Fenwick；Compliance Week",
+      "url": "https://www.complianceweek.com/regulatory-policy/new-bis-rule-targets-ai-chips-flowing-to-china-through-third-countries/"
     },
     {
       "date": "2026-11-17",
       "jurisdiction": "US",
-      "title": "英伟达确认停止对华供应 H200（沿用）",
+      "title": "英伟达停止对华供应 H200（沿用）",
       "summary": "下季度指引不含中国数据中心收入。",
-      "impact": "国内 H200 存量固定，支撑长协价格在 14.8 万–16.X 万元/台·月。",
+      "impact": "国内 H200 存量固定。",
       "direction": "tighten",
       "source": "腾讯新闻",
       "url": "https://news.qq.com/rain/a/20261118A0CA7A00"
@@ -1461,31 +1539,41 @@
     {
       "date": "2026-12-01",
       "jurisdiction": "US",
-      "title": "S&P Global Platts 推出美国 GPU 租赁价格评估",
-      "summary": "每天发布 16 个价格，覆盖 H100/H200/B200/B300 SXM 的按需和可中断服务。具体评估数值本期仍未获取。",
-      "impact": "出现第三方估值基准，价格更透明，价差会被压缩。",
+      "title": "S&P Global Platts 推出美国 GPU 租赁价格评估（沿用）",
+      "summary": "每天 16 个价格，覆盖 H100/H200/B200/B300 的按需和可中断服务；The Inference 指出评估只基于挂牌报价，不含照付不议合同。",
+      "impact": "价格更透明，价差会被压缩。",
       "direction": "neutral",
-      "source": "PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/sp-global-energy-launches-platts-us-gpu-compute-price-assessments-to-improve-market-transparency-302953324.html"
+      "source": "PR Newswire；The Inference",
+      "url": "https://theinference.org/article/s-p-global-s-platts-prints-16-daily-gpu-hour-prices-coreweave-s-4-35-billion-loan-cites-none"
     },
     {
       "date": "2026-12-04",
       "jurisdiction": "CN",
       "title": "工信部印发《关于规范互联网数据中心业务计费管理工作的通知》",
-      "summary": "要求做好云服务、算力服务的计费合规治理，探索统一的 IDC 标准计费单位，并有序开展词元（token）计费试点。",
-      "impact": "国内算力转租的计费和合同将更标准化，不透明的加价空间收窄。",
+      "summary": "推动云服务、算力服务、Token 服务合规计费；要求计费准确、透明展示。",
+      "impact": "国内转租的计费和合同更标准化，不透明的加价空间收窄。",
       "direction": "neutral",
-      "source": "网易（智通财经）",
-      "url": "https://www.163.com/dy/article/LDANQCJK05198UNI.html"
+      "source": "新浪科技（经济参考报）",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkayizs8778100.shtml"
+    },
+    {
+      "date": "2026-12-02",
+      "jurisdiction": "CN",
+      "title": "迈信林解除与行云科技的 8.9 亿元算力设备采购合同",
+      "summary": "约定交付期过后仍未收到任何货物，要求 12/11 前返还 2.67 亿元订金并支付违约金。",
+      "impact": "市场事件，不是政策。凸显 GPU 期货单的交付和对手方风险。",
+      "direction": "neutral",
+      "source": "21 经济网",
+      "url": "https://www.21jingji.com/article/20261203/herald/e6bb42144d6635cf46c48e0c7a550fb2.html"
     },
     {
       "date": "2026-11-26",
       "jurisdiction": "CN",
-      "title": "广东印发《算力发展“十五五”规划》（沿用，未核实原文）",
-      "summary": "规划要求提升国产化替代水平。本期没有检索到新的国家级政策。",
-      "impact": "利好昇腾等国产算力。",
+      "title": "广东《算力发展“十五五”规划》（沿用，原文未核实）",
+      "summary": "要求提升国产化替代水平。",
+      "impact": "利好国产算力。",
       "direction": "neutral",
-      "source": "Mysteel 日报标题（11/26）",
+      "source": "Mysteel 日报标题",
       "url": "https://suanli.mysteel.com/"
     }
   ],
@@ -1494,14 +1582,14 @@
       "route": "美国境内机房租给中资",
       "status": "open",
       "since": "上期",
-      "note": "新规未覆盖，但远程访问法或并入NDAA，风险高",
-      "url": "https://www.wfw.com/articles/ai-data-centres-in-asia-when-your-customers-trigger-a-us-export-licence/"
+      "note": "现行规则未覆盖，但 NDAA 加严条款风险很高",
+      "url": "https://bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
     },
     {
       "route": "海外机房→中资",
       "status": "license",
       "since": "2026-11-19",
-      "note": "超1200万TPP需许可，新增无宽限期",
+      "note": "超过 1200 万 TPP 需许可，新增访问无宽限期",
       "url": "https://www.wfw.com/articles/ai-data-centres-in-asia-when-your-customers-trigger-a-us-export-licence/"
     },
     {
@@ -1522,42 +1610,42 @@
       "route": "第三方转租",
       "status": "license",
       "since": "2026-11-19",
-      "note": "间接提供也计入，转售或合资不能规避",
-      "url": "https://www.wfw.com/articles/ai-data-centres-in-asia-when-your-customers-trigger-a-us-export-licence/"
+      "note": "间接提供也计入；中资占比超 50% 或被断供",
+      "url": "https://cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
     },
     {
-      "route": "国产卡（昇腾 910B/910C/950）",
+      "route": "国产卡（昇腾 910B/910C/950、昆仑芯）",
       "status": "open",
       "since": "上期",
-      "note": "SMM 12/3 指数持平，有950DT报盘",
-      "url": "https://hq.smm.cn/aidc"
+      "note": "Mysteel 12/4 指数持平，昆仑芯报盘活跃",
+      "url": "https://suanli.mysteel.com/a/26120417/E4393C4D9D24576A.html"
     }
   ],
   "opportunities": [
     {
-      "title": "美国 B300：签长约做买方，拆成短租卖出，不囤硬件",
-      "detail": "Ornn 现货成交价 10.73，3 年批发中位 5.54，价差约 5.19 美元/卡·时，相当于每台 8 卡机每月约 3.03 万美元。但最便宜的 spot（UpCloud）只有 5.99，零售下限已贴近批发价，必须保证上下游期限对等。买 8 卡整机（52.3 万美元，每卡 6.53 万）：按 10.73 满租约 8.3 个月毛回本，按 3 年批发价约 16.2 个月（未扣电费和机房费）。",
-      "basis": "Ornn 12/3；SAVRN 12/3；Tech Insider HGX B300 522,559 美元"
+      "title": "美国 B300：签长约做买方、拆短租卖出，但零售价开始松动",
+      "detail": "Ornn 成交价 10.74，3 年批发中位 5.54，价差 5.20 美元/卡·时，相当于每台 8 卡机每月约 3.04 万美元。但 SAVRN 挂牌中位跌 3.8% 至 10.53，getdeploying 中位只有 9.90，Spheron spot 5.84 已贴近批发价。下游合同至少要锁 6–12 个月，避免上游 3 年、下游按天的期限错配。买 HGX B300（52.3 万美元，每卡 6.53 万）：按 10.74 满租约 8.3 个月毛回本，按 5.54 约 16.2 个月（未扣电费和机房费）。",
+      "basis": "Ornn 12/4；SAVRN 12/5；getdeploying 12/5；Tech Insider"
     },
     {
-      "title": "美国 H200 继续走弱，只做短期周转",
-      "detail": "Ornn H200 跌 4.7% 至 6.44，挂牌中位 5.00，Civo 1 年价 3.19。每卡按 3.75 万美元算：按 6.44 回本约 8.0 个月，按 5.00 约 10.3 个月，按 1 年长约价约 16.1 个月。H100 小幅反弹到 2.92，属于低位震荡，不改变趋势。",
-      "basis": "Ornn 12/3；SAVRN 12/3；Thunder Compute"
+      "title": "美国 H200 跌近 30 天低点，只做短期周转，不囤卡",
+      "detail": "Ornn H200 跌 5.7% 至 6.07，30 天区间 5.79–7.75；挂牌中位 5.00，Civo 1 年 3.19。按 Thunder 每卡 3.75 万算：按 6.07 回本约 8.5 个月，按 5.00 约 10.3 个月，按 1 年长约约 16.1 个月。Bizon 整机 25.27 万（每卡 3.16 万）可缩短到约 7.1 个月（按 6.07）或 13.6 个月（按 3.19）。WSJ 报道 OpenAI 营收不及预期，12/4 算力链大跌，需求端的尾部风险上升。",
+      "basis": "Ornn 12/3–12/4；SAVRN 12/5；Thunder Compute；Bizon；选股通 12/4 复盘"
     },
     {
-      "title": "国内 H200：已有设备锁 3 年期，不要按现价进新货",
-      "detail": "3 年期 16.X 万高于 5 年闭口 14.8 万–15.6 万元/台·月，期限越短溢价越高，已有设备优先签 3 年。SMM 观察到小批量报价比批量贵 2%，可拆成小批出租。进新货：680 万÷15.6 万约 43.6 个月毛回本，按 14.8 万约 45.9 个月，不划算。",
-      "basis": "Mysteel 12/4 标题；SMM 12/3 午评；Mysteel H200 680 万（11/26）"
+      "title": "国内 H200：已有设备锁 3 年期并要求预付，不要按现价进新货",
+      "detail": "3 年期 16+ 万（押二付一、预付）高于 5 年闭口 14.8 万，期限越短溢价越高。进新货：68X 万÷16 万约 42.5 个月毛回本，按 14.8 万约 45.9 个月。Mysteel 地区评估价只有 17.32 元/卡·时（约 10.1 万/台·月），说明散单成交可能远低于大单报价，下行风险大。",
+      "basis": "Mysteel 12/4（两篇原文和日报）；SMM 12/2–12/3"
     },
     {
-      "title": "国产卡和消费级卡回本最短，但要防价格回落",
-      "detail": "910B4 二手整机 34 万÷年租 1.55 万约 22 个月；910C 560T 190 万÷5.4 万约 35 个月；RTX 5090 八卡 61 万÷3 年闭口 1.69 万约 36 个月。通道开放，工信部计费新规也利好合规出租方。风险：钛媒体报道某显卡两周跌 4000 元，江苏一家上市公司 12/1 解除 8.9 亿元算力服务器采购合同。买进后最好先锁 1 年以上合同。",
-      "basis": "Mysteel 11/16、12/4；SMM 11/26；钛媒体 12/3"
+      "title": "国产卡和 5090 回本最快，但要防对手方违约",
+      "detail": "910B4 二手 34 万÷年租 1.55 万约 22 个月；910C 现货 190 万÷5.4 万约 35 个月（按集采价 215 万约 40 个月）；RTX 5090 八卡 61 万÷3 年闭口 1.69 万约 36 个月。字节 Seed 表态会用国产卡做大规模训练，需求有支撑。风险：5090 按需价单日跌 3.72%；迈信林因迟迟未交货解约 8.9 亿元合同，期货单务必选强主体直签并分期付款。",
+      "basis": "Mysteel 11/12、11/16、12/4、12/5；SMM 11/30；21 经济网 12/3"
     },
     {
-      "title": "中美价差不能套利；东南亚的合规算力有溢价",
-      "detail": "国内 H200 租金折约 3.98 美元，低于美国 6.44，硬件套利只能走违规通道，在 BIS 新规、英伟达追踪工具和国会听证三重收紧下不建议参与。合规方向：东南亚的美资背景运营商可按月报告获得豁免；马来西亚产能满租到 2027 年三、四季度，非中资客户租金有溢价。前提是做好客户尽调，让中资访问量保持在 1200 万 TPP 门槛以下。",
-      "basis": "WFW 12/4；SMM 12/2 马来西亚满租；汇率 6.7050"
+      "title": "中美价差不能套利；东南亚合规算力有溢价",
+      "detail": "国内 H200 折约 3.98 美元/卡·时，低于美国 Ornn 的 6.07，硬件套利只能走违规通道，不建议参与。合规方向：越南 Viettel H200 挂牌约 5.68 美元/卡·时（长约约 5.34），马来西亚多家机房已满租；做非中资客户、把中资占比压在 50% 以下、中资算力低于 1200 万 TPP，可以吃到区域溢价。",
+      "basis": "SMM 12/2；CNBC 12/3；WFW 12/4；汇率 6.7050"
     }
   ]
 }
