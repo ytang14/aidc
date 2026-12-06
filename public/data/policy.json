@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-05T23:15:22+00:00",
-  "day": "2026-12-05",
+  "updated_at": "2026-12-06T23:17:10+00:00",
+  "day": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-04",
+      "jurisdiction": "US",
+      "topic": "vendor",
+      "title": "纽时报道：英伟达忽视客户涉华预警",
+      "summary": "据二手转述，《纽约时报》报道英伟达没有及时处理Megaspeed等客户的中国关联。这是媒体报道，不是官方结论；纽约时报原文未打开。",
+      "impact": "可能促使英伟达对与中国有关联的算力租赁客户加强尽调。",
+      "direction": "neutral",
+      "source": "Crypto Briefing（转述纽约时报）",
+      "url": "https://cryptobriefing.com/nvidia-faces-scrutiny-over-china-ties-amid-us-export-restrictions-nyt/",
+      "id": "nvda-nyt-china-ties-report",
+      "first_seen": "2026-12-06",
+      "last_update": "2026-12-06",
+      "update_note": ""
+    },
     {
       "date": "2026-12-04",
       "jurisdiction": "Other",
@@ -22,15 +37,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "六大电网运营商提交大负荷接入电价规则",
-      "summary": "六大RTO/ISO均已按FERC 6/18说明理由令提交大负荷接入tariff提案，FERC尚未裁决，共同方向是由触发电网升级的负荷承担成本。其中PJM门槛为50MW并采用12个月联合研究流程，MISO审查费25万美元，SPP设每MW 50万美元安全港上限；FERC已就MISO两项申报发出缺陷函。",
-      "impact": "美国新建机房的并网成本和接入周期将更多由项目方自己承担。",
-      "direction": "tighten",
+      "summary": "FERC于11/30和12/1对MISO的ER27-25（LARS）和ER26-3650（大负荷可靠性要求）两份申报发出补件函；多个案号的意见截止日有人申请延期，截至12/2均未获批。这些仍是提议中的tariff，FERC尚未裁决。",
+      "impact": "大负荷接入规则落地可能推迟，在美新建机房并网的时间表仍不确定。",
+      "direction": "neutral",
       "source": "Foley",
       "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/",
       "id": "us-ferc-large-load-tariffs",
       "first_seen": "2026-12-05",
-      "last_update": "2026-12-05",
-      "update_note": ""
+      "last_update": "2026-12-06",
+      "update_note": "FERC对MISO两份申报发出补件函；SPP、MISO、CAISO区域输电方及ISO-NE的意见截止日均有人申请延期，尚未获批。"
     },
     {
       "date": "2026-12-02",
@@ -67,15 +82,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "多地酝酿数据中心暂停令（二手来源）",
-      "summary": "德州Denton市议会12/1全票通过90天暂停令，新数据中心申请一律不批；报道称德州已有10个市县暂停，Fort Worth也在考虑。康州Cromwell 12/3全票通过6个月暂停令，针对Global Common拟建项目；俄勒冈Salem将于12/7审议是否延长现行暂停令。",
-      "impact": "美国地方暂停令扩散，增加新建机房选址和审批的不确定性。",
+      "summary": "德州Denton于12/1一致通过90天暂停令；康州Cromwell规划与分区委员会12/3一致通过6个月暂停令。",
+      "impact": "新增地方暂停令会限制在美选址建机房的可选地点。",
       "direction": "tighten",
-      "source": "CBS News Texas / CT Mirror / Salem Reporter",
-      "url": "https://www.cbsnews.com/texas/news/denton-data-center-moratorium-12-2-2026/",
+      "source": "CBS News / CT Mirror",
+      "url": "https://ctmirror.org/2026/12/04/cromwell-enacts-six-month-moratorium-on-data-centers/",
       "id": "us-dc-local-moratoria-1130",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-05",
-      "update_note": "已有一手地方报道：Denton通过90天暂停令，Cromwell通过6个月暂停令，Salem 12/7审议延期。"
+      "last_update": "2026-12-06",
+      "update_note": "Denton、Cromwell已通过暂停令；Raleigh 6个月暂停进入修订规则阶段（二手来源）；二手汇总称截至12/2至少6个州有部分暂停仍在生效。"
     },
     {
       "id": "nvda-contract-sublease-restriction",
@@ -112,15 +127,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "国会排期英伟达闭门会和听证",
-      "summary": "黄仁勋12/3在参议院银行委员会听证中称“了解最终用户非常复杂，我们没有能做到这一点的系统”，并表示英伟达越来越多地核查客户的客户；据NPR报道，他首次公开承认芯片被走私进中国。卢特尼克退出原定12/10公开听证，改为12/17出席，公开还是闭门说法不一。",
-      "impact": "CEO宣誓承认无法核查云端最终用户，同时说核查正延伸至下游，转租通道的尽调和合同限制可能继续收紧（研究者判断，未见英伟达正式公告）。",
-      "direction": "tighten",
-      "source": "Senate Banking Committee / Tech Policy Press / NPR",
-      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "summary": "黄仁勋12/3出席参议院银行委员会公开听证“Protecting America's AI Advantage: Oversight of U.S. Export Controls”，书面证词称当时不认为Megaspeed在向中国转运芯片，现场首次公开承认英伟达芯片确有被走私进中国；12/1他已在众议院接受闭门询问。这只是证词，没有新规则，也没有宣布新的执法行动。",
+      "impact": "国会对转租和转运渠道的监督压力上升，neocloud面临的客户背景审查预计会更严。",
+      "direction": "neutral",
+      "source": "Senate Banking Committee / NPR / CNBC",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
       "id": "us-congress-nvidia-hearings",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-05",
-      "update_note": "12/3黄仁勋公开作证，当庭确认Megaspeed时间线（商务部2025年5月调取交易记录，英伟达6月将其列入禁售名单）；卢特尼克改为12/17作证，形式待确认。"
+      "last_update": "2026-12-06",
+      "update_note": "12/3黄仁勋公开作证并承认芯片被走私入华；另据加密媒体转述，彭博将GB300 NVL72机柜与上海一数据中心关联（彭博原文未核实）；卢特尼克在X上确认将出席12/17公开听证，委员会正式通知尚未看到。"
     },
     {
       "date": "2026-11-23",
@@ -188,14 +203,14 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS 远程访问规则生效（11/16 公布）",
-      "summary": "规则序言要求数据中心90天内取得许可证，FAQ改为通过§748.3(c)提交咨询意见申请、由BIS逐案决定；宽限期只覆盖存量，11/19后新开始向D:5实体提供的远程访问直接适用§744.24许可要求，向D:5实体提供的算力合计不超过1,200万aggregate TPP则无需授权（关联数据中心合并计算）。违反§744.23的只有商业推荐系统部分可在2/17前申请授权，其余应提交自愿披露；在途货物豁免截至12/21，仅适用于实体货物。",
-      "impact": "向D:5实体新增转租算力已无宽限，存量服务也需逐案取得BIS意见，转租通道合规成本上升。",
+      "summary": "规则原文规定在途货物须在公布后30天内完成，征求意见期为公布后60天；该规则于11/19在Federal Register公布。",
+      "impact": "规则不区分GPUaaS和neocloud；只提供场地、不持有也不分配芯片的纯托管方无需申请许可，但可能被上游要求配合做KYC（律所解读）。",
       "direction": "tighten",
-      "source": "BIS FAQ",
-      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+      "source": "BIS / Kirkland / Akin",
+      "url": "https://www.bis.gov/media/documents/rin-0694-ak50.pdf",
       "first_seen": "2026-11-24",
-      "last_update": "2026-12-05",
-      "update_note": "12/1 BIS发布FAQ，将90天宽限期的口径从“取得许可证”改为提交咨询意见申请，并明确1,200万TPP门槛。"
+      "last_update": "2026-12-06",
+      "update_note": "在途货物豁免截止日更正为2026-12-19（原记为12-21）；补充征求意见截止日为2027-01-18或01-19，律所写法不一，以FR的DATES栏为准；BIS 2009、2011、2014年“算力服务不算出口”的咨询意见没有撤回。"
     },
     {
       "id": "nvda-h200-china-shipment-halt",
@@ -261,111 +276,132 @@
   "calendar": [
     {
       "date": "2026-12-07",
-      "title": "FERC大负荷tariff意见截止（PJM ER27-522、NYTOs ER27-529/518等）",
-      "why": "决定数据中心并网成本分摊规则；其中MISO ER27-527已申请延至1/15，CAISO区内输电商已申请延至12/16。",
+      "title": "FERC意见截止：PJM ER27-522、NYTOs ER27-529/518、MISO ER27-527、CAISO区域多家输电方",
+      "why": "大负荷接入电价规则的意见截止节点，MISO和CAISO输电方有人申请延期。",
       "source": "Foley",
       "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
     },
     {
       "date": "2026-12-07",
-      "title": "Salem市议会审议延长数据中心暂停令",
-      "why": "是否再延约6个月，同时听取数据中心工作组的监管建议。",
-      "source": "Salem Reporter",
-      "url": "https://www.salemreporter.com/2026/12/04/city-meeting-salem-city-council-will-consider-extending-data-center-moratorium/"
+      "title": "St. Cloud（明州）市议会提出1年数据中心暂停令",
+      "why": "新的地方暂停令提案（二手来源）。",
+      "source": "WiseVoter",
+      "url": "https://wisevoter.com/world/us/mn/saint-cloud/2026/12/04/st-cloud-data-center-moratorium-council"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Weymouth（麻州）镇议会继续审议12个月数据中心暂停令",
+      "why": "又一地可能出台数据中心暂停令。",
+      "source": "Mass Daily News",
+      "url": "https://www.massdailynews.com/2026/12/03/weymouth-data-center-moratorium-molisse-town-council"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Pittsburg（加州）特别会议讨论将暂停令延长至1年",
+      "why": "如不延长，现行暂停令将于12/10到期。",
+      "source": "Contra Costa News",
+      "url": "https://contracosta.news/2026/12/06/pittsburg-looks-to-extend-data-center-moratorium/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "San Jose市议会表决更严格的数据中心规定，现行3周暂停当天到期",
+      "why": "关系到湾区数据中心建设门槛。",
+      "source": "The Bay Area Brief",
+      "url": "https://thebayareabrief.com/articles/san-jose-residents-data-center-moratorium-ahead-of-dec-8-2026"
     },
     {
       "date": "2026-12-09",
       "title": "FERC意见截止：SPP ER27-559",
-      "why": "涉及SPP每MW 50万美元安全港上限；已申请延至12/21或1/15。",
+      "why": "有人申请延期，截止日可能变动。",
       "source": "Foley",
       "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
     },
     {
       "date": "2026-12-10",
       "title": "FERC意见截止：SPP ER27-577、ER27-578",
-      "why": "SPP大负荷接入规则；已申请延至12/21或1/15。",
+      "why": "有人申请延期，截止日可能变动。",
       "source": "Foley",
       "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
     },
     {
-      "date": "2026-12-14",
-      "title": "FERC意见截止：NYISO ER27-517",
-      "why": "纽约大负荷接入规则。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
+      "date": "2026-12-10",
+      "title": "Pittsburg（加州）数据中心暂停令到期（如未延长）",
+      "why": "决定当地是否恢复受理数据中心项目。",
+      "source": "Contra Costa News",
+      "url": "https://contracosta.news/2026/12/06/pittsburg-looks-to-extend-data-center-moratorium/"
     },
     {
       "date": "2026-12-16",
       "title": "FERC意见截止：CAISO ER27-532、MISO ER27-526等",
-      "why": "加州及MISO大负荷接入规则；MISO ER27-526已申请延至1/15。",
+      "why": "MISO有人申请延期。",
       "source": "Foley",
       "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
     },
     {
       "date": "2026-12-17",
-      "title": "NERC大负荷可靠性标准（RD27-3）意见截止",
-      "why": "影响数据中心并网的可靠性要求。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
+      "title": "卢特尼克在参议院银行委员会公开作证",
+      "why": "商务部长将就对华芯片出口管制接受公开质询；委员会正式通知尚未看到。",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/senate/6256938-tillis-asks-to-subpoena-lutnick-for-senate-hearing/"
     },
     {
-      "date": "2026-12-17",
-      "title": "卢特尼克在参议院银行委员会作证（公开或闭门待确认）",
-      "why": "商务部长将就对华芯片出口管制接受宣誓质询。",
-      "source": "Reuters/US News",
-      "url": "https://www.usnews.com/news/politics/articles/2026-12-02/lutnick-to-testify-before-senate-banking-committee-on-december-17"
-    },
-    {
-      "date": "2026-12-21",
+      "date": "2026-12-19",
       "title": "远程访问规则在途货物豁免截止",
-      "why": "只适用于实体货物，不适用于远程访问；以BIS FAQ的12/21为准（Kirkland写为12/19）。",
-      "source": "BIS FAQ",
-      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "authorized IC designer身份过渡截止",
-      "why": "此后须有一份在审的approved IC designer申请才能保留身份，申请后180天失效。",
+      "why": "此后未完成的在途货物需按新规申请许可（原记为12-21，已更正）。",
       "source": "Kirkland",
       "url": "https://www.kirkland.com/publications/kirkland-alert/2026/11/bis-closes-the-remote-access-gap"
     },
     {
+      "date": "2026-12-21",
+      "title": "St. Cloud暂停令公开听证和最终表决",
+      "why": "决定该地是否实施1年暂停令（二手来源）。",
+      "source": "WiseVoter",
+      "url": "https://wisevoter.com/world/us/mn/saint-cloud/2026/12/04/st-cloud-data-center-moratorium-council"
+    },
+    {
       "date": "2027-01-14",
       "title": "FERC意见截止：ISO-NE ER27-484",
-      "why": "新英格兰大负荷接入规则；原定12/4，延期申请待批。",
+      "why": "只有延期申请获批后这一日期才成立。",
       "source": "Foley",
       "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
     },
     {
-      "date": "2027-01-15",
-      "title": "FERC意见截止：PJM ER27-531、ER27-520",
-      "why": "涉及PJM 50MW门槛及发电与负荷联合研究流程。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
-    },
-    {
-      "date": "2027-01-19",
-      "title": "Salem现行数据中心暂停令到期",
-      "why": "除非12/7获批延长。",
-      "source": "Salem Reporter",
-      "url": "https://www.salemreporter.com/2026/12/04/city-meeting-salem-city-council-will-consider-extending-data-center-moratorium/"
+      "date": "2027-01-18",
+      "title": "远程访问规则征求意见截止（RIN 0694-AK50）",
+      "why": "算力租赁业者可借此提出意见；律所写法为1/18或1/19，以FR为准。",
+      "source": "BIS",
+      "url": "https://www.bis.gov/media/documents/rin-0694-ak50.pdf"
     },
     {
       "date": "2027-02-17",
       "title": "存量D:5远程访问90天宽限期截止",
-      "why": "FAQ口径为须在此前提交咨询意见申请，由BIS逐案决定能否继续服务。",
-      "source": "BIS FAQ",
-      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
+      "why": "现有面向受限主体的远程访问安排须在此日前合规。",
+      "source": "Kirkland",
+      "url": "https://www.kirkland.com/publications/kirkland-alert/2026/11/bis-closes-the-remote-access-gap"
+    },
+    {
+      "date": "2027-03-02",
+      "title": "Raleigh数据中心暂停公开听证",
+      "why": "6个月暂停进入修订规则阶段，最终决定定于2027-04-06（二手来源）。",
+      "source": "GSM Global News",
+      "url": "https://gsmglobalnews.com/article/d20261204-city-raleigh1.html"
+    },
+    {
+      "date": "2027-04-06",
+      "title": "Raleigh数据中心暂停最终决定",
+      "why": "决定该市数据中心规则走向（二手来源）。",
+      "source": "GSM Global News",
+      "url": "https://gsmglobalnews.com/article/d20261204-city-raleigh1.html"
     }
   ],
   "today": {
     "new": [
-      "us-ferc-large-load-tariffs"
+      "nvda-nyt-china-ties-report"
     ],
     "updated": [
       "us-congress-nvidia-hearings",
-      "nvda-h200-china-shipment-halt",
       "us-bis-remote-access-rule",
+      "us-ferc-large-load-tariffs",
       "us-dc-local-moratoria-1130"
     ],
     "note": ""
