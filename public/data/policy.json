@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-08T23:14:14+00:00",
-  "day": "2026-12-08",
+  "updated_at": "2026-12-09T23:14:20+00:00",
+  "day": "2026-12-09",
   "items": [
+    {
+      "date": "2026-12-09",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "Hawley提出联邦AI数据中心暂停法案",
+      "summary": "法案要求新建或升级AI数据中心暂停一年，除非满足承担全部电力成本、披露财政激励、社区意见渠道、不得要求保密协议、征地按市价150%补偿等五项条件；据二手报道门槛为20MW及以上。目前仅提出，尚无委员会排期。",
+      "impact": "若推进，将显著抬高在美国新建或扩建AI机房的成本和门槛。",
+      "direction": "tighten",
+      "source": "参议员Hawley办公室新闻稿、TechCrunch",
+      "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+      "id": "us-hawley-ai-datacenter-moratorium-bill",
+      "first_seen": "2026-12-09",
+      "last_update": "2026-12-09",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-08",
+      "jurisdiction": "US",
+      "topic": "congress",
+      "title": "NDAA草案纳入AI芯片出口管制条款",
+      "summary": "众参两院12-08晚各自公布NDAA草案，芯片条款相同，包括高端芯片对受关注国家逐案许可、芯片定位追踪（Chip Security Act）、盟友跟进设备管制（MATCH Act）等；条款数量各家说法不一（三个或四个法案）。草案尚未生效，两院须各自通过修订文本，参议员另发布了竞争版本。",
+      "impact": "若Remote Access Security Act写入法律，云租赁远程访问限制将从BIS规则变为法定义务，日后放宽空间更小。",
+      "direction": "tighten",
+      "source": "CNBC、Semafor、Quartz、Bloomberg",
+      "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+      "id": "us-ndaa-ai-chip-export-controls",
+      "first_seen": "2026-12-09",
+      "last_update": "2026-12-09",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-08",
+      "jurisdiction": "US",
+      "topic": "export-control",
+      "title": "BIS将叙利亚调入B组国家",
+      "summary": "叙利亚从E:1和D:5组移出并调入B组，EAR99物项一般不再需要许可；CCL管制和第744部分最终用户、最终用途管制照样适用。",
+      "impact": "高端算力管制未放松，对算力租赁和转租通道基本无影响。",
+      "direction": "loosen",
+      "source": "KPMG、CASRAI",
+      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-eases-export-controls-Syria.html",
+      "id": "us-bis-syria-country-group-b",
+      "first_seen": "2026-12-09",
+      "last_update": "2026-12-09",
+      "update_note": ""
+    },
     {
       "date": "2026-12-07",
       "jurisdiction": "US",
@@ -82,15 +127,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "六大电网运营商提交大负荷接入电价规则",
-      "summary": "FERC于11/30和12/1对MISO的ER27-25（LARS）和ER26-3650（大负荷可靠性要求）两份申报发出补件函；多个案号的意见截止日有人申请延期，截至12/2均未获批。这些仍是提议中的tariff，FERC尚未裁决。",
-      "impact": "大负荷接入规则落地可能推迟，在美新建机房并网的时间表仍不确定。",
+      "summary": "六大电网运营商向FERC提交大负荷接入电价规则。",
+      "impact": "影响美国数据中心接入电网的成本分摊。",
       "direction": "neutral",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/",
+      "source": "NAM",
+      "url": "https://nam.org/nam-urges-ferc-to-refine-large-load-tariff-proposals/",
       "id": "us-ferc-large-load-tariffs",
       "first_seen": "2026-12-05",
-      "last_update": "2026-12-06",
-      "update_note": "FERC对MISO两份申报发出补件函；SPP、MISO、CAISO区域输电方及ISO-NE的意见截止日均有人申请延期，尚未获批。"
+      "last_update": "2026-12-09",
+      "update_note": "12-09美国制造商协会向FERC提交动议，要求按谁造成成本谁承担原则修改大负荷电价方案，不让其他用户类别补贴数据中心。"
     },
     {
       "date": "2026-12-02",
@@ -127,15 +172,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "多地酝酿数据中心暂停令（二手来源）",
-      "summary": "St. Cloud（明尼苏达）12-07提出一年期暂停令，12-21听证；Rapid City（南达科他）否决6个月暂停令但一读通过禁止超大规模数据中心的临时条例；Dickson（田纳西）暂停令延长6个月；Sutton（马萨诸塞）拟提12个月暂停令。",
-      "impact": "多地限制或暂停新建数据中心，在美选址需逐地核查地方规定。",
+      "summary": "多地酝酿数据中心暂停令。",
+      "impact": "地方层面在美建机房的不确定性上升。",
       "direction": "tighten",
-      "source": "KNSI；KOTA；WSMV；Yahoo News",
-      "url": "https://knsiradio.com/2026/12/07/875416/",
+      "source": "Strisker newsletter汇总（二手）",
+      "url": "https://writing.strisker.com/data-centers-daily-notes-december-09-2026/",
       "id": "us-dc-local-moratoria-1130",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-08",
-      "update_note": "12-07/08 St. Cloud提出暂停令、Rapid City推进限制条例、Dickson延长暂停令、Sutton拟提案。"
+      "last_update": "2026-12-09",
+      "update_note": "伊利诺伊州众议员提出数据中心持证运营和全州暂停超大规模设施两项法案，爱荷华州Dickinson县全票将暂停令延长90天，华盛顿州Snohomish县考虑延长6个月至2027年6月。"
     },
     {
       "id": "nvda-contract-sublease-restriction",
@@ -143,14 +188,14 @@
       "jurisdiction": "US",
       "topic": "vendor",
       "title": "芯片销售方告知 neocloud：只要有算力租给中国公司就买不到英伟达芯片",
-      "summary": "CNBC 11/26 报道，两名知情人士称，新规公布后芯片销售方向 neocloud 传达：只要有任何算力会租给中国公司，就买不到英伟达芯片；报道称此前英伟达的口径是不卖给把超过50% GPU 租给中国公司的客户。报道用词是“messaging”，没有说是否写入合同；英伟达和 BIS 未立即回应置评。新规原文门槛为向中国或D:5总部企业提供超过12,000,000 aggregate TPP算力。",
-      "impact": "厂商实际要求严于规则，做中美算力租赁的neocloud一旦有任何中国租户即可能断供。",
+      "summary": "芯片销售方告知neocloud，只要有算力租给中国公司就买不到英伟达芯片。",
+      "impact": "转租给中国客户的通道被供应端切断。",
       "direction": "tighten",
-      "source": "CNBC（原文页未能直接读取，日期取自原文链接，措辞据 Longbridge 11/26 转载核对）",
-      "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+      "source": "The Register",
+      "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
       "first_seen": "2026-11-24",
-      "last_update": "2026-12-04",
-      "update_note": "12/04 核对：报道日期由 11-18 更正为 11-26，来源由 Newsquawk 转述改为 CNBC 原文链接；标题去掉“合同条款”，报道没有说这是合同条款。"
+      "last_update": "2026-12-09",
+      "update_note": "补记11-30：英伟达声明要求美国以外neocloud部署Fleet Intelligence服务以识别定位设备、配合BIS审计，并加强客户现场合规检查；另有约11-29传闻称英伟达要求neocloud先交客户清单才分配GPU。"
     },
     {
       "date": "2026-11-25",
@@ -172,15 +217,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "国会排期英伟达闭门会和听证",
-      "summary": "原定12-10的公开听证取消，一度改为闭门询问，最终确认12-17公开作证；参议院银行委员会12-03投票授权可对其发传票。",
-      "impact": "听证可能牵出对华许可和执法口径的新信息，影响转租通道的政策预期。",
-      "direction": "neutral",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/saradorn/2026/12/03/senate-panel-tees-up-subpoena-for-lutnick/",
+      "summary": "国会排期英伟达闭门会和听证。",
+      "impact": "国会对英伟达及芯片转运的审查加压，推动立法收紧。",
+      "direction": "tighten",
+      "source": "N Globe News、Yahoo Finance",
+      "url": "https://nglobenews.com/en/article/us-congress-ndaa-chip-export-controls-china-2026-12-04",
       "id": "us-congress-nvidia-hearings",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-08",
-      "update_note": "参议院银行委员会12-03授权传票，卢特尼克确认12-17公开作证。"
+      "last_update": "2026-12-09",
+      "update_note": "补记12-03：参议院银行委员会主席Tim Scott同意将三项芯片法案附进NDAA；黄仁勋当天出席该委员会听证，据N Globe报道首次在国会承认相信装有英伟达芯片的电脑曾被转运到中国。"
     },
     {
       "date": "2026-11-23",
@@ -248,14 +293,14 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS 远程访问规则生效（11/16 公布）",
-      "summary": "FAQ写明90天宽限期覆盖11-19时已向D:5实体提供超过1,200万aggregate TPP远程访问的数据中心，以及仅因\"商业推荐系统\"违反§744.23的情况，授权通过咨询意见申请取得；11-19之后开始的远程访问无宽限期，豁免条款只适用实物货物。",
-      "impact": "新开的对华远程算力租赁无缓冲，存量业务须在宽限期内走咨询意见路径。",
+      "summary": "BIS远程访问规则于11-19生效；据Fenwick解读，该规则未改动approved IC designer申请截止日（仍为12-31）。",
+      "impact": "云租赁和代工环节对华合规审查趋严，影响面已延伸至芯片制造订单。",
       "direction": "tighten",
-      "source": "BIS FAQ；Export Compliance Daily",
-      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf",
+      "source": "快科技（新浪转载）、Fenwick",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wtfd.html",
       "first_seen": "2026-11-24",
-      "last_update": "2026-12-08",
-      "update_note": "12-01 BIS发FAQ明确宽限期范围并改走咨询意见路径，与规则原文\"取得许可证\"的要求有差异。"
+      "last_update": "2026-12-09",
+      "update_note": "据快科技12-08报道（未经公司证实），台积电通知大陆设计公司16nm及以下订单须获美国许可证方可继续，台积电、三星还暂停部分中国客户车规芯片项目；小鹏12-09称其T100、T200已获BIS CCATS认证，供应链正常。"
     },
     {
       "id": "nvda-h200-china-shipment-halt",
@@ -320,100 +365,45 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-09",
-      "title": "FERC意见截止：SPP ER27-559",
-      "why": "大负荷接入电价规则意见期，有动议请求延期至12-21或1-15。",
-      "source": "National Law Review",
-      "url": "https://natlawreview.com/article/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "PJM 2029/30年度容量拍卖开始（至12-15）",
-      "why": "要求推迟拍卖的投诉EL27-21尚未裁决，结果影响机房电价。",
-      "source": "E+E Leader",
-      "url": "https://www.environmentenergyleader.com/articles/45646-data-center-large-load-tariffs-explained"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "FERC意见截止：NYISO ER27-517",
-      "why": "纽约大负荷接入电价规则意见期。",
-      "source": "National Law Review",
-      "url": "https://natlawreview.com/article/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
+      "date": "2026-12-10",
+      "title": "叙利亚调组规则在联邦公报正式刊登",
+      "why": "规则12-08已生效，正式文本可核实管制范围。",
+      "source": "CASRAI",
+      "url": "https://casrai.org/news/bis-rule-moves-syria-country-group-b-eases-export-controls-2026"
     },
     {
       "date": "2026-12-16",
-      "title": "Rapid City法务与财务委员会审议数据中心临时条例",
-      "why": "条例拟禁止超大规模数据中心并限制用水用电等。",
-      "source": "KOTA",
-      "url": "https://www.kotaradio.com/2026/12/08/rapid-city-council-advances-data-center-restrictions-rejects-moratorium/"
+      "title": "FERC意见截止：MISO ER27-526（已有动议申请延至2027-01-15）",
+      "why": "MISO大负荷电价规则影响数据中心接入成本。",
+      "source": "Foley",
+      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
     },
     {
-      "date": "2026-12-17",
-      "title": "FERC EL27-21回应截止",
-      "why": "关系PJM容量拍卖是否推迟。",
-      "source": "E+E Leader",
-      "url": "https://www.environmentenergyleader.com/articles/45646-data-center-large-load-tariffs-explained"
+      "date": "2026-12-16",
+      "title": "申请延期至此日：CAISO ER27-528、ER27-512、ER27-534（延期尚未获批）",
+      "why": "原定12-07截止，延期是否获批决定意见窗口。",
+      "source": "Legal500",
+      "url": "https://www.legal500.com/intelligence/united-states/energy-and-natural-resources/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
     },
     {
-      "date": "2026-12-17",
-      "title": "卢特尼克在参议院银行委员会公开作证",
-      "why": "可能披露对华芯片许可与执法口径。",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/saradorn/2026/12/03/senate-panel-tees-up-subpoena-for-lutnick/"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "St. Cloud数据中心暂停令听证和表决（18:00）",
-      "why": "若未通过，市内工业用地完成州环评即可建数据中心。",
-      "source": "KNSI",
-      "url": "https://knsiradio.com/2026/12/07/875416/"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "远程访问规则在途货物豁免截止",
-      "why": "BIS FAQ写为12-21（原记12-19），尚待对照Federal Register原文。",
-      "source": "BIS FAQ",
-      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "弗吉尼亚Dominion新电价类别GS-5生效",
-      "why": "直接影响弗吉尼亚机房用电成本（二手来源）。",
-      "source": "E+E Leader",
-      "url": "https://www.environmentenergyleader.com/articles/45646-data-center-large-load-tariffs-explained"
-    },
-    {
-      "date": "2027-01-15",
-      "title": "PJM快速通电方案意见截止",
-      "why": "影响新机房并网速度（二手来源）。",
-      "source": "E+E Leader",
-      "url": "https://www.environmentenergyleader.com/articles/45646-data-center-large-load-tariffs-explained"
-    },
-    {
-      "date": "2027-02-17",
-      "title": "远程访问规则90天宽限期截止",
-      "why": "存量D:5超1,200万TPP远程访问及商业推荐系统须在此前走咨询意见路径取得授权。",
-      "source": "BIS FAQ",
-      "url": "https://www.bis.gov/media/documents/faq-12.1.2026.pdf"
-    },
-    {
-      "date": "2027-03-03",
-      "title": "BAAJA第2107节FERC拟议规则法定截止日",
-      "why": "计算负荷输电定价新规将决定在美新建机房电价。",
-      "source": "govinfo",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+      "date": "2026-12-31",
+      "title": "approved IC designer申请截止日",
+      "why": "11-16规则未改该日期，影响中国设计公司能否继续获得先进制程代工。",
+      "source": "Fenwick",
+      "url": "https://www.fenwick.com/insights/publications/bis-announces-new-export-controls-remote-access-ai-chips"
     }
   ],
   "today": {
     "new": [
-      "nvda-mellanox-samr-nonpublic-terms",
-      "us-baaja-ferc-compute-load-pricing",
-      "us-dc-cromwell-moratorium"
+      "us-ndaa-ai-chip-export-controls",
+      "us-hawley-ai-datacenter-moratorium-bill",
+      "us-bis-syria-country-group-b"
     ],
     "updated": [
-      "us-doc-doj-megaspeed-statement",
-      "us-dc-local-moratoria-1130",
       "us-bis-remote-access-rule",
+      "us-ferc-large-load-tariffs",
+      "us-dc-local-moratoria-1130",
+      "nvda-contract-sublease-restriction",
       "us-congress-nvidia-hearings"
     ],
     "note": ""
