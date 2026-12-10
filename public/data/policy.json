@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-09T23:14:20+00:00",
-  "day": "2026-12-09",
+  "updated_at": "2026-12-10T23:14:50+00:00",
+  "day": "2026-12-10",
   "items": [
+    {
+      "date": "2026-12-10",
+      "jurisdiction": "CN",
+      "topic": "china",
+      "title": "汇顶称美商务部近期政策暂未影响公司",
+      "summary": "汇顶在互动平台表示，美国商务部近期政策暂未影响公司。此为企业表态，非政策。",
+      "impact": "对算力租赁和转租通道无直接影响。",
+      "direction": "neutral",
+      "source": "实时新闻（金十）",
+      "url": "https://shishixinwen.news/news/jin10/20261210165121816800",
+      "id": "cn-goodix-bis-response",
+      "first_seen": "2026-12-10",
+      "last_update": "2026-12-10",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-09",
+      "jurisdiction": "US",
+      "topic": "vendor",
+      "title": "英伟达10-Q披露出口管制罚款或重大",
+      "summary": "英伟达推迟提交的10-Q称，涉及台湾交付和一名未公开客户的出口合规问题，罚款和处罚\"reasonably possible and could be material\"，SEC、司法部、商务部均在调查。媒体报道该客户为技嘉，把72颗先进芯片给了一家中国数据中心。",
+      "impact": "台湾组装与服务器渠道合规审查趋严，经第三方服务器流向中国算力的通道风险上升。",
+      "direction": "tighten",
+      "source": "Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/12/09/nvidia-sec-filing-deadline-10q-delay/604ff5fc-f407-11f1-86fa-1c77a3d526b5_story.html",
+      "id": "nvda-10q-export-penalty-disclosure",
+      "first_seen": "2026-12-10",
+      "last_update": "2026-12-10",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-09",
+      "jurisdiction": "Other",
+      "topic": "third-country",
+      "title": "荷兰政府与ASML反对MATCH Act",
+      "summary": "荷兰政府以主权为由反对MATCH Act，ASML公开反对其中的维护限制。法案对在华已有工厂设备维修豁免5年，前提是运营方总部不在中国或其他受关注国家。",
+      "impact": "主要影响半导体设备领域，对算力租赁影响间接。",
+      "direction": "neutral",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/",
+      "id": "nl-asml-oppose-match-act",
+      "first_seen": "2026-12-10",
+      "last_update": "2026-12-10",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-09",
+      "jurisdiction": "CN",
+      "topic": "china",
+      "title": "小鹏称自研芯片已获BIS CCATS认证",
+      "summary": "小鹏表示两代自研图灵芯片T100、T200均已拿到BIS的CCATS分类认证，供应链正常。此为企业表态，非政策。",
+      "impact": "对算力租赁和转租通道无直接影响。",
+      "direction": "neutral",
+      "source": "新浪",
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wwgy.html",
+      "id": "cn-xpeng-ccats-response",
+      "first_seen": "2026-12-10",
+      "last_update": "2026-12-10",
+      "update_note": ""
+    },
     {
       "date": "2026-12-09",
       "jurisdiction": "US",
@@ -22,45 +82,45 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "NDAA草案纳入AI芯片出口管制条款",
-      "summary": "众参两院12-08晚各自公布NDAA草案，芯片条款相同，包括高端芯片对受关注国家逐案许可、芯片定位追踪（Chip Security Act）、盟友跟进设备管制（MATCH Act）等；条款数量各家说法不一（三个或四个法案）。草案尚未生效，两院须各自通过修订文本，参议员另发布了竞争版本。",
-      "impact": "若Remote Access Security Act写入法律，云租赁远程访问限制将从BIS规则变为法定义务，日后放宽空间更小。",
+      "summary": "FY27 NDAA两院草案芯片条款措辞相同，据报含Blackwell级对华禁售至少18个月、H200等对华量不超过供美量50%、许可前15天报国会、中国公司海外大规模远程使用先进AI芯片需许可、出口芯片需位置追踪等（据媒体转述，未逐条核对原文）。12-10众议院程序性表决失败，参院可先通过自身版本。",
+      "impact": "若远程访问许可要求入法，将在BIS 11月规则之上为对华算力租赁和转租再加一层法定约束。",
       "direction": "tighten",
-      "source": "CNBC、Semafor、Quartz、Bloomberg",
-      "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
       "id": "us-ndaa-ai-chip-export-controls",
       "first_seen": "2026-12-09",
-      "last_update": "2026-12-09",
-      "update_note": ""
+      "last_update": "2026-12-10",
+      "update_note": "12-10众议院程序性表决未通过，今年过关希望变小，国会本周末开始休会。"
     },
     {
       "date": "2026-12-08",
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS将叙利亚调入B组国家",
-      "summary": "叙利亚从E:1和D:5组移出并调入B组，EAR99物项一般不再需要许可；CCL管制和第744部分最终用户、最终用途管制照样适用。",
-      "impact": "高端算力管制未放松，对算力租赁和转租通道基本无影响。",
+      "summary": "规则刊登于91 FR 80862（FR Doc 2026-25027），生效日倒溯至12-08。叙利亚移出E:1和D:5组，加入B组。",
+      "impact": "对对华算力租赁和美国建机房基本无直接影响。",
       "direction": "loosen",
-      "source": "KPMG、CASRAI",
-      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-eases-export-controls-Syria.html",
+      "source": "Federal Register（Justia镜像）",
+      "url": "https://regulations.justia.com/regulations/fedreg/2026/12/10/2026-25027.html",
       "id": "us-bis-syria-country-group-b",
       "first_seen": "2026-12-09",
-      "last_update": "2026-12-09",
-      "update_note": ""
+      "last_update": "2026-12-10",
+      "update_note": "12-10正式刊登联邦公报，生效日倒溯至12-08。"
     },
     {
       "date": "2026-12-07",
       "jurisdiction": "US",
       "topic": "vendor",
       "title": "英伟达收购Mellanox的对华非公开协议受审查",
-      "summary": "TechCrunch报道，中国反垄断监管批准收购时要求英伟达接受若干非公开条款，其中一项是不把Mellanox关键技术移到美国；黄仁勋在国会作证称这是\"非公开协议\"而非\"秘密协议\"。文章称该协议与可能的出口管制违规有关联而受审查，目前未认定违规。",
-      "impact": "增加英伟达在国会的合规压力，可能促使其进一步收紧对客户和转租的管控。",
-      "direction": "neutral",
-      "source": "TechCrunch（媒体报道）",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "summary": "众议院外交委员会公布英伟达总法律顾问Teter完整访谈记录。据Yahoo引述，Teter曾把H200对华安全条件草案给中国公司看，再把反馈转给美方。",
+      "impact": "加剧国会对英伟达对华合规的质疑，可能推动更严的对华供货限制。",
+      "direction": "tighten",
+      "source": "众议院外交委员会",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
       "id": "nvda-mellanox-samr-nonpublic-terms",
       "first_seen": "2026-12-08",
-      "last_update": "2026-12-08",
-      "update_note": ""
+      "last_update": "2026-12-10",
+      "update_note": "众议院外交委员会公布Teter完整访谈记录（发布日期未核实）。"
     },
     {
       "date": "2026-12-04",
@@ -97,15 +157,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "Cromwell通过6个月数据中心暂停令",
-      "summary": "康涅狄格州Cromwell于12-03通过为期6个月的数据中心暂停令。",
-      "impact": "该地6个月内无法推进新数据中心项目。",
+      "summary": "一个追踪站写表决日为12-04，另一追踪站称公告刊登15天后才生效。生效日需以镇政府公告为准。",
+      "impact": "当地新建机房短期受阻。",
       "direction": "tighten",
-      "source": "CT Mirror",
-      "url": "https://ctmirror.org/2026/12/04/cromwell-enacts-six-month-moratorium-on-data-centers/",
+      "source": "Savrn（二手追踪站）",
+      "url": "https://savrn.com/blog/data-center-moratorium-tracker-update-2026-12-07",
       "id": "us-dc-cromwell-moratorium",
       "first_seen": "2026-12-08",
-      "last_update": "2026-12-08",
-      "update_note": ""
+      "last_update": "2026-12-10",
+      "update_note": "追踪站称表决日为12-04、公告刊登15天后生效，与现有日期有出入待核实。"
     },
     {
       "date": "2026-12-03",
@@ -120,6 +180,21 @@
       "id": "us-baaja-ferc-compute-load-pricing",
       "first_seen": "2026-12-08",
       "last_update": "2026-12-08",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "伊利诺伊提出全州数据中心暂停法案",
+      "summary": "据二手追踪站，伊利诺伊州12-02提出全州数据中心暂停法案SB 4247。",
+      "impact": "若通过将限制在伊利诺伊州新建机房。",
+      "direction": "tighten",
+      "source": "Savrn（二手追踪站）",
+      "url": "https://savrn.com/blog/data-center-moratorium-tracker-update-2026-12-07",
+      "id": "us-il-sb4247-dc-moratorium",
+      "first_seen": "2026-12-10",
+      "last_update": "2026-12-10",
       "update_note": ""
     },
     {
@@ -142,15 +217,15 @@
       "jurisdiction": "Other",
       "topic": "third-country",
       "title": "台湾组装厂暂停英伟达AI服务器出货（媒体报道）",
-      "summary": "据CASRAI转述Nikkei Asia 12/2报道，仁宝、华硕等组装厂的英伟达AI服务器出货暂停，等待合规审查；买方须按英伟达收紧后的流程重新接受资金来源、公司结构和中资持股尽调。原文未核实。",
-      "impact": "供应链以尽调卡货，海外neocloud和转租方拿货周期拉长、门槛提高。",
+      "summary": "据Daily Caller转述Reuters，台湾经济部表示协助美方调查含管制芯片的服务器如何流入中国。",
+      "impact": "台湾服务器出货渠道审查加强，经第三地转运的通道进一步收紧。",
       "direction": "tighten",
-      "source": "CASRAI（转述Nikkei Asia）",
-      "url": "https://casrai.org/news/us-chip-export-controls-pressure-taiwan-suppliers-2026",
+      "source": "Daily Caller",
+      "url": "https://dailycaller.com/2026/12/10/nvidia-taiwan-buyer-export-controls-china-sec-filing/",
       "id": "tw-assemblers-nvidia-server-shipment-pause",
       "first_seen": "2026-12-04",
-      "last_update": "2026-12-04",
-      "update_note": ""
+      "last_update": "2026-12-10",
+      "update_note": "台湾经济部表示协助美方调查含管制芯片的服务器如何流入中国（转述Reuters）。"
     },
     {
       "date": "2026-12-02",
@@ -172,15 +247,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "多地酝酿数据中心暂停令（二手来源）",
-      "summary": "多地酝酿数据中心暂停令。",
-      "impact": "地方层面在美建机房的不确定性上升。",
+      "summary": "据二手追踪站，蒙大拿Missoula议会委员会一致建议2年暂停令，预计12-14正式表决；加州Elk Grove 12-09讨论18个月暂停令。",
+      "impact": "美国地方层面建机房的选址与审批不确定性上升。",
       "direction": "tighten",
-      "source": "Strisker newsletter汇总（二手）",
-      "url": "https://writing.strisker.com/data-centers-daily-notes-december-09-2026/",
+      "source": "二手追踪站（strisker）",
+      "url": "https://writing.strisker.com/data-centers-daily-notes-december-10-2026/",
       "id": "us-dc-local-moratoria-1130",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-09",
-      "update_note": "伊利诺伊州众议员提出数据中心持证运营和全州暂停超大规模设施两项法案，爱荷华州Dickinson县全票将暂停令延长90天，华盛顿州Snohomish县考虑延长6个月至2027年6月。"
+      "last_update": "2026-12-10",
+      "update_note": "Missoula委员会一致建议2年暂停令待12-14表决，Elk Grove 12-09讨论18个月暂停令。"
     },
     {
       "id": "nvda-contract-sublease-restriction",
@@ -217,15 +292,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "国会排期英伟达闭门会和听证",
-      "summary": "国会排期英伟达闭门会和听证。",
-      "impact": "国会对英伟达及芯片转运的审查加压，推动立法收紧。",
+      "summary": "黄仁勋12-10出席众议院情报委员会闭门机密听证，为10天内第三次到国会。共和党议员会后公开表示不满意。",
+      "impact": "国会对芯片流向中国的审查持续加压，推高后续立法收紧概率。",
       "direction": "tighten",
-      "source": "N Globe News、Yahoo Finance",
-      "url": "https://nglobenews.com/en/article/us-congress-ndaa-chip-export-controls-china-2026-12-04",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
       "id": "us-congress-nvidia-hearings",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-09",
-      "update_note": "补记12-03：参议院银行委员会主席Tim Scott同意将三项芯片法案附进NDAA；黄仁勋当天出席该委员会听证，据N Globe报道首次在国会承认相信装有英伟达芯片的电脑曾被转运到中国。"
+      "last_update": "2026-12-10",
+      "update_note": "12-10黄仁勋出席众院情报委员会闭门机密听证，共和党议员会后表示不满意。"
     },
     {
       "date": "2026-11-23",
@@ -308,14 +383,14 @@
       "jurisdiction": "US",
       "topic": "vendor",
       "title": "英伟达停止向中国发运 H200",
-      "summary": "参议员Cotton称中国拿到的英伟达芯片不止H200；此为参议员说法，非官方认定，且仅有二手来源。",
-      "impact": "可能加大对高端芯片流向的审查压力，但尚无规则变化。",
-      "direction": "neutral",
-      "source": "Crypto Briefing（二手）",
-      "url": "https://cryptobriefing.com/cotton-china-nvidia-chips-beyond-h200/",
+      "summary": "据Benzinga转述FT，英伟达可能让中国客户约200万颗芯片订单不交付；RTX Pro 5500按规则可对华出口，但英伟达告诉中国客户重新评估中国业务前不太可能发货。",
+      "impact": "厂商执行严于规则，中国客户获取合规芯片与算力的渠道进一步收窄。",
+      "direction": "tighten",
+      "source": "Benzinga（转述FT）",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63949497/nvidia-china-chip-black-market-prices",
       "first_seen": "2026-11-24",
-      "last_update": "2026-12-05",
-      "update_note": "约12/3参议员Cotton称中国获得的芯片不止H200（二手来源）。"
+      "last_update": "2026-12-10",
+      "update_note": "FT报道英伟达可能让中国客户约200万颗芯片订单不交付，RTX Pro 5500也不太可能发货。"
     },
     {
       "id": "cn-mofcom-countermeasure-statement",
@@ -353,58 +428,85 @@
       "jurisdiction": "US",
       "topic": "enforcement",
       "title": "美国商务部、司法部声明涉及新加坡 Megaspeed",
-      "summary": "纽约南区起诉中国籍高管Shuwei \"Sam\" Shao，指控其与Liaw、Chang共谋将约25亿美元整合英伟达技术的服务器非法出口到中国，每人三项罪名（共谋违反ECRA、共谋走私、共谋欺诈美国）。据报道起诉书称Shao主要为Megaspeed采购服务器提供融资并协调运往中国；以上为媒体转述的指控。",
-      "impact": "执法从实体清单延伸到融资和运货环节，经第三地转租或转运英伟达服务器的通道刑事风险上升。",
+      "summary": "司法部公布起诉书，指控一名中国电子公司高管协助Megaspeed采购英伟达芯片并走私到中国。黄仁勋称据他所知Megaspeed没有转运芯片。",
+      "impact": "针对第三地算力中介的刑事执法升级，neocloud与转租通道的合规风险上升。",
       "direction": "tighten",
-      "source": "UPI；The National",
-      "url": "https://www.upi.com/Top_News/US/2026/12/08/Nvidia-technology-China-DOJ/7011796752906/",
+      "source": "美国司法部",
+      "url": "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf",
       "first_seen": "2026-11-24",
-      "last_update": "2026-12-08",
-      "update_note": "12-08 司法部起诉为Megaspeed融资和协调运货的Shao，Liaw待审，Shao和Chang在逃，英伟达称配合执法。"
+      "last_update": "2026-12-10",
+      "update_note": "司法部公布起诉书，指控一名中国电子公司高管协助Megaspeed采购英伟达芯片并走私到中国（日期以起诉书原文为准）。"
     }
   ],
   "calendar": [
     {
-      "date": "2026-12-10",
-      "title": "叙利亚调组规则在联邦公报正式刊登",
-      "why": "规则12-08已生效，正式文本可核实管制范围。",
-      "source": "CASRAI",
-      "url": "https://casrai.org/news/bis-rule-moves-syria-country-group-b-eases-export-controls-2026"
+      "date": "2026-12-12",
+      "title": "国会开始休会",
+      "why": "影响NDAA芯片条款和Hawley暂停法案的时间表。",
+      "source": "ABC17",
+      "url": "https://abc17news.com/politics/2026/12/10/sen-josh-hawley-proposes-nationwide-data-center-moratorium-bill/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "FERC意见截止：NYISO ER27-517",
+      "why": "大负荷接入电价规则影响在纽约建机房的成本。",
+      "source": "Legal500/Foley",
+      "url": "https://www.legal500.com/intelligence/united-states/energy-and-natural-resources/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
     },
     {
       "date": "2026-12-16",
-      "title": "FERC意见截止：MISO ER27-526（已有动议申请延至2027-01-15）",
-      "why": "MISO大负荷电价规则影响数据中心接入成本。",
+      "title": "FERC意见截止：CAISO ER27-532",
+      "why": "大负荷接入电价规则影响在加州建机房的成本。",
       "source": "Foley",
       "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
     },
     {
-      "date": "2026-12-16",
-      "title": "申请延期至此日：CAISO ER27-528、ER27-512、ER27-534（延期尚未获批）",
-      "why": "原定12-07截止，延期是否获批决定意见窗口。",
-      "source": "Legal500",
-      "url": "https://www.legal500.com/intelligence/united-states/energy-and-natural-resources/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
+      "date": "2026-12-17",
+      "title": "Minneapolis市议会表决数据中心常设规定",
+      "why": "决定当地机房建设的长期规则。",
+      "source": "Metro Colo Advisory（二手追踪站）",
+      "url": "https://metrocoloadvisory.com/data-center-moratoriums/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "BIS远程访问规则在途货物宽限期截止",
+      "why": "11-19已在途、原可凭许可例外或NLR出口的芯片和服务器须在此前交付。",
+      "source": "Blank Rome",
+      "url": "https://www.blankrome.com/news-and-events/bis-targets-remote-access-to-advanced-computing-with-new-export-controls/"
     },
     {
       "date": "2026-12-31",
-      "title": "approved IC designer申请截止日",
-      "why": "11-16规则未改该日期，影响中国设计公司能否继续获得先进制程代工。",
+      "title": "approved IC designer申请截止",
+      "why": "关系到远程访问规则下IC设计方的资格认定。",
       "source": "Fenwick",
       "url": "https://www.fenwick.com/insights/publications/bis-announces-new-export-controls-remote-access-ai-chips"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "BIS关联方规则（50%规则）暂停期结束",
+      "why": "若不再延长，实体清单关联方限制将恢复，影响与中国关联客户的算力交易。",
+      "source": "Federal Register 2026-22793",
+      "url": "https://public-inspection.federalregister.gov/2026-22793.pdf"
     }
   ],
   "today": {
     "new": [
-      "us-ndaa-ai-chip-export-controls",
-      "us-hawley-ai-datacenter-moratorium-bill",
-      "us-bis-syria-country-group-b"
+      "nvda-10q-export-penalty-disclosure",
+      "cn-xpeng-ccats-response",
+      "cn-goodix-bis-response",
+      "nl-asml-oppose-match-act",
+      "us-il-sb4247-dc-moratorium"
     ],
     "updated": [
-      "us-bis-remote-access-rule",
-      "us-ferc-large-load-tariffs",
+      "us-ndaa-ai-chip-export-controls",
+      "us-doc-doj-megaspeed-statement",
+      "us-congress-nvidia-hearings",
+      "nvda-mellanox-samr-nonpublic-terms",
+      "us-bis-syria-country-group-b",
+      "nvda-h200-china-shipment-halt",
+      "tw-assemblers-nvidia-server-shipment-pause",
       "us-dc-local-moratoria-1130",
-      "nvda-contract-sublease-restriction",
-      "us-congress-nvidia-hearings"
+      "us-dc-cromwell-moratorium"
     ],
     "note": ""
   }
