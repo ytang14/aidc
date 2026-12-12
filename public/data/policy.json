@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-11T23:14:47+00:00",
-  "day": "2026-12-11",
+  "updated_at": "2026-12-12T23:14:59+00:00",
+  "day": "2026-12-12",
   "items": [
+    {
+      "date": "2026-12-11",
+      "jurisdiction": "US",
+      "topic": "export-control",
+      "title": "BIS对背面供电设计软件及三项量子技术实施全球许可",
+      "summary": "据二手转述，BIS临时最终规则（联邦公报文号2026-25447）新增ECCN 3D007、3E005，管控BSPD芯片的设计软件和生产技术，BSPD芯片成品不在管控范围内；另外管控≥1,500W@4.5K氦制冷系统（3A004）、低温芯片设计软件和超稳光学谐振腔，所有目的地均需许可，仅有很窄的GOV和A:5 STA例外。12/15生效，当日已在运往出口港途中的货物30天内完成可沿用原待遇，征求意见至2027-02-13。",
+      "impact": "不直接涉及GPU和算力租赁，主要影响先进制程EDA和流片合作。",
+      "direction": "tighten",
+      "source": "Converge Digest（二手，原文未核验）",
+      "url": "https://convergedigest.com/us-imposes-worldwide-export-controls-quantum-semiconductor-bottlenecks/",
+      "id": "us-bis-bspd-quantum-ifr",
+      "first_seen": "2026-12-12",
+      "last_update": "2026-12-12",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-11",
+      "jurisdiction": "CN",
+      "topic": "china",
+      "title": "外交部回应黄仁勋防转运承诺",
+      "summary": "外交部发言人毛宁表示中方对美国输华芯片的立场一贯，中国科技发展靠自主创新和开放合作，未提出新的反制措施。",
+      "impact": "中方暂无新反制，对转租通道无直接新增影响。",
+      "direction": "neutral",
+      "source": "Group Star Media（二手，外交部实录未核验）",
+      "url": "https://groupstarmedia.com/article/d20261211-maohuangchip1.html",
+      "id": "cn-mfa-response-nvidia-pledge",
+      "first_seen": "2026-12-12",
+      "last_update": "2026-12-12",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-10",
+      "jurisdiction": "US",
+      "topic": "vendor",
+      "title": "英伟达拟对区域云厂商保留所有权交付Vera Rubin",
+      "summary": "黄仁勋向众议院情报委员会提交书面声明：英伟达向区域云厂商提供整机系统，并在整个使用寿命内保留所有权，定期实地检查并用Fleet Intelligence核验GPU身份和位置；云厂商须先向英伟达披露最终用户并取得所需商务部许可才能对外提供算力，Vera Rubin立即起只按此框架供货，声明承认芯片已被转运到中国。目前仅为国会声明中的计划，尚无8-K、新闻稿或合同文本，“区域云厂商”未定义，Blackwell如何处理未说明。",
+      "impact": "在美国自建机房且有中国租户者可能拿不到Vera Rubin所有权，转租需事先报备用户并取得许可。",
+      "direction": "tighten",
+      "source": "GSM Global News（二手转载，据称来自Punchbowl）",
+      "url": "https://gsmglobalnews.com/article/d20261210-huangintel2.html",
+      "id": "nvda-regional-cloud-ownership-model",
+      "first_seen": "2026-12-12",
+      "last_update": "2026-12-12",
+      "update_note": ""
+    },
     {
       "date": "2026-12-10",
       "jurisdiction": "CN",
@@ -75,6 +120,21 @@
       "id": "us-hawley-ai-datacenter-moratorium-bill",
       "first_seen": "2026-12-09",
       "last_update": "2026-12-09",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-08",
+      "jurisdiction": "US",
+      "topic": "enforcement",
+      "title": "司法部起诉三人涉嫌与Megaspeed合谋转运",
+      "summary": "据二手报道，司法部起诉三人（中国、台湾、美国公民各一人）涉嫌与Megaspeed合谋转运英伟达技术，两名外籍人士在逃。justice.gov原文未找到，待核实。",
+      "impact": "通过第三地转运或转租算力的执法风险上升。",
+      "direction": "tighten",
+      "source": "GSM Global News（二手）",
+      "url": "https://gsmglobalnews.com/article/d20261210-huangintel2.html",
+      "id": "us-doj-megaspeed-indictment",
+      "first_seen": "2026-12-12",
+      "last_update": "2026-12-12",
       "update_note": ""
     },
     {
@@ -277,15 +337,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "多地酝酿数据中心暂停令（二手来源）",
-      "summary": "据二手追踪站，蒙大拿Missoula议会委员会一致建议2年暂停令，预计12-14正式表决；加州Elk Grove 12-09讨论18个月暂停令。",
-      "impact": "美国地方层面建机房的选址与审批不确定性上升。",
+      "summary": "据二手汇编，佛州Okaloosa County通过365天暂停令（月峰值负荷≥10MW或服务器机房面积>5万平方英尺），南达科他Huron 62天，爱荷华Dickinson County延长90天，科罗拉多Boulder County将未建制区新数据中心上限定为50kW。明尼苏达Duluth给规划部门180天出规则并考虑一年暂停，密苏里Shrewsbury初步通过两年暂停，蒙大拿Missoula委员会建议两年暂停，加州Elk Grove讨论18个月暂停。",
+      "impact": "在美国多地新建机房的选址和审批不确定性上升。",
       "direction": "tighten",
-      "source": "二手追踪站（strisker）",
-      "url": "https://writing.strisker.com/data-centers-daily-notes-december-10-2026/",
+      "source": "strisker数据中心周报（二手汇编）",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-07-december-10-2026/",
       "id": "us-dc-local-moratoria-1130",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-10",
-      "update_note": "Missoula委员会一致建议2年暂停令待12-14表决，Elk Grove 12-09讨论18个月暂停令。"
+      "last_update": "2026-12-12",
+      "update_note": "12/7–12/10又有佛州、南达科他、爱荷华、科罗拉多等多地通过或推进暂停令。"
     },
     {
       "id": "nvda-contract-sublease-restriction",
@@ -322,15 +382,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "国会排期英伟达闭门会和听证",
-      "summary": "据黄仁勋事先准备的开场陈述，英伟达对区域云厂商拟采用\"端到端合规业务模式\"：从Vera Rubin起由英伟达在整个使用寿命内保留系统所有权；云厂商须披露所有最终用户，需要商务部许可的先取得许可再开放访问，并须部署Fleet Intelligence、接受实地检查，英伟达与美国政府共享情报。这是公司表态而非合同条款，未见官网正式公告，适用范围是否包括美国本土neocloud尚不明确。",
-      "impact": "若落地，Vera Rubin算力将从买断后可转租变为租用且最终用户对英伟达透明，租给中国客户须先披露并取得许可。",
+      "summary": "众议院情报委员会对黄仁勋的闭门听证结束，无公开记录；据二手转述，主席Crawford表示对一些问题答不上来感到失望，委员会拿到了新信息，将评估并与情报界商量后续行动。民主党首席议员Himes称其为“从头到尾的反情报失败”（二手）。",
+      "impact": "国会可能推动对英伟达及转租渠道的进一步立法或调查行动。",
       "direction": "tighten",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+      "source": "众议院情报委员会（声明正文未核读）",
+      "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
       "id": "us-congress-nvidia-hearings",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-11",
-      "update_note": "12/10闭门涉密听证中黄仁勋提出保留所有权模式；听证不公开记录，有议员称仍有许多疑问未获回答。"
+      "last_update": "2026-12-12",
+      "update_note": "12/10闭门听证已举行，主席称将评估新信息并与情报界商量后续行动。"
     },
     {
       "date": "2026-11-23",
@@ -398,14 +458,14 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS 远程访问规则生效（11/16 公布）",
-      "summary": "BIS远程访问规则于11-19生效；据Fenwick解读，该规则未改动approved IC designer申请截止日（仍为12-31）。",
-      "impact": "云租赁和代工环节对华合规审查趋严，影响面已延伸至芯片制造订单。",
+      "summary": "据律所WFW解读，BIS发布远程访问规则FAQ：需要授权的走咨询意见（advisory opinion）申请；新发生的业务没有90天宽限期，不论芯片何时出口。",
+      "impact": "向受限客户新开算力租赁须立即取得授权，不能依赖宽限期。",
       "direction": "tighten",
-      "source": "快科技（新浪转载）、Fenwick",
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wtfd.html",
+      "source": "Watson Farley & Williams",
+      "url": "https://www.wfw.com/articles/ai-data-centres-in-asia-when-your-customers-trigger-a-us-export-licence/",
       "first_seen": "2026-11-24",
-      "last_update": "2026-12-09",
-      "update_note": "据快科技12-08报道（未经公司证实），台积电通知大陆设计公司16nm及以下订单须获美国许可证方可继续，台积电、三星还暂停部分中国客户车规芯片项目；小鹏12-09称其T100、T200已获BIS CCATS认证，供应链正常。"
+      "last_update": "2026-12-12",
+      "update_note": "12/1 BIS发布FAQ，明确新业务无90天宽限期，授权走咨询意见申请。"
     },
     {
       "id": "nvda-h200-china-shipment-halt",
@@ -470,47 +530,73 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-11",
-      "title": "临时拨款到期，参议院最终表决待定",
-      "why": "如果联邦政府停摆，BIS许可审批可能放慢（此为推断，无来源）。",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+      "date": "2026-12-14",
+      "title": "Missoula两年数据中心暂停令正式表决（预计）",
+      "why": "若通过将新增一个两年期地方暂停令。",
+      "source": "strisker（二手）",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-07-december-10-2026/"
     },
     {
-      "date": "2026-12-17",
-      "title": "FERC EL27-21意见截止（美东17:00）",
-      "why": "决定PJM 2029/30容量拍卖是否推迟，影响机房电力成本。",
-      "source": "联邦公报",
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24850/the-office-of-the-ohio-consumers-counsel-maryland-office-of-peoples-counsel-pennsylvania-office-of"
+      "date": "2026-12-14",
+      "title": "NYISO大负荷规则ER27-517意见截止",
+      "why": "影响纽约地区大负荷数据中心接入电价规则。",
+      "source": "Foley",
+      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "BIS背面供电/量子规则公布并生效",
+      "why": "可用文号2026-25447到联邦公报核对原文。",
+      "source": "Converge Digest（二手）",
+      "url": "https://convergedigest.com/us-imposes-worldwide-export-controls-quantum-semiconductor-bottlenecks/"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "CAISO ER27-532及SCE、PG&E、SDG&E等大负荷电价意见截止",
+      "why": "影响加州数据中心大负荷接入成本，MISO ER27-526已申请延到1/15。",
+      "source": "Foley",
+      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
     },
     {
       "date": "2026-12-23",
       "title": "Megaspeed实体清单在途货物例外截止",
-      "why": "11/23时已在途的货物须在此日前完成；仅有二手来源，需对照FR 2026-23999原文核实。",
-      "source": "Neoteo",
-      "url": "https://www.neoteo.com/en/what-us-scrutiny-of-nvidia-has-established"
+      "why": "之后涉Megaspeed货物将完全受许可管控。",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
     },
     {
       "date": "2026-12-31",
       "title": "approved IC designer申请截止",
-      "why": "联邦公报原文写明新截止日期为2026年12月31日。",
-      "source": "联邦公报",
-      "url": "https://www.federalregister.gov/documents/2026/04/09/2026-06851/"
+      "why": "远程访问规则下的芯片设计方资格申请节点。",
+      "source": "Fenwick",
+      "url": "https://www.fenwick.com/insights/publications/bis-announces-new-export-controls-remote-access-ai-chips"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "PJM ER27-531、ER27-520意见截止及MISO、SPP、ISO-NE延期案卷",
+      "why": "多个电网大负荷电价规则集中截止，影响美国建机房成本。",
+      "source": "Foley",
+      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "远程访问规则征求意见截止",
+      "why": "算力租赁业者提交意见、影响规则修订的窗口（二手，待联邦公报核对）。",
+      "source": "I/O Fund（二手）",
+      "url": "https://io-fund.com/semiconductors/supplychain/us-chip-export-controls-china-loopholes"
     }
   ],
   "today": {
     "new": [
-      "nvda-chip-sellers-prioritize-us-datacenters",
-      "us-ferc-pjm-capacity-auction-complaint"
+      "us-bis-bspd-quantum-ifr",
+      "nvda-regional-cloud-ownership-model",
+      "cn-mfa-response-nvidia-pledge",
+      "us-doj-megaspeed-indictment"
     ],
     "updated": [
-      "us-doc-doj-megaspeed-statement",
-      "us-bis-megaspeed-entity-list",
       "us-congress-nvidia-hearings",
-      "us-ndaa-ai-chip-export-controls",
-      "nl-asml-oppose-match-act",
-      "us-bis-syria-country-group-b",
-      "nvda-10q-export-penalty-disclosure"
+      "us-dc-local-moratoria-1130",
+      "us-bis-remote-access-rule"
     ],
     "note": ""
   }
