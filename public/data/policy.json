@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12T23:14:59+00:00",
-  "day": "2026-12-12",
+  "updated_at": "2026-12-13T23:12:48+00:00",
+  "day": "2026-12-13",
   "items": [
     {
       "date": "2026-12-11",
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS对背面供电设计软件及三项量子技术实施全球许可",
-      "summary": "据二手转述，BIS临时最终规则（联邦公报文号2026-25447）新增ECCN 3D007、3E005，管控BSPD芯片的设计软件和生产技术，BSPD芯片成品不在管控范围内；另外管控≥1,500W@4.5K氦制冷系统（3A004）、低温芯片设计软件和超稳光学谐振腔，所有目的地均需许可，仅有很窄的GOV和A:5 STA例外。12/15生效，当日已在运往出口港途中的货物30天内完成可沿用原待遇，征求意见至2027-02-13。",
-      "impact": "不直接涉及GPU和算力租赁，主要影响先进制程EDA和流片合作。",
+      "summary": "二手转述称规则联邦公报文号2026-25447，计划12/15发布即生效，新设\"RS\"管控理由对任何目的地需许可，伙伴国无豁免；管控对象为设计软件与制造技术（3D007/3E005），芯片成品不受管。在途货物30天内出运可沿用旧资格，征求意见60天，如期发布则截止2027-02-13。",
+      "impact": "芯片成品不在管控内，对算力租赁直接影响有限，主要冲击先进制程设计与制造链。",
       "direction": "tighten",
-      "source": "Converge Digest（二手，原文未核验）",
-      "url": "https://convergedigest.com/us-imposes-worldwide-export-controls-quantum-semiconductor-bottlenecks/",
+      "source": "CASRAI；Sulat",
+      "url": "https://casrai.org/news/bis-worldwide-license-quantum-helium-cryo-ecad-backside-power-controls-2026",
       "id": "us-bis-bspd-quantum-ifr",
       "first_seen": "2026-12-12",
-      "last_update": "2026-12-12",
-      "update_note": ""
+      "last_update": "2026-12-13",
+      "update_note": "二手来源补充文号2026-25447、12/15发布生效、伙伴国无豁免、成品芯片不受管及在途条款等细节。"
     },
     {
       "date": "2026-12-11",
@@ -30,6 +30,21 @@
       "id": "cn-mfa-response-nvidia-pledge",
       "first_seen": "2026-12-12",
       "last_update": "2026-12-12",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-10",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "Lubbock一读4:2通过90天数据中心暂停令",
+      "summary": "德州Lubbock市议会一读以4:2通过90天暂停令，暂停大型数据中心新的重新分区、许可和兼并申请。正式通过需二读7名议员中6人赞成，二读排在2027-01-12。",
+      "impact": "若通过将在90天内冻结Lubbock大型机房新项目审批，但二读能否拿到6票不确定。",
+      "direction": "tighten",
+      "source": "Wisevoter",
+      "url": "https://wisevoter.com/world/us/tx/lubbock/2026/12/11/lubbock-council-data-center-moratorium-vote",
+      "id": "us-tx-lubbock-dc-moratorium",
+      "first_seen": "2026-12-13",
+      "last_update": "2026-12-13",
       "update_note": ""
     },
     {
@@ -60,6 +75,21 @@
       "id": "cn-goodix-bis-response",
       "first_seen": "2026-12-10",
       "last_update": "2026-12-10",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-09",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "Missoula委员会一致通过两年数据中心暂停令",
+      "summary": "Missoula市议会委员会一致通过两年暂停令：两年内不通过重新分区或兼并新划重工业区，也不修改规则让数据中心进入其他分区；现行规定数据中心只能建在重工业区，而分区图上并无重工业区。前述规定已被以违反蒙大拿州Right to Compute Act起诉，2027年州议会可能推翻暂停令。",
+      "impact": "Missoula实际上两年内无法新建数据中心，但暂停令面临诉讼和州议会推翻风险。",
+      "direction": "tighten",
+      "source": "Montana Free Press",
+      "url": "https://montanafreepress.org/2026/12/11/city-council-oks-two-year-data-center-moratorium/",
+      "id": "us-mt-missoula-dc-moratorium",
+      "first_seen": "2026-12-13",
+      "last_update": "2026-12-13",
       "update_note": ""
     },
     {
@@ -172,15 +202,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "NDAA草案纳入AI芯片出口管制条款",
-      "summary": "12/09参议院捆绑NDAA、农业法案和临时拨款的大包裹未通过程序表决，12/10众议院以197比224否决NDAA程序规则，MATCH Act、AI OVERWATCH Act和Chip Security Act条款因此卡住；众议院仍可修改后再表决，参议院也可先推进自己的版本。据Pillsbury解读，RASA将在法律上明确BIS管控远程访问的权力，OVERWATCH修正案要求许可申请人做KYC并识别包括中国用户在内的下游用户。",
-      "impact": "远程访问管控目前仍依据BIS规则而非国会立法，立法写入年内可能落空。",
+      "summary": "中国商务部12/10表示反对美方拟议的芯片和AI法案，媒体将其对应2027财年NDAA中的AI芯片出口管制条款及MATCH Act。笔记未找到NDAA表决的确定排期。",
+      "impact": "NDAA条款若通过可能收紧对华算力出口与第三方配合要求，并引发中方反制。",
       "direction": "neutral",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "source": "环球时报（官媒转述）",
+      "url": "https://www.globaltimes.cn/page/202612/1376014.shtml",
       "id": "us-ndaa-ai-chip-export-controls",
       "first_seen": "2026-12-09",
-      "last_update": "2026-12-11",
-      "update_note": "两院程序表决相继失败，芯片出口管制条款年内可能无法通过。"
+      "last_update": "2026-12-13",
+      "update_note": "中国商务部12/10表态，若相关法案通过将坚决反制；NDAA表决排期仍未确定。"
     },
     {
       "date": "2026-12-08",
@@ -337,15 +367,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "多地酝酿数据中心暂停令（二手来源）",
-      "summary": "据二手汇编，佛州Okaloosa County通过365天暂停令（月峰值负荷≥10MW或服务器机房面积>5万平方英尺），南达科他Huron 62天，爱荷华Dickinson County延长90天，科罗拉多Boulder County将未建制区新数据中心上限定为50kW。明尼苏达Duluth给规划部门180天出规则并考虑一年暂停，密苏里Shrewsbury初步通过两年暂停，蒙大拿Missoula委员会建议两年暂停，加州Elk Grove讨论18个月暂停。",
-      "impact": "在美国多地新建机房的选址和审批不确定性上升。",
+      "summary": "一份汇总笔记称佛州Okaloosa County约12/9–12/10通过365天大型数据中心暂停令，未找到县政府或当地媒体原文。",
+      "impact": "地方暂停令持续扩散，在美选址建机房的不确定性上升。",
       "direction": "tighten",
-      "source": "strisker数据中心周报（二手汇编）",
-      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-07-december-10-2026/",
+      "source": "汇总笔记（二手，待核实）",
+      "url": "https://writing.strisker.com/data-centers-daily-notes-december-10-2026/",
       "id": "us-dc-local-moratoria-1130",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-12",
-      "update_note": "12/7–12/10又有佛州、南达科他、爱荷华、科罗拉多等多地通过或推进暂停令。"
+      "last_update": "2026-12-13",
+      "update_note": "二手汇总称佛州Okaloosa County通过365天大型数据中心暂停令，待核实。"
     },
     {
       "id": "nvda-contract-sublease-restriction",
@@ -382,15 +412,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "国会排期英伟达闭门会和听证",
-      "summary": "众议院情报委员会对黄仁勋的闭门听证结束，无公开记录；据二手转述，主席Crawford表示对一些问题答不上来感到失望，委员会拿到了新信息，将评估并与情报界商量后续行动。民主党首席议员Himes称其为“从头到尾的反情报失败”（二手）。",
-      "impact": "国会可能推动对英伟达及转租渠道的进一步立法或调查行动。",
-      "direction": "tighten",
-      "source": "众议院情报委员会（声明正文未核读）",
-      "url": "https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/",
+      "summary": "据媒体报道，参院银行委员会12/17上午9点在Hart大楼举行出口管制监督公开听证，卢特尼克为唯一证人，委员会此前已投票授权传唤。12/2报道称为\"宣誓访谈\"，形式待以委员会官网通知为准。",
+      "impact": "听证可能就英伟达芯片流入中国追责，增加对转租通道监管收紧的政治压力。",
+      "direction": "neutral",
+      "source": "The Intelligent",
+      "url": "https://theintelligent.us/politics/2026/commerce-secretary-lutnick-faces-bipartisan-scrutiny-over-nvidia-chip-export-controls",
       "id": "us-congress-nvidia-hearings",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-12",
-      "update_note": "12/10闭门听证已举行，主席称将评估新信息并与情报界商量后续行动。"
+      "last_update": "2026-12-13",
+      "update_note": "媒体报道参院银行委员会定于12/17举行卢特尼克出口管制监督公开听证，形式待官网确认。"
     },
     {
       "date": "2026-11-23",
@@ -428,14 +458,14 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "贝森特称英伟达芯片出口政策不变",
-      "summary": "贝森特表示英伟达芯片出口政策不变；特朗普称与习近平谈到了黄仁勋。",
-      "impact": "短期内政策维持现状。",
+      "summary": "据WSJ报道，卢特尼克私下要求参议员追究贝森特，称其疏漏导致英伟达芯片流入中国，商务部称报道为\"谎言\"。贝森特表示将Megaspeed列入黑名单的决定权在商务部。",
+      "impact": "政府内部互相推责显示执法问责升温，后续对转运和转租通道的审查可能加强。",
       "direction": "neutral",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html",
+      "source": "Startup Fortune（转述WSJ）",
+      "url": "https://startupfortune.com/lutnick-reportedly-tells-senators-to-blame-bessent-for-nvidia-chips-reaching-china/",
       "first_seen": "2026-11-24",
-      "last_update": "2026-11-24",
-      "update_note": ""
+      "last_update": "2026-12-13",
+      "update_note": "WSJ报道卢特尼克私下推责贝森特，商务部否认，贝森特称黑名单决定权在商务部。"
     },
     {
       "date": "2026-11-19",
@@ -488,14 +518,14 @@
       "jurisdiction": "CN",
       "topic": "china",
       "title": "中国商务部表态将反制美方新规",
-      "summary": "商务部2026年第63号公告对部分整机机器人、关键零部件、相关软件和技术（含机器人操作系统、模型训练技术）实施出口管制，12/29生效，理由为军民两用属性，公告未提美国云算力新规。是否属反制为分析人士推断。",
-      "impact": "对算力租赁无直接影响，但模型训练技术纳入管制可能波及相关跨境技术服务。",
-      "direction": "tighten",
-      "source": "Geopolitechs",
-      "url": "https://www.geopolitechs.org/p/mofcom-announcements-62-and-63-retaliation",
+      "summary": "商务部发言人12/10表示坚决反对美方拟议法案，指其收紧芯片和算力出口、逼第三方配合对华限制、编造\"模型提取攻击\"并威胁制裁，美方执意推进将坚决反制。媒体将其对应2027财年NDAA相关条款和MATCH Act，表态未点名具体措施、无时间表。",
+      "impact": "属有条件表态，暂无新限制生效，但立法推进将加大对华算力租赁和第三地转租的反制风险。",
+      "direction": "neutral",
+      "source": "环球时报（官媒转述）；Bloomberg（付费墙未打开）",
+      "url": "https://www.globaltimes.cn/page/202612/1376014.shtml",
       "first_seen": "2026-11-24",
-      "last_update": "2026-11-30",
-      "update_note": "11/30发布机器人出口管制公告，时间紧随反制表态，但是否为反制无法证实。"
+      "last_update": "2026-12-13",
+      "update_note": "12/10商务部发言人就美方芯片与AI法案表态，称一旦推进将坚决反制，未给出具体措施。"
     },
     {
       "id": "us-five-country-license-diffusion-repeal",
@@ -531,72 +561,52 @@
   "calendar": [
     {
       "date": "2026-12-14",
-      "title": "Missoula两年数据中心暂停令正式表决（预计）",
-      "why": "若通过将新增一个两年期地方暂停令。",
-      "source": "strisker（二手）",
-      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-07-december-10-2026/"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "NYISO大负荷规则ER27-517意见截止",
-      "why": "影响纽约地区大负荷数据中心接入电价规则。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
+      "title": "Missoula两年数据中心暂停令终表决",
+      "why": "委员会已一致通过，终表决将决定该市两年内能否新建数据中心。",
+      "source": "Montana Free Press",
+      "url": "https://montanafreepress.org/2026/12/11/city-council-oks-two-year-data-center-moratorium/"
     },
     {
       "date": "2026-12-15",
-      "title": "BIS背面供电/量子规则公布并生效",
-      "why": "可用文号2026-25447到联邦公报核对原文。",
-      "source": "Converge Digest（二手）",
-      "url": "https://convergedigest.com/us-imposes-worldwide-export-controls-quantum-semiconductor-bottlenecks/"
+      "title": "BIS背面供电/量子规则发布并生效（FR 2026-25447）",
+      "why": "发布即生效，需核对正式文本中的在途条款与征求意见截止日。",
+      "source": "CASRAI",
+      "url": "https://casrai.org/news/bis-worldwide-license-quantum-helium-cryo-ecad-backside-power-controls-2026"
     },
     {
-      "date": "2026-12-16",
-      "title": "CAISO ER27-532及SCE、PG&E、SDG&E等大负荷电价意见截止",
-      "why": "影响加州数据中心大负荷接入成本，MISO ER27-526已申请延到1/15。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
+      "date": "2026-12-17",
+      "title": "参院银行委员会卢特尼克出口管制监督听证（9:00，Hart）",
+      "why": "可能就英伟达芯片流入中国追责，影响后续转运与转租执法力度。",
+      "source": "The Intelligent",
+      "url": "https://theintelligent.us/politics/2026/commerce-secretary-lutnick-faces-bipartisan-scrutiny-over-nvidia-chip-export-controls"
     },
     {
-      "date": "2026-12-23",
-      "title": "Megaspeed实体清单在途货物例外截止",
-      "why": "之后涉Megaspeed货物将完全受许可管控。",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"
+      "date": "2027-01-12",
+      "title": "Lubbock 90天数据中心暂停令二读（需6/7票）",
+      "why": "一读仅4票，二读能否达到6票决定暂停令是否生效。",
+      "source": "Wisevoter",
+      "url": "https://wisevoter.com/world/us/tx/lubbock/2026/12/11/lubbock-council-data-center-moratorium-vote"
     },
     {
-      "date": "2026-12-31",
-      "title": "approved IC designer申请截止",
-      "why": "远程访问规则下的芯片设计方资格申请节点。",
-      "source": "Fenwick",
-      "url": "https://www.fenwick.com/insights/publications/bis-announces-new-export-controls-remote-access-ai-chips"
-    },
-    {
-      "date": "2027-01-15",
-      "title": "PJM ER27-531、ER27-520意见截止及MISO、SPP、ISO-NE延期案卷",
-      "why": "多个电网大负荷电价规则集中截止，影响美国建机房成本。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
-    },
-    {
-      "date": "2027-01-19",
-      "title": "远程访问规则征求意见截止",
-      "why": "算力租赁业者提交意见、影响规则修订的窗口（二手，待联邦公报核对）。",
-      "source": "I/O Fund（二手）",
-      "url": "https://io-fund.com/semiconductors/supplychain/us-chip-export-controls-china-loopholes"
+      "date": "2027-02-13",
+      "title": "背面供电/量子规则征求意见截止（待确认）",
+      "why": "二手来源推算，如12/15如期发布则60天意见期至此截止。",
+      "source": "Sulat",
+      "url": "https://news.sulat.com/2026/12/13/quantum-export-controls/"
     }
   ],
   "today": {
     "new": [
-      "us-bis-bspd-quantum-ifr",
-      "nvda-regional-cloud-ownership-model",
-      "cn-mfa-response-nvidia-pledge",
-      "us-doj-megaspeed-indictment"
+      "us-mt-missoula-dc-moratorium",
+      "us-tx-lubbock-dc-moratorium"
     ],
     "updated": [
+      "cn-mofcom-countermeasure-statement",
+      "us-ndaa-ai-chip-export-controls",
       "us-congress-nvidia-hearings",
-      "us-dc-local-moratoria-1130",
-      "us-bis-remote-access-rule"
+      "us-bessent-export-policy-unchanged",
+      "us-bis-bspd-quantum-ifr",
+      "us-dc-local-moratoria-1130"
     ],
     "note": ""
   }
