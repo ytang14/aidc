@@ -1,21 +1,66 @@
 {
-  "updated_at": "2026-12-14T23:15:43+00:00",
-  "day": "2026-12-14",
+  "updated_at": "2026-12-15T23:14:33+00:00",
+  "day": "2026-12-15",
   "items": [
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "北卡Cumberland县暂停令延长至2027年6月",
+      "summary": "县委员会在12月特别会议上全票通过将6/15通过的数据中心暂停令延长180天至2027-06-15，以起草数据中心条例（日期为报道日期）。同篇报道称Fayetteville市议会以7:3通过最长180天的暂停令。",
+      "impact": "当地新建机房项目至少延后至2027年中。",
+      "direction": "tighten",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/us/articles/cumberland-county-buys-more-time-155150254.html",
+      "id": "us-nc-cumberland-dc-moratorium-extended",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "US",
+      "topic": "vendor",
+      "title": "英伟达暂停向中国发运多款合规芯片（传闻）",
+      "summary": "据路透援引两名知情人士，英伟达告知中国客户暂停4款按美国现行出口规则本可在华销售的芯片，包括L20、RTX Pro 5000、RTX Pro 6000D，原定12月小批量发运的RTX Pro 5500也已取消。美国现行规则并不禁止这些芯片对华销售，此举属公司自行收紧，原因和持续时间未说明，英伟达未立即回应，目前仅有匿名消息源。",
+      "impact": "L20和RTX Pro 6000D是国内推理租赁的常见卡型，若暂停属实，国内现货和租赁价格可能受影响。",
+      "direction": "tighten",
+      "source": "路透社独家（CNBC转载）",
+      "url": "https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-several-ai-chips-meet-us-export-rules-sources",
+      "id": "nvda-china-compliant-chips-halt",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-14",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "密西西比Panola县3:2否决数据中心暂停令",
+      "summary": "Panola县监事会以3:2否决由当地农民提出、约900人签名请愿的180天数据中心暂停令。当地有提案拟把近8平方英里农地改为工业区。",
+      "impact": "该县未设暂停令，数据中心选址开发暂不受此限制。",
+      "direction": "neutral",
+      "source": "Action News 5",
+      "url": "https://www.actionnews5.com/2026/12/15/panola-county-supervisors-vote-down-data-center-moratorium-request/",
+      "id": "us-ms-panola-dc-moratorium-rejected",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
+      "update_note": ""
+    },
     {
       "date": "2026-12-11",
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS对背面供电设计软件及三项量子技术实施全球许可",
-      "summary": "据新浪转载的商务部答记者问，商务部称美方\"泛化国家安全概念，滥用出口管制措施\"，将\"深入评估美方新规影响\"并\"采取必要措施\"，未提具体反制措施。商务部称规则于美东时间12月11日发布，KPMG则称12-11公开文本、12-15在《联邦纪事》刊登并生效。",
-      "impact": "暂无具体反制措施，对算力租赁和转租通道的直接影响有待观察。",
-      "direction": "neutral",
-      "source": "新浪转载商务部答记者问（二手）",
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908x7gd.html",
+      "summary": "规则以FR文号2026-25447刊登于91 FR 82664（案卷号BIS-2026-0265），12月15日生效，对大型氦制冷设备、Cryo-ECAD软件、超稳谐振腔及背面供电芯片的软件和技术实施全球许可要求。",
+      "impact": "背面供电相关设计软件和技术的跨境获取需逐案申请许可。",
+      "direction": "tighten",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
       "id": "us-bis-bspd-quantum-ifr",
       "first_seen": "2026-12-12",
-      "last_update": "2026-12-14",
-      "update_note": "商务部表态将评估新规影响并采取必要措施；时间线以12-15《联邦纪事》刊登为准（据KPMG）。"
+      "last_update": "2026-12-15",
+      "update_note": "12月15日正式刊登于《联邦纪事》并生效；据二手来源，征求意见截止2027-02-13。"
     },
     {
       "date": "2026-12-11",
@@ -150,6 +195,21 @@
       "id": "us-hawley-ai-datacenter-moratorium-bill",
       "first_seen": "2026-12-09",
       "last_update": "2026-12-09",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-08",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "佛州Okaloosa县通过365天大型数据中心暂停令",
+      "summary": "Okaloosa县委员会全票通过为期365天的大型数据中心暂停令（表决日推断为12/8）。",
+      "impact": "该县未来一年内大型机房项目无法推进。",
+      "direction": "tighten",
+      "source": "Get The Coast",
+      "url": "https://getthecoast.com/okaloosa-commissioners-approve-12-month-moratorium-on-large-data-centers/",
+      "id": "us-fl-okaloosa-dc-moratorium",
+      "first_seen": "2026-12-15",
+      "last_update": "2026-12-15",
       "update_note": ""
     },
     {
@@ -412,15 +472,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "国会排期英伟达闭门会和听证",
-      "summary": "据基于匿名消息源的报道，卢特尼克本周致电共和党参议员（含银行委员会成员），称商务部只是在执行贝森特主导的对华贸易策略；商务部否认。无规则或政策变化。",
-      "impact": "属传闻，可能影响12-17听证走向及出口管制权限归属讨论，暂不直接改变租赁规则。",
+      "summary": "据知情人士，参院银行委员会将就卢特尼克与英伟达的关系、商务部对疑似走私的处理及是否忽视规避预警进行质询；参议员Kennedy称若回答不满意，国会可能将出口管制监管权移至财政部或国务院。",
+      "impact": "出口管制执法主体若变更，可能影响许可审批和对转租通道的执法力度。",
       "direction": "neutral",
-      "source": "casrai.org整理（引Punchbowl、CNN）",
-      "url": "https://casrai.org/news/lutnick-bessent-chip-export-oversight-dispute-december-2026",
+      "source": "路透分析稿（US News转载）",
+      "url": "https://www.usnews.com/news/politics/articles/2026-12-15/analysis-lutnick-blames-biden-as-us-senators-scrutinize-his-china-chip-record",
       "id": "us-congress-nvidia-hearings",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-14",
-      "update_note": "传卢特尼克在12-17听证前向参议员推责贝森特，商务部否认，按传闻处理。"
+      "last_update": "2026-12-15",
+      "update_note": "12月17日听证前，卢特尼克在X上发帖将责任推给拜登政府，参议员表态可能转移出口管制监管权，均为政治表态，无法案文本。"
     },
     {
       "date": "2026-11-23",
@@ -560,89 +620,30 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-14",
-      "title": "FERC意见截止：NYISO大负荷接入规则（ER27-517）",
-      "why": "影响纽约地区数据中心并网成本与条件。",
-      "source": "Foley（Legal500转载）",
-      "url": "https://www.legal500.com/intelligence/united-states/energy-and-natural-resources/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Missoula两年数据中心暂停令终表决",
-      "why": "决定该暂停令是否正式生效。",
-      "source": "Montana Free Press",
-      "url": "https://montanafreepress.org/2026/12/11/city-council-oks-two-year-data-center-moratorium/"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "BIS背面供电/量子规则在《联邦纪事》刊登并生效",
-      "why": "正式生效日决定宽限期和意见截止日的起算。",
-      "source": "KPMG",
-      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "FERC意见截止：CAISO（ER27-532）及DCR/LS Power/DesertLink（ER27-512/528/534，已申请延期至当天）",
-      "why": "影响加州等地区大负荷接入规则。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
-    },
-    {
       "date": "2026-12-17",
-      "title": "参院银行委员会出口管制监督听证（卢特尼克）",
-      "why": "可能涉及出口管制权限调整及对华芯片政策走向。",
-      "source": "美国参议院银行委员会",
+      "title": "参院银行委员会「Oversight of U.S. Export Controls」听证（卢特尼克作证，09:00，Hart 216）",
+      "why": "可能涉及出口管制监管权转移及商务部对走私、转租规避的执法问题。",
+      "source": "参议院银行委员会",
       "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "FERC意见截止（待定）：SPP大负荷规则（ER27-559）",
-      "why": "延期动议未裁决，影响SPP区域数据中心接入。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
-    },
-    {
-      "date": "2027-01-14",
-      "title": "背面供电/量子规则在途货物宽限期结束（推算）",
-      "why": "假设12-15按时刊登，刊登后30天在途货物宽限结束。",
-      "source": "KPMG",
-      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html"
-    },
-    {
-      "date": "2027-01-15",
-      "title": "FERC意见截止（待定）：MISO（ER27-527）和SPP（ER27-559）",
-      "why": "延期动议未裁决，影响中西部大负荷接入规则。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
-    },
-    {
-      "date": "2027-01-19",
-      "title": "BIS远程访问规则征求意见截止",
-      "why": "直接关系算力租赁业务，是提交意见的窗口。",
-      "source": "Arnold & Porter",
-      "url": "https://www.arnoldporter.com/en/perspectives/advisories/2026/12/bis-interim-final-rule-restricts-remote-access-to-advanced-semiconductors"
     },
     {
       "date": "2027-02-13",
       "title": "背面供电/量子规则征求意见截止",
-      "why": "刊登后60天，假设12-15按时刊登。",
-      "source": "KPMG",
-      "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/12/bis-quantum-semiconductor-export-controls.html"
-    },
-    {
-      "date": "2027-02-17",
-      "title": "远程访问规则存量服务许可证期限（推算）",
-      "why": "生效前已向D:5国家或澳门总部公司提供大规模算力的机房须在生效后90天内取得许可证方可继续服务，无许可例外、逐案审批，对算力租赁最关键。",
-      "source": "Arnold & Porter",
-      "url": "https://www.arnoldporter.com/en/perspectives/advisories/2026/12/bis-interim-final-rule-restricts-remote-access-to-advanced-semiconductors"
+      "why": "截止后BIS可能调整管制范围。",
+      "source": "Control Plane（转述FR公示稿）",
+      "url": "https://controlplane.news/article/bis-worldwide-license-quantum-helium-refrigeration-cryo-ecad-backside-power-delivery-chip-technology/"
     }
   ],
   "today": {
-    "new": [],
+    "new": [
+      "nvda-china-compliant-chips-halt",
+      "us-ms-panola-dc-moratorium-rejected",
+      "us-nc-cumberland-dc-moratorium-extended",
+      "us-fl-okaloosa-dc-moratorium"
+    ],
     "updated": [
       "us-bis-bspd-quantum-ifr",
-      "us-congress-nvidia-hearings",
-      "us-mt-missoula-dc-moratorium"
+      "us-congress-nvidia-hearings"
     ],
     "note": ""
   }
