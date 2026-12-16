@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-15T23:14:33+00:00",
-  "day": "2026-12-15",
+  "updated_at": "2026-12-16T23:14:32+00:00",
+  "day": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-16",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "华州Snohomish县5:0延长暂停令6个月",
+      "summary": "县议会5:0将数据中心暂停令延长6个月，提案人还在推动永久禁止最大规模设施进入未建制社区。",
+      "impact": "该县新建机房继续受阻，且可能面临永久禁令。",
+      "direction": "tighten",
+      "source": "KOMO News",
+      "url": "https://komonews.com/news/local/snohomish-county-council-votes-5-0-to-extend-data-center-moratorium-by-six-months-ai-artificial-intelligence-chatgpt-claude-ban-land-electricity-water-environmental-activists-development-economy",
+      "id": "us-wa-snohomish-dc-moratorium-extended",
+      "first_seen": "2026-12-16",
+      "last_update": "2026-12-16",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "佛州Bay县大型数据中心暂停令延至1年",
+      "summary": "原暂停令7月7日通过，期限6个月；延长后至2027-07-06前不受理大型数据中心申请。",
+      "impact": "在Bay县建大型机房的窗口推迟至2027年7月后。",
+      "direction": "tighten",
+      "source": "WMBB（Yahoo News）",
+      "url": "https://www.yahoo.com/news/us/articles/data-center-moratorium-extended-until-000617898.html",
+      "id": "us-fl-bay-county-dc-moratorium-extended",
+      "first_seen": "2026-12-16",
+      "last_update": "2026-12-16",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "科罗拉多Adams县一致通过数据中心暂停令",
+      "summary": "范围为县内未建制区，即日生效，期间不收、不审、不批数据中心开发申请，持续至2027-09-01，正式法规生效可提前结束；县政府称目前无待审申请。",
+      "impact": "在该县未建制区新建机房至2027年9月前无法申请。",
+      "direction": "tighten",
+      "source": "Adams County政府",
+      "url": "https://adamscountyco.gov/about-adams-county/news/adams-county-adopts-temporary-moratorium-on-data-center-facilities/",
+      "id": "us-co-adams-county-dc-moratorium",
+      "first_seen": "2026-12-16",
+      "last_update": "2026-12-16",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "CN",
+      "topic": "china",
+      "title": "中方通报：特朗普称愿向中国出口更多芯片",
+      "summary": "G20后Doral晚宴，中方外交部通报称特朗普表示美国愿向中国出口更多芯片、双方同意芯片领域合作；白宫未发通报，未说明芯片类别或是否调整管制。联邦公报和BIS无相应新文件。",
+      "impact": "目前仅为中方单方面说法，规则层面无变化，对租赁与转租通道暂无实际影响。",
+      "direction": "neutral",
+      "source": "PBS / The Hill / ABC News",
+      "url": "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china",
+      "id": "us-cn-trump-xi-chips-readout",
+      "first_seen": "2026-12-16",
+      "last_update": "2026-12-16",
+      "update_note": ""
+    },
     {
       "date": "2026-12-15",
       "jurisdiction": "US",
@@ -22,14 +82,29 @@
       "jurisdiction": "US",
       "topic": "vendor",
       "title": "英伟达暂停向中国发运多款合规芯片（传闻）",
-      "summary": "据路透援引两名知情人士，英伟达告知中国客户暂停4款按美国现行出口规则本可在华销售的芯片，包括L20、RTX Pro 5000、RTX Pro 6000D，原定12月小批量发运的RTX Pro 5500也已取消。美国现行规则并不禁止这些芯片对华销售，此举属公司自行收紧，原因和持续时间未说明，英伟达未立即回应，目前仅有匿名消息源。",
-      "impact": "L20和RTX Pro 6000D是国内推理租赁的常见卡型，若暂停属实，国内现货和租赁价格可能受影响。",
+      "summary": "路透援引两名知情人称暂停涉及4款产品，含L20、RTX Pro 5000、RTX Pro 6000D；规则上这些芯片仍无需许可，暂停为公司自主决定，未见官方声明。",
+      "impact": "Tom's Hardware称东南亚及台湾云伙伴发运也暂停并被要求申请许可（未经独立核实），转租通道供货可能收紧。",
       "direction": "tighten",
-      "source": "路透社独家（CNBC转载）",
-      "url": "https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-several-ai-chips-meet-us-export-rules-sources",
+      "source": "CNBC（援引路透）",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
       "id": "nvda-china-compliant-chips-halt",
       "first_seen": "2026-12-15",
-      "last_update": "2026-12-15",
+      "last_update": "2026-12-16",
+      "update_note": "披露涉及型号，另有报道称取消12月RTX Pro 5500小批量发运，并传暂停向新马泰台云伙伴发运。"
+    },
+    {
+      "date": "2026-12-14",
+      "jurisdiction": "CN",
+      "topic": "china",
+      "title": "商务部回应美对量子及半导体4类物项管制",
+      "summary": "商务部发言人称将深入评估美方新规影响并采取必要措施，未提出具体反制措施，属表态性质。",
+      "impact": "暂无具体反制，对算力租赁和转租无直接影响。",
+      "direction": "neutral",
+      "source": "中国新闻网（转载商务部网站）",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748620.shtml",
+      "id": "cn-mofcom-response-bspd-quantum",
+      "first_seen": "2026-12-16",
+      "last_update": "2026-12-16",
       "update_note": ""
     },
     {
@@ -52,15 +127,15 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS对背面供电设计软件及三项量子技术实施全球许可",
-      "summary": "规则以FR文号2026-25447刊登于91 FR 82664（案卷号BIS-2026-0265），12月15日生效，对大型氦制冷设备、Cryo-ECAD软件、超稳谐振腔及背面供电芯片的软件和技术实施全球许可要求。",
-      "impact": "背面供电相关设计软件和技术的跨境获取需逐案申请许可。",
+      "summary": "暂行最终规则于2026-12-15刊登联邦公报（91 FR 82664–82675，文号2026-25447，案卷BIS-2026-0265），当日生效。",
+      "impact": "媒体解读称影响A:5以外所有开发背面供电芯片的厂商，对算力租赁无直接影响。",
       "direction": "tighten",
       "source": "Federal Register",
       "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
       "id": "us-bis-bspd-quantum-ifr",
       "first_seen": "2026-12-12",
-      "last_update": "2026-12-15",
-      "update_note": "12月15日正式刊登于《联邦纪事》并生效；据二手来源，征求意见截止2027-02-13。"
+      "last_update": "2026-12-16",
+      "update_note": "12-15正式刊登联邦公报并生效，征求意见截止2027-02-13。"
     },
     {
       "date": "2026-12-11",
@@ -201,6 +276,21 @@
       "date": "2026-12-08",
       "jurisdiction": "US",
       "topic": "datacenter",
+      "title": "密歇根Barry县通过一年期数据中心暂停令",
+      "summary": "暂停令即日生效，期限一年，新分区规则通过后可提前解除（12-14报道）。",
+      "impact": "该县一年内新建机房受阻。",
+      "direction": "tighten",
+      "source": "WOOD（Yahoo News）",
+      "url": "https://www.yahoo.com/news/articles/barry-county-approves-one-data-191428986.html",
+      "id": "us-mi-barry-county-dc-moratorium",
+      "first_seen": "2026-12-16",
+      "last_update": "2026-12-16",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-08",
+      "jurisdiction": "US",
+      "topic": "datacenter",
       "title": "佛州Okaloosa县通过365天大型数据中心暂停令",
       "summary": "Okaloosa县委员会全票通过为期365天的大型数据中心暂停令（表决日推断为12/8）。",
       "impact": "该县未来一年内大型机房项目无法推进。",
@@ -262,15 +352,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "NDAA草案纳入AI芯片出口管制条款",
-      "summary": "中国商务部12/10表示反对美方拟议的芯片和AI法案，媒体将其对应2027财年NDAA中的AI芯片出口管制条款及MATCH Act。笔记未找到NDAA表决的确定排期。",
-      "impact": "NDAA条款若通过可能收紧对华算力出口与第三方配合要求，并引发中方反制。",
+      "summary": "12-15众议院再次未能推进NDAA，为7天内第二次受挫；议员希望休会前通过。",
+      "impact": "管制条款落地时间不确定，且评论认为通过后商务部仍有较大裁量权。",
       "direction": "neutral",
-      "source": "环球时报（官媒转述）",
-      "url": "https://www.globaltimes.cn/page/202612/1376014.shtml",
+      "source": "Quartz（援引CNBC）",
+      "url": "https://qz.com/trump-xi-dinner-export-more-chips-china-121626",
       "id": "us-ndaa-ai-chip-export-controls",
       "first_seen": "2026-12-09",
-      "last_update": "2026-12-13",
-      "update_note": "中国商务部12/10表态，若相关法案通过将坚决反制；NDAA表决排期仍未确定。"
+      "last_update": "2026-12-16",
+      "update_note": "众议院12-15再次未能推进NDAA，7天内第二次受挫。"
     },
     {
       "date": "2026-12-08",
@@ -382,15 +472,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "六大电网运营商提交大负荷接入电价规则",
-      "summary": "六大电网运营商向FERC提交大负荷接入电价规则。",
-      "impact": "影响美国数据中心接入电网的成本分摊。",
+      "summary": "PJM大负荷与同址负荷合规文件（EL25-49、ER26-1088等）列入12-17 FERC例会议程E-1；SPP文件ER27-559评论延期申请尚未裁定。",
+      "impact": "可能出台命令，影响美国机房并网成本与时间。",
       "direction": "neutral",
-      "source": "NAM",
-      "url": "https://nam.org/nam-urges-ferc-to-refine-large-load-tariff-proposals/",
+      "source": "White & Case",
+      "url": "https://www.whitecase.com/insight-alert/summary-ferc-meeting-agenda-december-2026",
       "id": "us-ferc-large-load-tariffs",
       "first_seen": "2026-12-05",
-      "last_update": "2026-12-09",
-      "update_note": "12-09美国制造商协会向FERC提交动议，要求按谁造成成本谁承担原则修改大负荷电价方案，不让其他用户类别补贴数据中心。"
+      "last_update": "2026-12-16",
+      "update_note": "PJM大负荷事项列入12-17 FERC例会E-1，可能出命令。"
     },
     {
       "date": "2026-12-02",
@@ -412,15 +502,15 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "商务部对华芯片许可实际批准量曝光",
-      "summary": "Just Security引用众议院外交委员会数据称截至5/11商务部今年批准对华直售英伟达和AMD芯片超80万颗；华盛顿邮报11/20报道为批准58万颗英伟达芯片，两者口径不同。",
-      "impact": "规则严格程度与实际审批之间存在落差，许可政策走向存在不确定性。",
+      "summary": "《华盛顿邮报》援引前官员称商务部为英伟达许可申请开快速通道，同时拖延其他公司；正文付费墙，细节未核实。",
+      "impact": "许可审批可能存在差别对待，影响其他厂商及租赁方取得许可的预期。",
       "direction": "neutral",
-      "source": "Just Security（二手）",
-      "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/",
+      "source": "Washington Post",
+      "url": "https://www.washingtonpost.com/business/2026/12/16/inside-commerce-dept-it-fast-tracked-nvidia-while-delaying-others/",
       "id": "us-doc-china-license-approvals",
       "first_seen": "2026-12-02",
-      "last_update": "2026-12-02",
-      "update_note": ""
+      "last_update": "2026-12-16",
+      "update_note": "华邮报道商务部为英伟达许可开快速通道、拖延他人。"
     },
     {
       "date": "2026-11-30",
@@ -472,15 +562,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "国会排期英伟达闭门会和听证",
-      "summary": "据知情人士，参院银行委员会将就卢特尼克与英伟达的关系、商务部对疑似走私的处理及是否忽视规避预警进行质询；参议员Kennedy称若回答不满意，国会可能将出口管制监管权移至财政部或国务院。",
-      "impact": "出口管制执法主体若变更，可能影响许可审批和对转租通道的执法力度。",
+      "summary": "卢特尼克在听证前于X上称2025年出口管制罚款3.24亿美元、2024年仅1600万，并称BIS自2024年下半年已调查Megaspeed；参议员Tillis公开批评。",
+      "impact": "听证可能影响后续执法力度与转运审查强度。",
       "direction": "neutral",
-      "source": "路透分析稿（US News转载）",
-      "url": "https://www.usnews.com/news/politics/articles/2026-12-15/analysis-lutnick-blames-biden-as-us-senators-scrutinize-his-china-chip-record",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/12/64192248/its-fake-news-and-false-howard-lutnick-fires-back-over-nvidia-chip-scandal-defends-megaspeed-probe-ahead-of-senate-hearing",
       "id": "us-congress-nvidia-hearings",
       "first_seen": "2026-11-30",
-      "last_update": "2026-12-15",
-      "update_note": "12月17日听证前，卢特尼克在X上发帖将责任推给拜登政府，参议员表态可能转移出口管制监管权，均为政治表态，无法案文本。"
+      "last_update": "2026-12-16",
+      "update_note": "卢特尼克听证前在X上为执法记录辩护，Tillis称线索指向卢特尼克。"
     },
     {
       "date": "2026-11-23",
@@ -608,42 +698,84 @@
       "jurisdiction": "US",
       "topic": "enforcement",
       "title": "美国商务部、司法部声明涉及新加坡 Megaspeed",
-      "summary": "纽约南区法院公开替代起诉书，新增中国籍被告Shuwei \"Sam\" Shao（在逃），被控与Liaw、Chang合谋将装有英伟达GPU的服务器转运至中国，并用自己的公司做幌子掩盖替Megaspeed和中国客户下单；Liaw和Chang已于2026年3月被起诉，涉案服务器约25亿美元。卢特尼克称BIS对Megaspeed的调查促成了这些指控。",
-      "impact": "执法重点扩大到融资和幌子下单环节，交易对手尽调须查清资金来源和实际下单方。",
-      "direction": "tighten",
-      "source": "美国司法部",
-      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "summary": "卢特尼克称BIS在2024年下半年即开始调查Megaspeed（本人说法）。",
+      "impact": "显示对第三地转运的执法追溯较早，转租通道合规风险持续。",
+      "direction": "neutral",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/12/64192248/its-fake-news-and-false-howard-lutnick-fires-back-over-nvidia-chip-scandal-defends-megaspeed-probe-ahead-of-senate-hearing",
       "first_seen": "2026-11-24",
-      "last_update": "2026-12-11",
-      "update_note": "12/08司法部公开替代起诉书，新增被告Shao，指其替Megaspeed和中国客户以幌子公司下单。"
+      "last_update": "2026-12-16",
+      "update_note": "卢特尼克称BIS自2024年下半年起已调查Megaspeed。"
     }
   ],
   "calendar": [
     {
       "date": "2026-12-17",
-      "title": "参院银行委员会「Oversight of U.S. Export Controls」听证（卢特尼克作证，09:00，Hart 216）",
-      "why": "可能涉及出口管制监管权转移及商务部对走私、转租规避的执法问题。",
-      "source": "参议院银行委员会",
+      "title": "FERC月度例会（E-1：PJM大负荷与同址负荷）",
+      "why": "可能就机房大负荷并网规则出命令。",
+      "source": "White & Case",
+      "url": "https://www.whitecase.com/insight-alert/summary-ferc-meeting-agenda-december-2026"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "参院银行委员会出口管制监督听证，卢特尼克作证",
+      "why": "或涉及英伟达对华许可与Megaspeed执法，影响后续管制走向。",
+      "source": "Senate Banking Committee",
       "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "BIS关联企业规则暂停期结束（二手来源待核实）",
+      "why": "恢复后可能扩大受限主体范围，影响转租对象审查。",
+      "source": "GAN Integrity",
+      "url": "https://www.ganintegrity.com/industry-updates/bis-remote-access-rule-uk-export-control-changes/?hs_amp=true"
     },
     {
       "date": "2027-02-13",
       "title": "背面供电/量子规则征求意见截止",
-      "why": "截止后BIS可能调整管制范围。",
-      "source": "Control Plane（转述FR公示稿）",
-      "url": "https://controlplane.news/article/bis-worldwide-license-quantum-helium-refrigeration-cryo-ecad-backside-power-delivery-chip-technology/"
+      "why": "可提交意见影响规则最终版本。",
+      "source": "Federal Register",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
+    },
+    {
+      "date": "2027-02-17",
+      "title": "远程访问规则下现有数据中心须取得BIS许可（约，二手来源待核实）",
+      "why": "直接决定现有机房对外租赁算力是否合规。",
+      "source": "GAN Integrity",
+      "url": "https://www.ganintegrity.com/industry-updates/bis-remote-access-rule-uk-export-control-changes/?hs_amp=true"
+    },
+    {
+      "date": "2027-07-06",
+      "title": "佛州Bay县大型数据中心暂停令到期",
+      "why": "到期后可恢复受理大型机房申请。",
+      "source": "WMBB（Yahoo News）",
+      "url": "https://www.yahoo.com/news/us/articles/data-center-moratorium-extended-until-000617898.html"
+    },
+    {
+      "date": "2027-09-01",
+      "title": "科罗拉多Adams县数据中心暂停令到期",
+      "why": "到期或正式法规生效后可恢复申请。",
+      "source": "Adams County政府",
+      "url": "https://adamscountyco.gov/about-adams-county/news/adams-county-adopts-temporary-moratorium-on-data-center-facilities/"
     }
   ],
   "today": {
     "new": [
-      "nvda-china-compliant-chips-halt",
-      "us-ms-panola-dc-moratorium-rejected",
-      "us-nc-cumberland-dc-moratorium-extended",
-      "us-fl-okaloosa-dc-moratorium"
+      "us-cn-trump-xi-chips-readout",
+      "cn-mofcom-response-bspd-quantum",
+      "us-co-adams-county-dc-moratorium",
+      "us-fl-bay-county-dc-moratorium-extended",
+      "us-wa-snohomish-dc-moratorium-extended",
+      "us-mi-barry-county-dc-moratorium"
     ],
     "updated": [
       "us-bis-bspd-quantum-ifr",
-      "us-congress-nvidia-hearings"
+      "nvda-china-compliant-chips-halt",
+      "us-ndaa-ai-chip-export-controls",
+      "us-congress-nvidia-hearings",
+      "us-doc-doj-megaspeed-statement",
+      "us-doc-china-license-approvals",
+      "us-ferc-large-load-tariffs"
     ],
     "note": ""
   }
