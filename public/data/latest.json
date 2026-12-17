@@ -1,90 +1,90 @@
 {
-  "updated_at": "2026-12-16T23:13:35+00:00",
-  "sofr": 4.2,
-  "sofr_as_of": "2026-12-15",
-  "sofr_source": "FRED（转载纽约联储数据）",
-  "sofr_url": "https://fred.stlouisfed.org/series/SOFR",
-  "fx_usdcny": 6.7061,
-  "fx_as_of": "2026-12-16",
-  "fx_source": "中国外汇交易中心（中新网转载）",
-  "fx_url": "https://www.chinanews.com.cn/cj/2026/12-16/10749448.shtml",
+  "updated_at": "2026-12-17T23:11:22+00:00",
+  "sofr": 4.18,
+  "sofr_as_of": "2026-12-16",
+  "sofr_source": "sofrrate.com（转载，纽约联储官网未抓取到；FRED 最新为 12-15 的 4.20%），可信度中等",
+  "sofr_url": "",
+  "fx_usdcny": 6.7087,
+  "fx_as_of": "2026-12-17",
+  "fx_source": "中国外汇交易中心（经中新网转载），下调 26 个基点",
+  "fx_url": "https://www.chinanews.com.cn/cj/2026/12-17/10750106.shtml",
   "headline": [
-    "美国H200成交指数单日跌8%，近1月累计跌17%",
-    "中方通报特朗普愿多出口芯片，规则与许可暂无变化",
-    "CBS披露至少12亿美元芯片经台湾走私至中国",
-    "AWS容量块H100/H200/B200/B300价格上调约15%",
-    "Mysteel：PRO 6000包月涨8.4%，H20按需涨6.2%"
+    "美国 H200 成交价 5.04 美元，近 1 月跌 22.6%",
+    "H100 成交指数降至 2.64 美元，较上期跌 3.3%",
+    "H200 对华通道改为需许可，中方放行情况待核实",
+    "BIS 审批失灵，英伟达许可被快速放行",
+    "中国租赁价本期全部沿用上期，数据待补"
   ],
   "rental": [
     {
       "region": "US",
-      "gpu": "H100",
+      "gpu": "H100 SXM",
       "gpu_key": "H100",
-      "price": 2.73,
+      "price": 2.64,
       "low": 1.54,
       "high": 12.29,
       "unit": "USD/GPU·h",
-      "source": "Ornn",
+      "source": "Ornn 成交指数",
       "url": "",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "confidence": "high",
-      "note": "较上期+0.7%；地板价为Jarvislabs现货，高价为Azure按需"
+      "note": "较上期 −3.3%；地板价为 Jarvislabs 现货；挂牌中位 3.44–3.80，与成交价口径不同"
     },
     {
       "region": "US",
       "gpu": "H200",
       "gpu_key": "H200",
-      "price": 5.2,
+      "price": 5.04,
       "low": 2.29,
       "high": 10.6,
       "unit": "USD/GPU·h",
-      "source": "成交指数（笔记未注明具体来源）",
+      "source": "Ornn 成交指数",
       "url": "",
       "as_of": "2026-12-16",
-      "confidence": "medium",
-      "note": "较上期-8.0%，近1月-17%；高价为Azure/GCP按需"
+      "confidence": "high",
+      "note": "较上期 −3.1%，近 1 月 −22.6%；高价为 Azure/GCP；上期 5.20 实为 12/15 结算值，已改正"
     },
     {
       "region": "US",
       "gpu": "B200",
       "gpu_key": "B200",
-      "price": 8.52,
-      "low": 4.23,
+      "price": 8.46,
+      "low": 2.99,
       "high": 14.24,
       "unit": "USD/GPU·h",
-      "source": "笔记未注明具体来源",
+      "source": "Ornn 成交指数",
       "url": "",
       "as_of": "2026-12-16",
-      "confidence": "medium",
-      "note": "较上期+0.2%；地板价为UpCloud现货，高价为AWS按需"
+      "confidence": "high",
+      "note": "较上期 −0.7%；地板价为 GetDeploying 现货；高价为 AWS"
     },
     {
       "region": "US",
       "gpu": "B300",
       "gpu_key": "B300",
-      "price": 10.35,
-      "low": 5,
+      "price": 10.18,
+      "low": 4.94,
       "high": 17.8,
       "unit": "USD/GPU·h",
-      "source": "笔记未注明具体来源",
+      "source": "Ornn 市场页",
       "url": "",
       "as_of": "2026-12-16",
       "confidence": "medium",
-      "note": "较上期-2.3%；地板价为Spheron现货，高价为AWS按需"
+      "note": "较上期 −1.6%；高价为 AWS；来源页未单独标注日期，按本期 Ornn 数据日期记"
     },
     {
       "region": "US",
       "gpu": "GB200",
       "gpu_key": "GB200",
-      "price": 9,
+      "price": 9.0,
       "low": 6.22,
       "high": 27.04,
       "unit": "USD/GPU·h",
-      "source": "SAVRN挂牌",
+      "source": "SAVRN 挂牌",
       "url": "",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "confidence": "low",
-      "note": "仅2个按需样本（含1个serverless），低于同源B300的10.68属样本倒挂；较上期9.99下降系CoreWeave报价被剔除，非市场降价；地板价为Azure韩国现货，高价为Azure按需"
+      "note": "持平；仅 2 个样本，低于 B300 属样本不足导致的倒挂；地板价为 Azure 现货，高价为 Azure 美国东部"
     },
     {
       "region": "US",
@@ -94,25 +94,25 @@
       "low": 7.96,
       "high": 15.93,
       "unit": "USD/GPU·h",
-      "source": "SAVRN挂牌",
+      "source": "SAVRN 挂牌",
       "url": "",
-      "as_of": "2026-12-16",
-      "confidence": "medium",
-      "note": "持平；无超大云公开价，高价取挂牌价；地板价为Verda现货"
+      "as_of": "2026-12-17",
+      "confidence": "low",
+      "note": "持平；地板价为 Verda 现货；超大云无公开价，高价取代表挂牌价；按需样本仅 5 个"
     },
     {
       "region": "US",
       "gpu": "A100",
       "gpu_key": "A100",
-      "price": 0.94,
+      "price": 0.96,
       "low": 0.53,
       "high": 5.07,
       "unit": "USD/GPU·h",
-      "source": "Ornn",
+      "source": "Ornn 成交指数",
       "url": "",
       "as_of": "2026-12-16",
       "confidence": "high",
-      "note": "较上期+1.1%；高价为GCP按需"
+      "note": "较上期 +2.1%；超大云高价 5.07 为沿用"
     },
     {
       "region": "US",
@@ -120,13 +120,13 @@
       "gpu_key": "MI300X",
       "price": 3.45,
       "low": 1.11,
-      "high": 6,
+      "high": 6.0,
       "unit": "USD/GPU·h",
-      "source": "SAVRN挂牌",
+      "source": "SAVRN 挂牌",
       "url": "",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "confidence": "medium",
-      "note": "持平；地板价为Azure现货，高价为Azure按需"
+      "note": "持平；SAVRN 挂牌，日期按本期记录"
     },
     {
       "region": "CN",
@@ -140,7 +140,7 @@
       "url": "",
       "as_of": "2026-12-16",
       "confidence": "medium",
-      "note": "持平，约合2.43美元；单台包年成交10.8万元/台·月为该型号最高成交价；高低价笔记未提供，取指数值"
+      "note": "（沿用上期）持平，约合2.43美元；单台包年成交10.8万元/台·月为该型号最高成交价；高低价笔记未提供，取指数值"
     },
     {
       "region": "CN",
@@ -154,7 +154,7 @@
       "url": "",
       "as_of": "2026-12-16",
       "confidence": "medium",
-      "note": "涨8.4%，英伟达暂停特供卡后领涨；高低价未提供，取指数值"
+      "note": "（沿用上期）涨8.4%，英伟达暂停特供卡后领涨；高低价未提供，取指数值"
     },
     {
       "region": "CN",
@@ -168,7 +168,7 @@
       "url": "",
       "as_of": "2026-12-16",
       "confidence": "medium",
-      "note": "涨6.2%；高低价未提供，取指数值"
+      "note": "（沿用上期）涨6.2%；高低价未提供，取指数值"
     },
     {
       "region": "CN",
@@ -327,6 +327,62 @@
   ],
   "purchase": [
     {
+      "region": "US",
+      "item": "H100 8卡服务器（Dihuni）",
+      "gpu": "H100",
+      "cards": 8,
+      "price": 285700,
+      "unit": "USD",
+      "channel": "渠道价",
+      "source": "Dihuni（经 GetDeploying 转引）",
+      "url": "",
+      "as_of": "",
+      "confidence": "low",
+      "note": "本期新增，转引来源，可信度低；笔记未给出来源日期和链接"
+    },
+    {
+      "region": "US",
+      "item": "HGX B300 单卡（按整机折算）",
+      "gpu": "B300",
+      "cards": 1,
+      "price": 50000,
+      "unit": "USD",
+      "channel": "渠道价",
+      "source": "cloudgpuhub（转引）",
+      "url": "",
+      "as_of": "",
+      "confidence": "low",
+      "note": "每卡 5.0–6.5 万美元，这里取区间下限；转引来源，可信度低；笔记未给出日期和链接"
+    },
+    {
+      "region": "US",
+      "item": "GB300 NVL72 整柜（全包含网络）",
+      "gpu": "GB300",
+      "cards": 72,
+      "price": 7990000,
+      "unit": "USD",
+      "channel": "全包报价",
+      "source": "转引来源（笔记未注明具体名称）",
+      "url": "",
+      "as_of": "",
+      "confidence": "low",
+      "note": "约 799–857 万美元/柜，这里取区间下限；比 ancapex 的 500 万采购价高约 60%，两者口径不同；72 卡按 NVL72 规格推定"
+    },
+    {
+      "region": "US",
+      "item": "GB300 NVL72 整柜采购价",
+      "gpu": "GB300",
+      "cards": 72,
+      "price": 5000000,
+      "unit": "USD",
+      "channel": "采购价",
+      "source": "ancapex",
+      "url": "",
+      "as_of": "",
+      "confidence": "low",
+      "note": "（沿用）与全包价 799–857 万美元口径不同；72 卡按 NVL72 规格推定；笔记未给出日期"
+    },
+    {
       "region": "CN",
       "item": "H200 整机",
       "gpu": "H200",
@@ -339,20 +395,6 @@
       "as_of": "2026-12-16",
       "confidence": "medium",
       "note": "报盘均价 636.6 万元，约为美国 Bizon 价格的 3.76 倍；笔记未注明卡数"
-    },
-    {
-      "region": "US",
-      "item": "B300 8卡整机",
-      "gpu": "B300",
-      "cards": 8,
-      "price": 507900,
-      "unit": "USD",
-      "channel": "OEM 起售价",
-      "source": "Exxact",
-      "url": "",
-      "as_of": "2026-12-16",
-      "confidence": "medium",
-      "note": "起售价 50.79 万美元；笔记未给出 URL"
     },
     {
       "region": "CN",
@@ -479,34 +521,6 @@
       "as_of": "2026-12-11",
       "confidence": "medium",
       "note": "沿用"
-    },
-    {
-      "region": "US",
-      "item": "H100 PCIe 单卡",
-      "gpu": "H100",
-      "cards": 1,
-      "price": 49600,
-      "unit": "USD",
-      "channel": "ITCT 挂牌",
-      "source": "itctshop（沿用）",
-      "url": "https://itctshop.com/nvidia-h100-h200-b200-price/",
-      "as_of": "2026-11-16",
-      "confidence": "medium",
-      "note": "沿用"
-    },
-    {
-      "region": "US",
-      "item": "GB300 NVL72 整柜（小单采购价）",
-      "gpu": "GB300",
-      "cards": 72,
-      "price": 5000000,
-      "unit": "USD",
-      "channel": "采购订单价（不含柜内冷却）",
-      "source": "ancapex（沿用；同页区间 430–500 万）",
-      "url": "https://www.ancapex.io/gb300-nvl72-price",
-      "as_of": "2026-11-24",
-      "confidence": "medium",
-      "note": "每卡约 6.94 万。Spheron 分析师区间 370–650 万"
     },
     {
       "region": "US",
@@ -679,6 +693,102 @@
   ],
   "contracts": [
     {
+      "region": "US",
+      "gpu_key": "GB200",
+      "term": "1y",
+      "price": 17.31,
+      "low": 17.31,
+      "high": 17.31,
+      "unit": "USD/GPU·h",
+      "channel": "hyperscaler",
+      "basis": "published",
+      "method": "Azure GB200 1 年承诺公开价，本期已复核",
+      "source": "Azure",
+      "url": "",
+      "as_of": "2026-12-17",
+      "confidence": "high"
+    },
+    {
+      "region": "US",
+      "gpu_key": "GB200",
+      "term": "3y",
+      "price": 11.9,
+      "low": 11.9,
+      "high": 11.9,
+      "unit": "USD/GPU·h",
+      "channel": "hyperscaler",
+      "basis": "published",
+      "method": "Azure GB200 3 年承诺公开价，本期已复核",
+      "source": "Azure",
+      "url": "",
+      "as_of": "2026-12-17",
+      "confidence": "high"
+    },
+    {
+      "region": "US",
+      "gpu_key": "GB300",
+      "term": "3y",
+      "price": 6.25,
+      "low": 6.25,
+      "high": 6.25,
+      "unit": "USD/GPU·h",
+      "channel": "market",
+      "basis": "published",
+      "method": "Astra GB300 3 年批发报价，本期已复核",
+      "source": "Astra",
+      "url": "",
+      "as_of": "2026-12-17",
+      "confidence": "medium"
+    },
+    {
+      "region": "US",
+      "gpu_key": "B200",
+      "term": "5y",
+      "price": 3.03,
+      "low": 3.03,
+      "high": 3.52,
+      "unit": "USD/GPU·h",
+      "channel": "market",
+      "basis": "estimate",
+      "method": "（沿用）沿用上期 5 年推算区间 3.03–3.52，price 取下沿；GetDeploying 60 个月最低价 3.02 作为旁证",
+      "source": "上期推算；旁证 GetDeploying",
+      "url": "",
+      "as_of": "2026-12-17",
+      "confidence": "low"
+    },
+    {
+      "region": "US",
+      "gpu_key": "B200",
+      "term": "5y",
+      "price": 3.02,
+      "low": 3.02,
+      "high": 3.02,
+      "unit": "USD/GPU·h",
+      "channel": "market",
+      "basis": "published",
+      "method": "GetDeploying 上 60 个月期限的最低挂牌价",
+      "source": "GetDeploying",
+      "url": "",
+      "as_of": "2026-12-17",
+      "confidence": "medium"
+    },
+    {
+      "region": "US",
+      "gpu_key": "H200",
+      "term": "1y",
+      "price": 3.19,
+      "low": 3.19,
+      "high": 3.19,
+      "unit": "USD/GPU·h",
+      "channel": "market",
+      "basis": "published",
+      "method": "（沿用）产业机会分析中引用的 H200 1 年约拿货价，与 Ornn 5.04 相比价差为 1.85",
+      "source": "上期长协数据",
+      "url": "",
+      "as_of": "2026-12-17",
+      "confidence": "low"
+    },
+    {
       "region": "CN",
       "gpu_key": "H100",
       "term": "1y",
@@ -810,22 +920,6 @@
       "region": "US",
       "gpu_key": "H200",
       "term": "1y",
-      "price": 3.19,
-      "low": 3.19,
-      "high": 3.4,
-      "unit": "USD/GPU·h",
-      "channel": "market",
-      "basis": "published",
-      "method": "Civo 12 个月 3.19；DigitalOcean / Compute Census 3.40",
-      "source": "SAVRN",
-      "url": "https://savrn.com/ai-index/pricing/gpus/h200",
-      "as_of": "2026-12-14",
-      "confidence": "medium"
-    },
-    {
-      "region": "US",
-      "gpu_key": "H200",
-      "term": "1y",
       "price": 5.82,
       "low": 5.82,
       "high": 7.31,
@@ -952,22 +1046,6 @@
     },
     {
       "region": "US",
-      "gpu_key": "B200",
-      "term": "5y",
-      "price": 3.28,
-      "low": 3.03,
-      "high": 3.52,
-      "unit": "USD/GPU·h",
-      "channel": "market",
-      "basis": "estimate",
-      "method": "3 年价 3.79×(1−7% 至 20%)，取中值",
-      "source": "SAVRN 推算",
-      "url": "https://savrn.com/ai-index/pricing/gpus/b200",
-      "as_of": "2026-12-15",
-      "confidence": "low"
-    },
-    {
-      "region": "US",
       "gpu_key": "B300",
       "term": "1y",
       "price": 7.22,
@@ -1034,22 +1112,6 @@
       "region": "US",
       "gpu_key": "GB200",
       "term": "1y",
-      "price": 17.31,
-      "low": 17.31,
-      "high": 19.9,
-      "unit": "USD/GPU·h",
-      "channel": "hyperscaler",
-      "basis": "published",
-      "method": "Azure 1 年预留：美国东部 60.64 万÷4÷8760=17.31；韩国南部 69.74 万对应 19.90",
-      "source": "SAVRN",
-      "url": "https://savrn.com/ai-index/pricing/gpus/gb200",
-      "as_of": "2026-12-14",
-      "confidence": "high"
-    },
-    {
-      "region": "US",
-      "gpu_key": "GB200",
-      "term": "1y",
       "price": 10.58,
       "low": 10.58,
       "high": 10.58,
@@ -1061,22 +1123,6 @@
       "url": "https://computecensus.com/gpu-prices/",
       "as_of": "2026-12-11",
       "confidence": "low"
-    },
-    {
-      "region": "US",
-      "gpu_key": "GB200",
-      "term": "3y",
-      "price": 11.9,
-      "low": 11.9,
-      "high": 13.68,
-      "unit": "USD/GPU·h",
-      "channel": "hyperscaler",
-      "basis": "published",
-      "method": "Azure 3 年预留：美国东部 125.07 万÷4÷26280=11.90；韩国南部 13.68",
-      "source": "SAVRN",
-      "url": "https://savrn.com/ai-index/pricing/gpus/gb200",
-      "as_of": "2026-12-14",
-      "confidence": "high"
     },
     {
       "region": "US",
@@ -1093,22 +1139,6 @@
       "url": "https://savrn.com/ai-index/pricing/gpus/gb300",
       "as_of": "2026-12-15",
       "confidence": "low"
-    },
-    {
-      "region": "US",
-      "gpu_key": "GB300",
-      "term": "3y",
-      "price": 6.25,
-      "low": 6.25,
-      "high": 11.95,
-      "unit": "USD/GPU·h",
-      "channel": "market",
-      "basis": "published",
-      "method": "Astra 欧盟 3 年租约 30 柜 6.25；上沿为 Verda 24 个月 11.95（按需价打 75 折）。没有美国 3 年公开价",
-      "source": "SAVRN",
-      "url": "https://savrn.com/ai-index/pricing/gpus/gb300",
-      "as_of": "2026-12-14",
-      "confidence": "medium"
     },
     {
       "region": "US",
@@ -1547,81 +1577,41 @@
     {
       "date": "2026-12-16",
       "jurisdiction": "US",
-      "title": "特朗普表态愿向中国多出口芯片",
-      "summary": "中方外交部通报称，特朗普愿意向中国多出口芯片；白宫尚未发布己方通报。",
-      "impact": "目前没有任何规则或许可变化，对供给暂无实质影响，主要影响市场预期。",
+      "title": "《华盛顿邮报》：BIS审批失灵，英伟达许可被快速放行",
+      "summary": "据《华盛顿邮报》报道，美国商务部出口管制局（BIS）审批失灵：英伟达的许可被快速放行，其他申请人的申请被拖延。",
+      "impact": "英伟达相关货源的出口许可获批更快，非英伟达芯片的出口供给受审批拖延影响，可能偏紧。",
       "direction": "neutral",
-      "source": "中国外交部通报",
+      "source": "《华盛顿邮报》（笔记未提供链接）",
       "url": ""
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-08",
       "jurisdiction": "US",
-      "title": "国务院电报披露芯片经台湾走私",
-      "summary": "CBS披露一份国务院电报，称至少12亿美元的芯片经台湾走私到中国，其中包括Blackwell Ultra。",
-      "impact": "可能加大对转运和中间方的执法压力，灰色渠道供给趋紧。",
+      "title": "BIS新规收紧英伟达芯片境外运输合规要求",
+      "summary": "据CNBC报道，BIS新规使英伟达芯片运往美国以外时的合规要求更严，渠道商转而面向美国本土数据中心。",
+      "impact": "海外供给渠道受限，美国本土的供给增加，可能对美国租赁价构成下行压力。",
       "direction": "tighten",
-      "source": "CBS",
-      "url": ""
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-09",
       "jurisdiction": "US",
-      "title": "两党参议员要求吊销英伟达对华及东南亚中间方许可",
-      "summary": "两党四名参议员致函商务部长，要求吊销英伟达对中国及东南亚中间方的出口许可；商务部长12/17出席参议院作证。",
-      "impact": "东南亚进货及海外转租通道面临进一步收紧压力。",
+      "title": "英伟达不为H200后继型号申请对华许可",
+      "summary": "约12月9日，英伟达表示不会为H200的后继型号申请对华出口许可（二手来源，日期为约数）。",
+      "impact": "中国大陆获得H200以上代际芯片的通道仍然关闭，国内高端卡长期供给偏紧。",
       "direction": "tighten",
-      "source": "参议员致商务部长信函",
+      "source": "二手来源（笔记未提供链接）",
       "url": ""
     },
     {
-      "date": "2026-12",
+      "date": "2026-11-19",
       "jurisdiction": "US",
-      "title": "NDAA程序表决第二次失败",
-      "summary": "NDAA程序表决第二次失败（212:216），AI芯片管制是卡住法案的争议条款之一。",
-      "impact": "AI芯片管制条款落地时间不确定，短期规则维持现状。",
-      "direction": "neutral",
-      "source": "研究笔记",
-      "url": ""
-    },
-    {
-      "date": "2026-12",
-      "jurisdiction": "US",
-      "title": "英伟达融资锁单与账期放宽",
-      "summary": "据报英伟达向甲骨文提供157亿美元融资，并因远程访问新规对部分客户放宽账期。",
-      "impact": "远程访问新规影响需求，英伟达以融资和账期支撑出货。",
-      "direction": "neutral",
-      "source": "媒体报道",
-      "url": ""
-    },
-    {
-      "date": "2026-12",
-      "jurisdiction": "CN",
-      "title": "海南出台算力券办法",
-      "summary": "海南出台算力券办法，2027-01-01起施行。",
-      "impact": "降低用户算力成本，利好本地算力租赁需求。",
+      "title": "美商务部批准超87.9万颗英伟达/AMD芯片对华许可",
+      "summary": "美国商务部已批准超过87.9万颗英伟达/AMD芯片的对华出口许可，其中包括H200。",
+      "impact": "对华供给的潜在规模扩大，但中方是否放行进口、实际到货多少尚未核实。",
       "direction": "loosen",
-      "source": "海南地方政策",
-      "url": ""
-    },
-    {
-      "date": "2026-12",
-      "jurisdiction": "CN",
-      "title": "武汉算力券补贴",
-      "summary": "武汉算力券对自主可控算力补贴30%，非自主可控补贴20%。",
-      "impact": "利好国产卡算力需求与价格。",
-      "direction": "loosen",
-      "source": "武汉地方政策",
-      "url": ""
-    },
-    {
-      "date": "2026-12",
-      "jurisdiction": "CN",
-      "title": "火山引擎基本停止新增GPU IaaS",
-      "summary": "火山引擎表示GPU IaaS（裸卡出租）基本停止新增。",
-      "impact": "国内裸卡出租供给减少，支撑租价。",
-      "direction": "tighten",
-      "source": "火山引擎",
+      "source": "笔记未注明来源",
       "url": ""
     }
   ],
@@ -1634,45 +1624,17 @@
       "url": ""
     },
     {
-      "route": "海外机房转租中资",
-      "status": "license",
+      "route": "第三方转租",
+      "status": "open",
       "since": "",
-      "note": "需许可，有进一步收紧压力",
-      "url": ""
-    },
-    {
-      "route": "东南亚进货",
-      "status": "license",
-      "since": "",
-      "note": "需许可，参议员施压收紧",
-      "url": ""
-    },
-    {
-      "route": "H200进入中国大陆",
-      "status": "closed",
-      "since": "",
-      "note": "关闭，特朗普表态未带来规则变化",
-      "url": ""
-    },
-    {
-      "route": "特供卡进入中国大陆",
-      "status": "closed",
-      "since": "",
-      "note": "关闭，英伟达已暂停特供卡",
-      "url": ""
-    },
-    {
-      "route": "Blackwell进入中国大陆",
-      "status": "closed",
-      "since": "",
-      "note": "关闭，另有走私案披露",
+      "note": "开放",
       "url": ""
     },
     {
       "route": "印度",
       "status": "open",
       "since": "",
-      "note": "开放，询盘增加",
+      "note": "开放",
       "url": ""
     },
     {
@@ -1681,33 +1643,68 @@
       "since": "",
       "note": "开放",
       "url": ""
+    },
+    {
+      "route": "H200→中国大陆",
+      "status": "license",
+      "since": "2026-01-13",
+      "note": "美方许可制、抽成25%；中方放行与到货未核实，较上期由关闭改为需许可",
+      "url": ""
+    },
+    {
+      "route": "海外机房转租中资",
+      "status": "license",
+      "since": "",
+      "note": "需许可",
+      "url": ""
+    },
+    {
+      "route": "东南亚进货",
+      "status": "license",
+      "since": "",
+      "note": "需许可",
+      "url": ""
+    },
+    {
+      "route": "特供卡",
+      "status": "closed",
+      "since": "",
+      "note": "关闭",
+      "url": ""
+    },
+    {
+      "route": "Blackwell系列→中国大陆",
+      "status": "closed",
+      "since": "",
+      "note": "关闭",
+      "url": ""
     }
   ],
   "opportunities": [
     {
-      "title": "国内H200持有者可考虑卖出现货",
-      "detail": "按五年闭口租金租满，总租金只比现在卖出多17%，却要承担5年违约和政策风险。",
-      "basis": "Mysteel 12/16 H200整机报盘均价636.6万元；H200五年闭口报价12.4万元/台·月"
+      "title": "美国H200不押注按需价",
+      "detail": "按1年约3.19美元拿货、按5.04美元转租，每卡每小时价差1.85美元（上期2.01美元），价差仍在收窄。建议把下游锁成6–12个月固定价，不再签3年期上游承诺。",
+      "basis": "Ornn 12/16 H200成交价5.04美元/卡·时（较上期−3.1%，近1月−22.6%）；1年约价约3.19美元"
     },
     {
-      "title": "美国H200价差收窄，转租端锁1年期",
-      "detail": "按3年长协价拿货转按需出租，每卡每小时价差从2.66美元降到2.21美元；建议锁1年期，不要裸押按需。",
-      "basis": "美国H200代表价5.20美元/卡·时，单日−8.0%，近1月−17%"
+      "title": "B300与B200整机回本速度接近",
+      "detail": "满载按需出租，两者回本均约8个月；按3年约出租，B300回本15.6个月，B200回本17.8个月。以上未扣除电力、机房和融资成本。",
+      "basis": "Ornn B300 10.18美元、B200 8.46美元/卡·时"
     },
     {
-      "title": "美国B300回本更快",
-      "detail": "按Exxact整机价、以3年长协价出租，毛回本约15.6个月。",
-      "basis": "Exxact B300 8卡整机起售价50.79万美元；B300代表价10.35美元/卡·时"
+      "title": "GB300整柜靠拆零出租获利",
+      "detail": "按3年批发价6.25美元出租，回本15.2个月；按按需价15.93美元、70%利用率拆零出租，回本约8.5个月。但按需样本只有5个，风险较高。",
+      "basis": "SAVRN GB300 15.93美元（12/17）；Astra 3年约6.25美元"
     },
     {
-      "title": "国内H100拆分转租",
-      "detail": "整包五年期与单台包年之间每台每月差1.2万元，但需承担期限错配。",
-      "basis": "H100单台包年成交10.8万元/台·月"
+      "title": "国内H200持有者倾向卖出现货",
+      "detail": "签5年闭口合同的总租金只比现在卖出多16.9%，却要承担5年的违约和政策风险。",
+      "basis": "国内H200租赁价（沿用上期）及Mysteel 12/14单卡按需价4.84美元"
     },
     {
-      "title": "PRO 6000与国产卡",
-      "detail": "英伟达暂停特供卡后，国内PRO 6000租价领涨，国产卡另有算力券补贴支撑。",
-      "basis": "Mysteel PRO 6000包月涨8.4%至6.72元；武汉算力券自主可控补贴30%"
+      "title": "中美B300价差约2倍但不宜套利",
+      "detail": "该价差反映的是通道风险，Blackwell系列进入中国大陆的通道已关闭，不建议做跨境套利。",
+      "basis": "Ornn B300 10.18美元；Blackwell对华通道关闭"
     }
   ]
 }

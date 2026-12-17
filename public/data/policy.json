@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T23:14:32+00:00",
-  "day": "2026-12-16",
+  "updated_at": "2026-12-17T23:12:11+00:00",
+  "day": "2026-12-17",
   "items": [
     {
       "date": "2026-12-16",
@@ -127,15 +127,15 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS对背面供电设计软件及三项量子技术实施全球许可",
-      "summary": "暂行最终规则于2026-12-15刊登联邦公报（91 FR 82664–82675，文号2026-25447，案卷BIS-2026-0265），当日生效。",
-      "impact": "媒体解读称影响A:5以外所有开发背面供电芯片的厂商，对算力租赁无直接影响。",
+      "summary": "规则12/15在联邦公报正式刊登并当日生效，对背面供电设计软件和技术（3D007、3E005）及三项量子相关物项（含4.5K下1,500W氦制冷，3A004）以新设\"地区稳定（RS）\"理由实施全球许可要求，逐案审查。原文明确称采用RS理由是为使这些物项在CFIUS审查中算作\"关键技术\"。",
+      "impact": "不直接管GPU或算力租赁，但在美建机房若有外资入股且涉及相关技术，CFIUS审查范围可能扩大（推断，规则未专门提及机房）。",
       "direction": "tighten",
-      "source": "Federal Register",
+      "source": "Federal Register；Morgan Lewis；Expeditors",
       "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
       "id": "us-bis-bspd-quantum-ifr",
       "first_seen": "2026-12-12",
-      "last_update": "2026-12-16",
-      "update_note": "12-15正式刊登联邦公报并生效，征求意见截止2027-02-13。"
+      "last_update": "2026-12-17",
+      "update_note": "12/15正式刊登生效（12/11为公示日）；在途货物须于2027-01-14前完成，征求意见截止日更正为2027-02-16。"
     },
     {
       "date": "2026-12-11",
@@ -710,72 +710,24 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-17",
-      "title": "FERC月度例会（E-1：PJM大负荷与同址负荷）",
-      "why": "可能就机房大负荷并网规则出命令。",
-      "source": "White & Case",
-      "url": "https://www.whitecase.com/insight-alert/summary-ferc-meeting-agenda-december-2026"
+      "date": "2027-01-14",
+      "title": "背面供电/量子规则在途货物完成期限",
+      "why": "12/15前已在途的合格货物须在此前完成出口、再出口或境内转让并留存记录。",
+      "source": "Morgan Lewis",
+      "url": "https://www.morganlewis.com/pubs/2026/12/bis-announces-worldwide-controls-on-critical-quantum-and-semiconductor-technologies"
     },
     {
-      "date": "2026-12-17",
-      "title": "参院银行委员会出口管制监督听证，卢特尼克作证",
-      "why": "或涉及英伟达对华许可与Megaspeed执法，影响后续管制走向。",
-      "source": "Senate Banking Committee",
-      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
-    },
-    {
-      "date": "2027-01-10",
-      "title": "BIS关联企业规则暂停期结束（二手来源待核实）",
-      "why": "恢复后可能扩大受限主体范围，影响转租对象审查。",
-      "source": "GAN Integrity",
-      "url": "https://www.ganintegrity.com/industry-updates/bis-remote-access-rule-uk-export-control-changes/?hs_amp=true"
-    },
-    {
-      "date": "2027-02-13",
-      "title": "背面供电/量子规则征求意见截止",
-      "why": "可提交意见影响规则最终版本。",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"
-    },
-    {
-      "date": "2027-02-17",
-      "title": "远程访问规则下现有数据中心须取得BIS许可（约，二手来源待核实）",
-      "why": "直接决定现有机房对外租赁算力是否合规。",
-      "source": "GAN Integrity",
-      "url": "https://www.ganintegrity.com/industry-updates/bis-remote-access-rule-uk-export-control-changes/?hs_amp=true"
-    },
-    {
-      "date": "2027-07-06",
-      "title": "佛州Bay县大型数据中心暂停令到期",
-      "why": "到期后可恢复受理大型机房申请。",
-      "source": "WMBB（Yahoo News）",
-      "url": "https://www.yahoo.com/news/us/articles/data-center-moratorium-extended-until-000617898.html"
-    },
-    {
-      "date": "2027-09-01",
-      "title": "科罗拉多Adams县数据中心暂停令到期",
-      "why": "到期或正式法规生效后可恢复申请。",
-      "source": "Adams County政府",
-      "url": "https://adamscountyco.gov/about-adams-county/news/adams-county-adopts-temporary-moratorium-on-data-center-facilities/"
+      "date": "2027-02-16",
+      "title": "背面供电/量子规则征求意见截止（更正自2/13）",
+      "why": "刊登后60天落在周六及总统日后顺延，是对规则提出修改意见的窗口。",
+      "source": "Morgan Lewis；Expeditors",
+      "url": "https://info.expeditors.com/newsflash/bis-announces-new-export-controls-on-quantum-and-semiconductor-technologies"
     }
   ],
   "today": {
-    "new": [
-      "us-cn-trump-xi-chips-readout",
-      "cn-mofcom-response-bspd-quantum",
-      "us-co-adams-county-dc-moratorium",
-      "us-fl-bay-county-dc-moratorium-extended",
-      "us-wa-snohomish-dc-moratorium-extended",
-      "us-mi-barry-county-dc-moratorium"
-    ],
+    "new": [],
     "updated": [
-      "us-bis-bspd-quantum-ifr",
-      "nvda-china-compliant-chips-halt",
-      "us-ndaa-ai-chip-export-controls",
-      "us-congress-nvidia-hearings",
-      "us-doc-doj-megaspeed-statement",
-      "us-doc-china-license-approvals",
-      "us-ferc-large-load-tariffs"
+      "us-bis-bspd-quantum-ifr"
     ],
     "note": ""
   }
