@@ -1,7 +1,97 @@
 {
-  "updated_at": "2026-12-17T23:12:11+00:00",
-  "day": "2026-12-17",
+  "updated_at": "2026-12-18T23:13:20+00:00",
+  "day": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-18",
+      "jurisdiction": "US",
+      "topic": "export-control",
+      "title": "BIS新增47个实体清单条目并修订3条",
+      "summary": "BIS将巴西、中国、法国、印尼、日本、马来西亚、新加坡、韩国、台湾、泰国、阿联酋等地主体列入实体清单，所有受EAR管辖物项需许可且推定拒绝，部分主体列入理由为「向受关注的远程最终用户提供大量算力」。规则12/18生效，在途货物须于2027-01-19前完成，预定12/22刊登联邦公报。",
+      "impact": "第三地neocloud只要有中国租户即面临被列入的实际判例，换到巴西、法国、泰国等地建机房也无法规避。",
+      "direction": "tighten",
+      "source": "Federal Register 公示原文；KPMG",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "id": "us-bis-entity-list-47-1218",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-17",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "俄亥俄Union市6:1通过180天暂停令",
+      "summary": "Union市6:1通过180天数据中心暂停令，冻结Panattoni的Project Flyer，是否全面禁止将交由特别选举决定。",
+      "impact": "当地机房项目暂停，可能转为永久禁令。",
+      "direction": "tighten",
+      "source": "WHIO",
+      "url": "https://www.whio.com/news/local/city-council-approves-temporarily-ban-data-centers-part-montgomery-co/IEDMKLU7PZDPXBXTMQQWTEF4G4/",
+      "id": "us-oh-union-dc-moratorium",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-17",
+      "jurisdiction": "US",
+      "topic": "congress",
+      "title": "卢特尼克出席参议院银行委员会出口管制听证",
+      "summary": "书面证词称出口管制罚款从2024年的1600万美元增至2025年的3.24亿美元，未提及新规则。媒体转述其口头称按许可售往中国的H200共12.7万颗，用途为电商和社交媒体，并同意提供安装地址。",
+      "impact": "国会对对华芯片许可与安装地址的追问加强，算力最终用途与部署位置将受更严审视。",
+      "direction": "tighten",
+      "source": "参议院银行委员会",
+      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "id": "us-lutnick-senate-banking-hearing",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-17",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "多地数据中心暂停令延长或否决（二手汇总）",
+      "summary": "据Strisker汇总：北卡Greensboro暂停令延至2027-08-17并扩至所有规模，南达科他Butte县以5年暂停令替代禁令，马里兰Calvert县暂停令延至2028-08-28，南达科他Rapid City 7:3否决暂停令。",
+      "impact": "地方暂停令持续扩散和延长，美国选址空间收窄。",
+      "direction": "tighten",
+      "source": "Strisker（二手汇总）",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-14-december-17-2026/",
+      "id": "us-dc-local-moratoria-1214-1217",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-17",
+      "jurisdiction": "US",
+      "topic": "export-control",
+      "title": "卢特尼克称起草芯片位置核验和杀开关规则",
+      "summary": "卢特尼克在听证会上口头表示「一个月内」会出台规则，目前无规则文本。媒体描述为要求厂商核验先进GPU部署位置，芯片进入受限地区后自动停止运行。",
+      "impact": "若落地，转租或异地部署的GPU可被定位并远程停用，转租通道风险大增。",
+      "direction": "tighten",
+      "source": "Digital Today转述Business Insider",
+      "url": "https://digitaltoday.co.kr/cn/view/141018/us-commerce-secretary-nvidia-chip-exports-to-china-kill-switch-mandate",
+      "id": "us-bis-chip-location-verification-plan",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-16",
+      "jurisdiction": "US",
+      "topic": "export-control",
+      "title": "贝森特称H200为对华销售上限",
+      "summary": "贝森特在迈阿密America Business Forum称H200是对华销售上限，但上限会随新一代产品上调；属官员表态，非规则变化。",
+      "impact": "为对华可售芯片划定边界，短期内中国客户可获得的最高算力规格不变。",
+      "direction": "neutral",
+      "source": "Yahoo Finance（路透）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-h200-most-advanced-chip-093331368.html",
+      "id": "us-bessent-h200-ceiling",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
     {
       "date": "2026-12-16",
       "jurisdiction": "US",
@@ -15,6 +105,66 @@
       "id": "us-wa-snohomish-dc-moratorium-extended",
       "first_seen": "2026-12-16",
       "last_update": "2026-12-16",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "犹他Grand县规划委员会建议禁止数据中心",
+      "summary": "Grand县规划委员会一致建议在土地使用法规中禁止数据中心，现行暂停令1/3到期。",
+      "impact": "当地可能由暂停转为永久禁止建机房。",
+      "direction": "tighten",
+      "source": "Moab Times",
+      "url": "https://www.moabtimes.com/articles/grand-county-gets-closer-to-a-data-center-ban/",
+      "id": "us-ut-grand-county-dc-ban",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "南卡Beaufort县两年暂停令二读通过",
+      "summary": "Beaufort县两年数据中心暂停令二读通过，尚需三读；票数报道不一（7:3或8:3）。",
+      "impact": "当地机房建设可能冻结两年。",
+      "direction": "tighten",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/politics/articles/beaufort-co-one-step-away-155312053.html",
+      "id": "us-sc-beaufort-moratorium-2nd-reading",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "俄亥俄参议院审议修订版HB 646",
+      "summary": "修订版拟作废地方官员与开发商的保密协议，数据中心销售税和财产税减免上限定为50%，享受优惠的新机房按峰值负荷每MW缴5万美元用于周边居民减税。",
+      "impact": "俄亥俄新建机房税收优惠缩水且成本增加。",
+      "direction": "tighten",
+      "source": "Ohio Capital Journal",
+      "url": "https://ohiocapitaljournal.com/2026/12/15/ohio-state-senators-introduce-new-data-center-legislation/",
+      "id": "us-oh-hb646-revised",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "佐治亚PSC通过大用户成本分摊和解协议",
+      "summary": "佐治亚州公用事业委员会一致通过和解协议，自2027年起Georgia Power向数据中心等大用户收取的收入中更大比例用于输配电等非燃料成本。协议不降低现有电费，收入损失留待下次电价案决定。",
+      "impact": "佐治亚数据中心承担的电网成本比例上升。",
+      "direction": "tighten",
+      "source": "Georgia Recorder",
+      "url": "https://georgiarecorder.com/2026/12/16/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/",
+      "id": "us-ga-psc-large-load-cost-allocation",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
       "update_note": ""
     },
     {
@@ -91,6 +241,36 @@
       "first_seen": "2026-12-15",
       "last_update": "2026-12-16",
       "update_note": "披露涉及型号，另有报道称取消12月RTX Pro 5500小批量发运，并传暂停向新马泰台云伙伴发运。"
+    },
+    {
+      "date": "2026-12-14",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "密苏里SB 73拟全州暂停10MW以上数据中心",
+      "summary": "参议员Rook预先提交SB 73，全州暂停10MW以上数据中心至2030-08-28，在建项目也须停工，违规罚款每天最高100万美元，附紧急条款。",
+      "impact": "若通过，密苏里将无法新建或续建大型机房。",
+      "direction": "tighten",
+      "source": "KMBC",
+      "url": "https://www.kmbc.com/article/missouri-data-center-construction-moratorium-senate-bill-73-2030/74702871",
+      "id": "us-mo-sb73-statewide-moratorium",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-14",
+      "jurisdiction": "US",
+      "topic": "congress",
+      "title": "Hawley提出《No AI Chips to China Act》",
+      "summary": "法案拟禁止向中国出口或转移包括芯片在内的AI技术和知识产权、禁止对中国AI提供直接或间接支持（明确包括数据中心服务）、禁止美国人投资中国AI。仅为提案，尚无委员会动作。",
+      "impact": "若通过，将直接禁止向中国客户提供数据中心与算力租赁服务。",
+      "direction": "tighten",
+      "source": "Hawley参议员办公室",
+      "url": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+      "id": "us-hawley-no-ai-chips-to-china-act",
+      "first_seen": "2026-12-18",
+      "last_update": "2026-12-18",
+      "update_note": ""
     },
     {
       "date": "2026-12-14",
@@ -427,15 +607,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "Cromwell通过6个月数据中心暂停令",
-      "summary": "一个追踪站写表决日为12-04，另一追踪站称公告刊登15天后才生效。生效日需以镇政府公告为准。",
-      "impact": "当地新建机房短期受阻。",
+      "summary": "康州Cromwell此前通过6个月数据中心暂停令。",
+      "impact": "当地机房建设暂停且失去税收优惠。",
       "direction": "tighten",
-      "source": "Savrn（二手追踪站）",
-      "url": "https://savrn.com/blog/data-center-moratorium-tracker-update-2026-12-07",
+      "source": "Strisker（二手汇总）",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-14-december-17-2026/",
       "id": "us-dc-cromwell-moratorium",
       "first_seen": "2026-12-08",
-      "last_update": "2026-12-10",
-      "update_note": "追踪站称表决日为12-04、公告刊登15天后生效，与现有日期有出入待核实。"
+      "last_update": "2026-12-18",
+      "update_note": "Cromwell进一步禁止给数据中心税收优惠。"
     },
     {
       "date": "2026-12-03",
@@ -710,24 +890,44 @@
   ],
   "calendar": [
     {
-      "date": "2027-01-14",
-      "title": "背面供电/量子规则在途货物完成期限",
-      "why": "12/15前已在途的合格货物须在此前完成出口、再出口或境内转让并留存记录。",
-      "source": "Morgan Lewis",
-      "url": "https://www.morganlewis.com/pubs/2026/12/bis-announces-worldwide-controls-on-critical-quantum-and-semiconductor-technologies"
+      "date": "2026-12-22",
+      "title": "47个实体清单条目正式刊登联邦公报",
+      "why": "正式刊登后规则文本与生效细节定稿。",
+      "source": "Federal Register 公示",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
     },
     {
-      "date": "2027-02-16",
-      "title": "背面供电/量子规则征求意见截止（更正自2/13）",
-      "why": "刊登后60天落在周六及总统日后顺延，是对规则提出修改意见的窗口。",
-      "source": "Morgan Lewis；Expeditors",
-      "url": "https://info.expeditors.com/newsflash/bis-announces-new-export-controls-on-quantum-and-semiconductor-technologies"
+      "date": "2027-01-03",
+      "title": "犹他Grand县数据中心暂停令到期",
+      "why": "可能被永久禁令取代。",
+      "source": "Moab Times",
+      "url": "https://www.moabtimes.com/articles/grand-county-gets-closer-to-a-data-center-ban/"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "47个实体清单条目在途货物保留条款截止",
+      "why": "此后对被列实体的在途货物也需许可。",
+      "source": "Federal Register 公示",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
     }
   ],
   "today": {
-    "new": [],
+    "new": [
+      "us-bis-entity-list-47-1218",
+      "us-lutnick-senate-banking-hearing",
+      "us-bis-chip-location-verification-plan",
+      "us-bessent-h200-ceiling",
+      "us-hawley-no-ai-chips-to-china-act",
+      "us-ga-psc-large-load-cost-allocation",
+      "us-mo-sb73-statewide-moratorium",
+      "us-oh-hb646-revised",
+      "us-oh-union-dc-moratorium",
+      "us-sc-beaufort-moratorium-2nd-reading",
+      "us-dc-local-moratoria-1214-1217",
+      "us-ut-grand-county-dc-ban"
+    ],
     "updated": [
-      "us-bis-bspd-quantum-ifr"
+      "us-dc-cromwell-moratorium"
     ],
     "note": ""
   }
