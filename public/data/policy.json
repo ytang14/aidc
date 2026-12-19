@@ -1,20 +1,50 @@
 {
-  "updated_at": "2026-12-18T23:13:20+00:00",
-  "day": "2026-12-18",
+  "updated_at": "2026-12-19T23:15:27+00:00",
+  "day": "2026-12-19",
   "items": [
+    {
+      "date": "2026-12-18",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "多地通过或推进数据中心暂停令",
+      "summary": "新泽西Newark一致通过对5000平方英尺以上数据中心暂停一年，新墨西哥Taos县对1MW以上暂停18个月，佐治亚Jasper县延长暂停令至2027年4月，伊利诺伊Belvidere 9:0通过修订后一年期暂停，明尼苏达Albert Lea一读通过12个月暂停；加州San Luis Obispo县12-18特别会议审议最长两年紧急暂停令，结果未知。",
+      "impact": "在美新建机房的选址空间继续收窄，多地项目审批将推迟6至18个月。",
+      "direction": "tighten",
+      "source": "The Newark Times等地方媒体",
+      "url": "https://thenewarktimes.com/newark-passes-a-one-year-data-center-moratorium-what-happens-next/",
+      "id": "us-dc-local-moratoria-1218",
+      "first_seen": "2026-12-19",
+      "last_update": "2026-12-19",
+      "update_note": ""
+    },
     {
       "date": "2026-12-18",
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS新增47个实体清单条目并修订3条",
-      "summary": "BIS将巴西、中国、法国、印尼、日本、马来西亚、新加坡、韩国、台湾、泰国、阿联酋等地主体列入实体清单，所有受EAR管辖物项需许可且推定拒绝，部分主体列入理由为「向受关注的远程最终用户提供大量算力」。规则12/18生效，在途货物须于2027-01-19前完成，预定12/22刊登联邦公报。",
-      "impact": "第三地neocloud只要有中国租户即面临被列入的实际判例，换到巴西、法国、泰国等地建机房也无法规避。",
+      "summary": "规则以向\"受关注的远程最终用户\"提供大量算力或存在\"重大转移风险\"为由，列入Aolani Cloud、ZData、PT Megaspeed International Indonesia、Novagate Cloud及其多国关联公司，另列10家台湾企业和2名个人，出口需许可且原则上不批；19个实体加注脚注4，适用实体清单版外国直接产品规则。规则未要求交还或关停已持有设备，被列名者可按EAR 744.16申请移除。",
+      "impact": "远程算力供给本身成为列名理由，且实体清单约束包括组装厂在内的所有卖家，东南亚转租通道风险显著上升。",
       "direction": "tighten",
-      "source": "Federal Register 公示原文；KPMG",
+      "source": "Federal Register 2026-26009；StockTitan；联合报",
       "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
       "id": "us-bis-entity-list-47-1218",
       "first_seen": "2026-12-18",
-      "last_update": "2026-12-18",
+      "last_update": "2026-12-19",
+      "update_note": "12-19台湾经济部称部分被列名者已被地检署起诉并将主动调查违规出口和转运，德晉科技称系前员工个人行为、拟申请移除；媒体报道智邦英文名出现在华运国际物流别名栏。"
+    },
+    {
+      "date": "2026-12-17",
+      "jurisdiction": "US",
+      "topic": "vendor",
+      "title": "纽时报道英伟达向出口管制相关分析师施压",
+      "summary": "据TechTimes转述纽时报道，英伟达向影响出口管制政策的分析师和智库施压；报道还提及NPR称英伟达游说支出接近500万美元。此为媒体报道，非监管行动。",
+      "impact": "可能加剧国会对英伟达的审查压力，间接影响后续芯片管制和转租通道监管力度。",
+      "direction": "neutral",
+      "source": "TechTimes（转述纽约时报）",
+      "url": "https://techtimes.com/articles/332748/20261218/nvidia-pressured-analysts-who-shape-chip-export-controls-new-york-times-reports-hearing-day.htm",
+      "id": "nvda-nyt-analyst-pressure-1217",
+      "first_seen": "2026-12-19",
+      "last_update": "2026-12-19",
       "update_note": ""
     },
     {
@@ -607,15 +637,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "Cromwell通过6个月数据中心暂停令",
-      "summary": "康州Cromwell此前通过6个月数据中心暂停令。",
-      "impact": "当地机房建设暂停且失去税收优惠。",
+      "summary": "Cromwell通过6个月数据中心暂停令。",
+      "impact": "当地新建机房受阻且无法获得税收优惠。",
       "direction": "tighten",
-      "source": "Strisker（二手汇总）",
+      "source": "Strisker周报（二手汇总）",
       "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-14-december-17-2026/",
       "id": "us-dc-cromwell-moratorium",
       "first_seen": "2026-12-08",
-      "last_update": "2026-12-18",
-      "update_note": "Cromwell进一步禁止给数据中心税收优惠。"
+      "last_update": "2026-12-19",
+      "update_note": "据二手汇总，Cromwell已禁止给数据中心税收优惠，尚未核实一手来源。"
     },
     {
       "date": "2026-12-03",
@@ -890,43 +920,62 @@
   ],
   "calendar": [
     {
+      "date": "2026-12-21",
+      "title": "SPP ER27-578（PALS）评论截止",
+      "why": "大负荷电价规则评论截止，延期动议待决，可能改至1-15。",
+      "source": "Legal500",
+      "url": "https://www.legal500.com/intelligence/united-states/energy-and-natural-resources/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
+    },
+    {
       "date": "2026-12-22",
       "title": "47个实体清单条目正式刊登联邦公报",
-      "why": "正式刊登后规则文本与生效细节定稿。",
-      "source": "Federal Register 公示",
+      "why": "正式刊登后规则文本定稿，可核对细节。",
+      "source": "Federal Register 2026-26009",
       "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
     },
     {
-      "date": "2027-01-03",
-      "title": "犹他Grand县数据中心暂停令到期",
-      "why": "可能被永久禁令取代。",
-      "source": "Moab Times",
-      "url": "https://www.moabtimes.com/articles/grand-county-gets-closer-to-a-data-center-ban/"
+      "date": "2027-01-01",
+      "title": "新墨西哥候任州长Haaland就职",
+      "why": "她承诺考虑全州数据中心暂停令。",
+      "source": "Hyperlocal Loop",
+      "url": "https://hyperlocalloop.com/taos-county-commission-adopts-18-month-moratorium-on-large-data-centers/"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "BIS 50%关联方规则暂停期结束",
+      "why": "届时实体清单限制可能自动扩展到被列名者持股50%以上的公司。",
+      "source": "Federal Register 2026-22793",
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "MISO ER27-526、SPP ER27-578评论截止（若延期获准）",
+      "why": "大负荷接入电价规则评论期，延期动议待决需确认。",
+      "source": "Legal500",
+      "url": "https://www.legal500.com/intelligence/united-states/energy-and-natural-resources/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
     },
     {
       "date": "2027-01-19",
-      "title": "47个实体清单条目在途货物保留条款截止",
-      "why": "此后对被列实体的在途货物也需许可。",
-      "source": "Federal Register 公示",
+      "title": "47个实体条目在途货物条款截止",
+      "why": "仅12-18已装运且有实际订单的货物可放行，仅签采购单不算。",
+      "source": "Federal Register 2026-26009",
       "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "德州候任州长Hinojosa就职",
+      "why": "她承诺在州议会立法前暂停所有数据中心审批（二手来源）。",
+      "source": "SOFX（转引Texas Tribune）",
+      "url": "https://www.sofx.com/four-doors-closing/"
     }
   ],
   "today": {
     "new": [
-      "us-bis-entity-list-47-1218",
-      "us-lutnick-senate-banking-hearing",
-      "us-bis-chip-location-verification-plan",
-      "us-bessent-h200-ceiling",
-      "us-hawley-no-ai-chips-to-china-act",
-      "us-ga-psc-large-load-cost-allocation",
-      "us-mo-sb73-statewide-moratorium",
-      "us-oh-hb646-revised",
-      "us-oh-union-dc-moratorium",
-      "us-sc-beaufort-moratorium-2nd-reading",
-      "us-dc-local-moratoria-1214-1217",
-      "us-ut-grand-county-dc-ban"
+      "nvda-nyt-analyst-pressure-1217",
+      "us-dc-local-moratoria-1218"
     ],
     "updated": [
+      "us-bis-entity-list-47-1218",
       "us-dc-cromwell-moratorium"
     ],
     "note": ""
