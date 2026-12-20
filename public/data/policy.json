@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-19T23:15:27+00:00",
-  "day": "2026-12-19",
+  "updated_at": "2026-12-20T23:14:18+00:00",
+  "day": "2026-12-20",
   "items": [
+    {
+      "date": "2026-12-18",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "俄勒冈议员推进三年数据中心暂停法案（传闻）",
+      "summary": "据KTVZ 12/18推文（转引自Strisker周报），俄勒冈州议员推进一项三年期数据中心暂停法案，法案编号和程序阶段未核实。",
+      "impact": "若推进，俄勒冈新建机房可能面临长期停批。",
+      "direction": "tighten",
+      "source": "Strisker周报（转引KTVZ）",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-14-december-17-2026/",
+      "id": "us-or-dc-moratorium-bill",
+      "first_seen": "2026-12-20",
+      "last_update": "2026-12-20",
+      "update_note": ""
+    },
     {
       "date": "2026-12-18",
       "jurisdiction": "US",
@@ -31,6 +46,21 @@
       "first_seen": "2026-12-18",
       "last_update": "2026-12-19",
       "update_note": "12-19台湾经济部称部分被列名者已被地检署起诉并将主动调查违规出口和转运，德晉科技称系前员工个人行为、拟申请移除；媒体报道智邦英文名出现在华运国际物流别名栏。"
+    },
+    {
+      "date": "2026-12-17",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "密苏里Hazelwood将审议一年期暂停令",
+      "summary": "密苏里Hazelwood市将审议一年期数据中心暂停令，1/6一读（二手来源）。",
+      "impact": "Hazelwood新建机房项目可能被暂停一年。",
+      "direction": "tighten",
+      "source": "Strisker日报",
+      "url": "https://writing.strisker.com/data-centers-daily-notes-december-17-2026/",
+      "id": "us-mo-hazelwood-dc-moratorium",
+      "first_seen": "2026-12-20",
+      "last_update": "2026-12-20",
+      "update_note": ""
     },
     {
       "date": "2026-12-17",
@@ -67,15 +97,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "卢特尼克出席参议院银行委员会出口管制听证",
-      "summary": "书面证词称出口管制罚款从2024年的1600万美元增至2025年的3.24亿美元，未提及新规则。媒体转述其口头称按许可售往中国的H200共12.7万颗，用途为电商和社交媒体，并同意提供安装地址。",
-      "impact": "国会对对华芯片许可与安装地址的追问加强，算力最终用途与部署位置将受更严审视。",
+      "summary": "委员会主席Scott表示，听证后将提出法案，把商务部关联方规则（50%规则）写进法律。该规则的暂停期于2027-01-10到期。",
+      "impact": "50%规则若入法，经由中资控股子公司租用算力的路径将被长期封堵。",
       "direction": "tighten",
-      "source": "参议院银行委员会",
-      "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+      "source": "Nextgov",
+      "url": "https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/",
       "id": "us-lutnick-senate-banking-hearing",
       "first_seen": "2026-12-18",
-      "last_update": "2026-12-18",
-      "update_note": ""
+      "last_update": "2026-12-20",
+      "update_note": "补充：Scott拟提出法案将50%关联方规则写入法律。"
     },
     {
       "date": "2026-12-17",
@@ -97,15 +127,15 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "卢特尼克称起草芯片位置核验和杀开关规则",
-      "summary": "卢特尼克在听证会上口头表示「一个月内」会出台规则，目前无规则文本。媒体描述为要求厂商核验先进GPU部署位置，芯片进入受限地区后自动停止运行。",
-      "impact": "若落地，转租或异地部署的GPU可被定位并远程停用，转租通道风险大增。",
+      "summary": "卢特尼克称位置核验规则将在“未来几周内”出台，目前仅为表态，尚无规则原文。",
+      "impact": "出台后在租芯片可能需持续证明物理位置，影响境外机房转租。",
       "direction": "tighten",
-      "source": "Digital Today转述Business Insider",
-      "url": "https://digitaltoday.co.kr/cn/view/141018/us-commerce-secretary-nvidia-chip-exports-to-china-kill-switch-mandate",
+      "source": "technology.org",
+      "url": "https://www.technology.org/2026/12/18/lutnick-chip-tracking-rule-location-verification-ai-chips-china/",
       "id": "us-bis-chip-location-verification-plan",
       "first_seen": "2026-12-18",
-      "last_update": "2026-12-18",
-      "update_note": ""
+      "last_update": "2026-12-20",
+      "update_note": "卢特尼克称规则“未来几周内”出台；参议院通过的Chip Security Act会把同类要求写入法律。"
     },
     {
       "date": "2026-12-16",
@@ -442,15 +472,15 @@
       "jurisdiction": "Other",
       "topic": "third-country",
       "title": "荷兰政府与ASML反对MATCH Act",
-      "summary": "MATCH Act条款随NDAA程序表决失败而卡住。",
-      "impact": "设备管制扩围暂缓，对算力租赁的直接影响有限。",
-      "direction": "neutral",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "summary": "MATCH Act针对制芯设备，推动盟友采取一致管制，已随S.6088法案包在参议院通过。",
+      "impact": "对算力租赁影响间接，主要作用于制芯设备供应链。",
+      "direction": "tighten",
+      "source": "Cotton参议员新闻稿",
+      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/",
       "id": "nl-asml-oppose-match-act",
       "first_seen": "2026-12-10",
-      "last_update": "2026-12-11",
-      "update_note": "NDAA程序表决失败，MATCH Act暂时受阻。"
+      "last_update": "2026-12-20",
+      "update_note": "MATCH Act随S.6088于12/20在参议院通过，待众议院表决。"
     },
     {
       "date": "2026-12-09",
@@ -517,15 +547,15 @@
       "jurisdiction": "US",
       "topic": "enforcement",
       "title": "司法部起诉三人涉嫌与Megaspeed合谋转运",
-      "summary": "据二手报道，司法部起诉三人（中国、台湾、美国公民各一人）涉嫌与Megaspeed合谋转运英伟达技术，两名外籍人士在逃。justice.gov原文未找到，待核实。",
-      "impact": "通过第三地转运或转租算力的执法风险上升。",
+      "summary": "据半岛电视台12/19报道，卢特尼克本周表示预计联邦检察官会对Alice Huang和Kang Wei提起刑事指控。目前未查到已提起指控。",
+      "impact": "执法可能延伸至更多个人，转运与转租中介的刑事风险上升。",
       "direction": "tighten",
-      "source": "GSM Global News（二手）",
-      "url": "https://gsmglobalnews.com/article/d20261210-huangintel2.html",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips",
       "id": "us-doj-megaspeed-indictment",
       "first_seen": "2026-12-12",
-      "last_update": "2026-12-12",
-      "update_note": ""
+      "last_update": "2026-12-20",
+      "update_note": "卢特尼克表示预计将对Alice Huang和Kang Wei提起刑事指控，尚未证实已起诉。"
     },
     {
       "date": "2026-12-08",
@@ -562,15 +592,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "NDAA草案纳入AI芯片出口管制条款",
-      "summary": "12-15众议院再次未能推进NDAA，为7天内第二次受挫；议员希望休会前通过。",
-      "impact": "管制条款落地时间不确定，且评论认为通过后商务部仍有较大裁量权。",
-      "direction": "neutral",
-      "source": "Quartz（援引CNBC）",
-      "url": "https://qz.com/trump-xi-dinner-export-more-chips-china-121626",
+      "summary": "NDAA卡住后，参议院把AI OVERWATCH Act、Chip Security Act和MATCH Act拆出，打包成《Export Controls Modernization Act》（S.6088）通过，无参议员反对。据转述，Chip Security Act要求受管制芯片带位置核验等机制，出口商发现转移或篡改须报BIS；AI OVERWATCH Act让国会审查先进AI芯片出口许可（早期版本的“对对手国禁运18个月”是否保留待核对原文）。",
+      "impact": "若成法，芯片位置核验和转移报告将成为法定义务，转租给中国客户的通道会更难隐藏。",
+      "direction": "tighten",
+      "source": "Cotton参议员新闻稿；Townhall；StartupFortune",
+      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/",
       "id": "us-ndaa-ai-chip-export-controls",
       "first_seen": "2026-12-09",
-      "last_update": "2026-12-16",
-      "update_note": "众议院12-15再次未能推进NDAA，7天内第二次受挫。"
+      "last_update": "2026-12-20",
+      "update_note": "12/20参议院单独通过S.6088法案包，众议院计划12/21按快速程序表决，需三分之二多数。"
     },
     {
       "date": "2026-12-08",
@@ -601,6 +631,21 @@
       "first_seen": "2026-12-08",
       "last_update": "2026-12-10",
       "update_note": "众议院外交委员会公布Teter完整访谈记录（发布日期未核实）。"
+    },
+    {
+      "date": "2026-12-05",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "媒体称中企租用美国境内Blackwell算力",
+      "summary": "有媒体认为远程访问规则只管境外机房出租，中国公司远程租用美国境内机房算力不在覆盖范围内；该文援引NBC News 12/5报道称阿里、字节、腾讯在租用美国境内Blackwell算力，但未给出具体合同。",
+      "impact": "若解读成立，美国境内机房对中国客户出租仍有空间，但须请律师核对规则原文适用范围。",
+      "direction": "neutral",
+      "source": "StartupFortune（援引NBC News）",
+      "url": "https://startupfortune.com/chinese-tech-giants-rent-banned-nvidia-chips-in-us-data-centers-as-the-loophole-stays-open/",
+      "id": "us-cn-firms-rent-us-dc-compute-loophole",
+      "first_seen": "2026-12-20",
+      "last_update": "2026-12-20",
+      "update_note": ""
     },
     {
       "date": "2026-12-04",
@@ -848,14 +893,14 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS 远程访问规则生效（11/16 公布）",
-      "summary": "据律所WFW解读，BIS发布远程访问规则FAQ：需要授权的走咨询意见（advisory opinion）申请；新发生的业务没有90天宽限期，不论芯片何时出口。",
-      "impact": "向受限客户新开算力租赁须立即取得授权，不能依赖宽限期。",
+      "summary": "规则11/19刊登即生效，意见征集截至2027-01-18，在途货物豁免须在2026-12-21前完成。已向总部位于D:5国家组（含中国）或澳门的公司提供大量算力的数据中心，须在生效后90天内取得许可，否则“将面临后续出口限制”；仅用于商业推荐系统的算力满足报告要求可豁免。",
+      "impact": "向中国客户出租算力的存量机房须在约2027-02-17前拿到许可。",
       "direction": "tighten",
-      "source": "Watson Farley & Williams",
-      "url": "https://www.wfw.com/articles/ai-data-centres-in-asia-when-your-customers-trigger-a-us-export-licence/",
+      "source": "Covington",
+      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule",
       "first_seen": "2026-11-24",
-      "last_update": "2026-12-12",
-      "update_note": "12/1 BIS发布FAQ，明确新业务无90天宽限期，授权走咨询意见申请。"
+      "last_update": "2026-12-20",
+      "update_note": "据Covington解读补充在途豁免、意见征集、90天许可和推荐系统豁免等关键日期与条款。"
     },
     {
       "id": "nvda-h200-china-shipment-halt",
@@ -921,62 +966,81 @@
   "calendar": [
     {
       "date": "2026-12-21",
-      "title": "SPP ER27-578（PALS）评论截止",
-      "why": "大负荷电价规则评论截止，延期动议待决，可能改至1-15。",
-      "source": "Legal500",
-      "url": "https://www.legal500.com/intelligence/united-states/energy-and-natural-resources/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
+      "title": "众议院快速程序表决芯片出口法案包S.6088",
+      "why": "需三分之二多数，未通过则要到1月重新走程序。",
+      "source": "StartupFortune",
+      "url": "https://startupfortune.com/senate-passes-ai-overwatch-chip-security-and-match-acts-before-monday-house-vote/"
     },
     {
-      "date": "2026-12-22",
-      "title": "47个实体清单条目正式刊登联邦公报",
-      "why": "正式刊登后规则文本定稿，可核对细节。",
-      "source": "Federal Register 2026-26009",
-      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+      "date": "2026-12-21",
+      "title": "远程访问规则在途货物豁免截止",
+      "why": "此后在途货物不再享受豁免。",
+      "source": "Covington",
+      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule"
     },
     {
-      "date": "2027-01-01",
-      "title": "新墨西哥候任州长Haaland就职",
-      "why": "她承诺考虑全州数据中心暂停令。",
-      "source": "Hyperlocal Loop",
-      "url": "https://hyperlocalloop.com/taos-county-commission-adopts-18-month-moratorium-on-large-data-centers/"
+      "date": "2026-12-29",
+      "title": "中国对部分腿式机器人物项实施出口管制",
+      "why": "商务部、海关总署2026年第63号公告生效，与算力关系不大，按需关注。",
+      "source": "网易转载",
+      "url": "https://m.163.com/dy/article/LD0RG1KH05198CJN.html"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "密苏里Hazelwood一年期数据中心暂停令一读",
+      "why": "决定当地新建机房是否暂停一年。",
+      "source": "Strisker日报",
+      "url": "https://writing.strisker.com/data-centers-daily-notes-december-17-2026/"
     },
     {
       "date": "2027-01-10",
       "title": "BIS 50%关联方规则暂停期结束",
-      "why": "届时实体清单限制可能自动扩展到被列名者持股50%以上的公司。",
-      "source": "Federal Register 2026-22793",
-      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed"
+      "why": "到期后中资控股子公司将受管制，Scott另拟立法将其写入法律。",
+      "source": "Nextgov",
+      "url": "https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/"
     },
     {
-      "date": "2027-01-15",
-      "title": "MISO ER27-526、SPP ER27-578评论截止（若延期获准）",
-      "why": "大负荷接入电价规则评论期，延期动议待决需确认。",
-      "source": "Legal500",
-      "url": "https://www.legal500.com/intelligence/united-states/energy-and-natural-resources/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent"
+      "date": "2027-01-14",
+      "title": "背面供电设计软件和量子物项规则在途货物截止",
+      "why": "此后相关物项出口须取得许可。",
+      "source": "Expeditors",
+      "url": "https://info.expeditors.com/newsflash/bis-announces-new-export-controls-on-quantum-and-semiconductor-technologies"
     },
     {
-      "date": "2027-01-19",
-      "title": "47个实体条目在途货物条款截止",
-      "why": "仅12-18已装运且有实际订单的货物可放行，仅签采购单不算。",
-      "source": "Federal Register 2026-26009",
-      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+      "date": "2027-01-18",
+      "title": "远程访问规则意见征集截止",
+      "why": "业界可就规则适用范围提交意见。",
+      "source": "Covington",
+      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule"
     },
     {
-      "date": "2027-01-19",
-      "title": "德州候任州长Hinojosa就职",
-      "why": "她承诺在州议会立法前暂停所有数据中心审批（二手来源）。",
-      "source": "SOFX（转引Texas Tribune）",
-      "url": "https://www.sofx.com/four-doors-closing/"
+      "date": "2027-02-16",
+      "title": "背面供电设计软件和量子物项规则意见征集截止",
+      "why": "最后的意见提交窗口。",
+      "source": "Expeditors",
+      "url": "https://info.expeditors.com/newsflash/bis-announces-new-export-controls-on-quantum-and-semiconductor-technologies"
+    },
+    {
+      "date": "2027-02-17",
+      "title": "远程访问规则90天许可截止（约，存量中国客户）",
+      "why": "按生效后90天推算，向D:5总部公司提供大量算力的机房须在此前取得许可。",
+      "source": "Covington",
+      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule"
     }
   ],
   "today": {
     "new": [
-      "nvda-nyt-analyst-pressure-1217",
-      "us-dc-local-moratoria-1218"
+      "us-cn-firms-rent-us-dc-compute-loophole",
+      "us-or-dc-moratorium-bill",
+      "us-mo-hazelwood-dc-moratorium"
     ],
     "updated": [
-      "us-bis-entity-list-47-1218",
-      "us-dc-cromwell-moratorium"
+      "us-ndaa-ai-chip-export-controls",
+      "nl-asml-oppose-match-act",
+      "us-lutnick-senate-banking-hearing",
+      "us-bis-chip-location-verification-plan",
+      "us-doj-megaspeed-indictment",
+      "us-bis-remote-access-rule"
     ],
     "note": ""
   }
