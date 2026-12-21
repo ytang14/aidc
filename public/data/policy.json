@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-20T23:14:18+00:00",
-  "day": "2026-12-20",
+  "updated_at": "2026-12-21T23:16:48+00:00",
+  "day": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-21",
+      "jurisdiction": "US",
+      "topic": "congress",
+      "title": "S.6088出口管制现代化法案两院通过送交总统",
+      "summary": "参议院12/20一致同意、众议院12/21以331:0通过S.6088，新增ECRA第1758A条：向位于D:5国家（含港澳）或总部/最终母公司在该类国家的实体出口covered IC（如TPP≥4800）或restricted IC（TPP≥21000或带宽≥6500GB/s）须许可，禁止用通用许可，restricted IC对关注国家境内实体及1260H企业一律拒绝，境外中资主体推定拒绝。法案要求BIS在生效后60天内发布远程访问最终规则（含过失访问），罚款上限提至每项120万美元或交易额4倍，并明确不得要求杀开关、地理围栏或需改硬件的位置核验。",
+      "impact": "中资海外子公司买卡被推定拒绝，云算力远程访问纳入法定许可且过失即可违规，转租方KYC责任大幅加重。",
+      "direction": "tighten",
+      "source": "众议院中国特委会新闻稿；GPO法案文本；NPR；ppc.land",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm",
+      "id": "us-s6088-ecma-passed-congress",
+      "first_seen": "2026-12-21",
+      "last_update": "2026-12-21",
+      "update_note": ""
+    },
     {
       "date": "2026-12-18",
       "jurisdiction": "US",
@@ -37,15 +52,15 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS新增47个实体清单条目并修订3条",
-      "summary": "规则以向\"受关注的远程最终用户\"提供大量算力或存在\"重大转移风险\"为由，列入Aolani Cloud、ZData、PT Megaspeed International Indonesia、Novagate Cloud及其多国关联公司，另列10家台湾企业和2名个人，出口需许可且原则上不批；19个实体加注脚注4，适用实体清单版外国直接产品规则。规则未要求交还或关停已持有设备，被列名者可按EAR 744.16申请移除。",
-      "impact": "远程算力供给本身成为列名理由，且实体清单约束包括组装厂在内的所有卖家，东南亚转租通道风险显著上升。",
+      "summary": "规则2026-12-18生效，定于12-22在联邦公报正式刊登（FR Doc 2026-26009），12/18已在途货物须在2027-01-19前完成出口。名单含Novagate Cloud（新加坡及巴西、法国、印尼、马来西亚、泰国关联公司，理由含向关注的远程终端用户提供大量算力）和Ubitus（台湾、日本主体），一律需许可、推定拒绝。",
+      "impact": "东南亚算力转租平台被直接列名，海外云租赁通道风险显著上升。",
       "direction": "tighten",
-      "source": "Federal Register 2026-26009；StockTitan；联合报",
+      "source": "联邦公报公开预览；TokenPost",
       "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
       "id": "us-bis-entity-list-47-1218",
       "first_seen": "2026-12-18",
-      "last_update": "2026-12-19",
-      "update_note": "12-19台湾经济部称部分被列名者已被地检署起诉并将主动调查违规出口和转运，德晉科技称系前员工个人行为、拟申请移除；媒体报道智邦英文名出现在华运国际物流别名栏。"
+      "last_update": "2026-12-21",
+      "update_note": "12/22正式见刊，在途货物宽限至2027-01-19；据TokenPost，台湾经济部称将查核，健策否认违规并拟申请移出。"
     },
     {
       "date": "2026-12-17",
@@ -592,15 +607,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "NDAA草案纳入AI芯片出口管制条款",
-      "summary": "NDAA卡住后，参议院把AI OVERWATCH Act、Chip Security Act和MATCH Act拆出，打包成《Export Controls Modernization Act》（S.6088）通过，无参议员反对。据转述，Chip Security Act要求受管制芯片带位置核验等机制，出口商发现转移或篡改须报BIS；AI OVERWATCH Act让国会审查先进AI芯片出口许可（早期版本的“对对手国禁运18个月”是否保留待核对原文）。",
-      "impact": "若成法，芯片位置核验和转移报告将成为法定义务，转租给中国客户的通道会更难隐藏。",
+      "summary": "众议院12月15日第二次否决NDAA审议规则（212:216），AI芯片出口管制条款随后从NDAA拆出，单独成为S.6088。",
+      "impact": "芯片管制条款以独立法案形式快速通过，落地时间提前。",
       "direction": "tighten",
-      "source": "Cotton参议员新闻稿；Townhall；StartupFortune",
-      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261217PD222/nvidia-chips-equipment.html",
       "id": "us-ndaa-ai-chip-export-controls",
       "first_seen": "2026-12-09",
-      "last_update": "2026-12-20",
-      "update_note": "12/20参议院单独通过S.6088法案包，众议院计划12/21按快速程序表决，需三分之二多数。"
+      "last_update": "2026-12-21",
+      "update_note": "芯片条款已拆出成为S.6088，并于12/21两院通过送交总统。"
     },
     {
       "date": "2026-12-08",
@@ -965,82 +980,27 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-21",
-      "title": "众议院快速程序表决芯片出口法案包S.6088",
-      "why": "需三分之二多数，未通过则要到1月重新走程序。",
-      "source": "StartupFortune",
-      "url": "https://startupfortune.com/senate-passes-ai-overwatch-chip-security-and-match-acts-before-monday-house-vote/"
+      "date": "2026-12-22",
+      "title": "实体清单47条规则（2026-26009）在联邦公报正式刊登",
+      "why": "Novagate Cloud、Ubitus等算力转租相关实体列名正式见刊。",
+      "source": "联邦公报公开预览",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
     },
     {
-      "date": "2026-12-21",
-      "title": "远程访问规则在途货物豁免截止",
-      "why": "此后在途货物不再享受豁免。",
-      "source": "Covington",
-      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "中国对部分腿式机器人物项实施出口管制",
-      "why": "商务部、海关总署2026年第63号公告生效，与算力关系不大，按需关注。",
-      "source": "网易转载",
-      "url": "https://m.163.com/dy/article/LD0RG1KH05198CJN.html"
-    },
-    {
-      "date": "2027-01-06",
-      "title": "密苏里Hazelwood一年期数据中心暂停令一读",
-      "why": "决定当地新建机房是否暂停一年。",
-      "source": "Strisker日报",
-      "url": "https://writing.strisker.com/data-centers-daily-notes-december-17-2026/"
-    },
-    {
-      "date": "2027-01-10",
-      "title": "BIS 50%关联方规则暂停期结束",
-      "why": "到期后中资控股子公司将受管制，Scott另拟立法将其写入法律。",
-      "source": "Nextgov",
-      "url": "https://www.nextgov.com/policy/2026/12/lutnick-defends-commerces-chip-export-controls-senators-question-nvidia-oversight/417872/"
-    },
-    {
-      "date": "2027-01-14",
-      "title": "背面供电设计软件和量子物项规则在途货物截止",
-      "why": "此后相关物项出口须取得许可。",
-      "source": "Expeditors",
-      "url": "https://info.expeditors.com/newsflash/bis-announces-new-export-controls-on-quantum-and-semiconductor-technologies"
-    },
-    {
-      "date": "2027-01-18",
-      "title": "远程访问规则意见征集截止",
-      "why": "业界可就规则适用范围提交意见。",
-      "source": "Covington",
-      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule"
-    },
-    {
-      "date": "2027-02-16",
-      "title": "背面供电设计软件和量子物项规则意见征集截止",
-      "why": "最后的意见提交窗口。",
-      "source": "Expeditors",
-      "url": "https://info.expeditors.com/newsflash/bis-announces-new-export-controls-on-quantum-and-semiconductor-technologies"
-    },
-    {
-      "date": "2027-02-17",
-      "title": "远程访问规则90天许可截止（约，存量中国客户）",
-      "why": "按生效后90天推算，向D:5总部公司提供大量算力的机房须在此前取得许可。",
-      "source": "Covington",
-      "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/us-department-of-commerce-publishes-interim-final-rule-addressing-remote-access-to-advanced-semiconductors-and-rescinding-the-ai-diffusion-rule"
+      "date": "2027-01-19",
+      "title": "实体清单47条规则在途货物出口截止",
+      "why": "12/18已在途的对列名实体货物须在此前完成出口。",
+      "source": "联邦公报公开预览",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
     }
   ],
   "today": {
     "new": [
-      "us-cn-firms-rent-us-dc-compute-loophole",
-      "us-or-dc-moratorium-bill",
-      "us-mo-hazelwood-dc-moratorium"
+      "us-s6088-ecma-passed-congress"
     ],
     "updated": [
       "us-ndaa-ai-chip-export-controls",
-      "nl-asml-oppose-match-act",
-      "us-lutnick-senate-banking-hearing",
-      "us-bis-chip-location-verification-plan",
-      "us-doj-megaspeed-indictment",
-      "us-bis-remote-access-rule"
+      "us-bis-entity-list-47-1218"
     ],
     "note": ""
   }
