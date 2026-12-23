@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-22T23:17:48+00:00",
-  "day": "2026-12-22",
+  "updated_at": "2026-12-23T23:14:19+00:00",
+  "day": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-22",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "CleanSpark子公司起诉德州Austin县暂停令",
+      "summary": "原告称县政府无权在非建制区域实施暂停令，并称项目已投入超过1.44亿美元。此前德州Hill县遭1亿美元诉讼后两周内撤回暂停令。",
+      "impact": "开发商以诉讼挑战德州县级暂停令，可能削弱当地暂停令对机房建设的约束。",
+      "direction": "loosen",
+      "source": "Law360",
+      "url": "https://www.law360.com/articles/2570370/data-center-developer-sues-texas-county-over-moratorium",
+      "id": "us-tx-austin-county-dc-moratorium-lawsuit",
+      "first_seen": "2026-12-23",
+      "last_update": "2026-12-23",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-22",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "PJM市场监察方要求停止接入数据中心",
+      "summary": "独立市场监察方Monitoring Analytics的Joseph Bowring称容量缺口是\"predictable self-inflicted wound\"，PJM应在容量不足时立即停止接入大型数据中心负荷。这只是监察方建议，PJM和FERC均未采纳。",
+      "impact": "在PJM区域选址的机房项目并网不确定性增加。",
+      "direction": "tighten",
+      "source": "Bloomberg；OilPrice",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
+      "id": "us-pjm-imm-halt-dc-hookups",
+      "first_seen": "2026-12-23",
+      "last_update": "2026-12-23",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-22",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "纽约Buffalo市议会通过两年数据中心暂停令",
+      "summary": "Buffalo市议会通过两年期数据中心暂停令。报道称纽约州今年早些时候已实施一年期全州禁令（州层面原文未核对）。",
+      "impact": "纽约州内新建机房选址进一步受限。",
+      "direction": "tighten",
+      "source": "Spectrum News",
+      "url": "https://spectrumlocalnews.com/nys/buffalo/politics/2026/12/22/buffalo-common-council-approves-2-year-data-center-moratorium",
+      "id": "us-ny-buffalo-dc-moratorium",
+      "first_seen": "2026-12-23",
+      "last_update": "2026-12-23",
+      "update_note": ""
+    },
     {
       "date": "2026-12-22",
       "jurisdiction": "Other",
@@ -51,6 +96,21 @@
       "date": "2026-12-21",
       "jurisdiction": "US",
       "topic": "datacenter",
+      "title": "密苏里St. Charles县拟延长暂停令6个月",
+      "summary": "县里提出将数据中心暂停令延长6个月，通过后延续至2027年7月，议案1月11日回到县议会；县里打算明年春天把永久性监管规定交规划委员会。报道称州议会将讨论数据中心问题，州法可能高于县规定。",
+      "impact": "密苏里St. Charles县机房项目至少延后至2027年年中。",
+      "direction": "tighten",
+      "source": "St. Louis Public Radio",
+      "url": "https://www.stlpr.org/health-science-environment/2026-12-22/st-charles-county-data-center-moratorium",
+      "id": "us-mo-st-charles-dc-moratorium-extension",
+      "first_seen": "2026-12-23",
+      "last_update": "2026-12-23",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-21",
+      "jurisdiction": "US",
+      "topic": "datacenter",
       "title": "明尼苏达St. Cloud 7:0通过一年期数据中心暂停令",
       "summary": "暂停令投票后30天生效，期间市政府不受理新数据中心分区申请、不发建筑许可，已有自用小型数据中心可扩建；如市里先通过数据中心法规可提前结束，也可延长。",
       "impact": "在St. Cloud新建数据中心将至少停滞约一年。",
@@ -67,15 +127,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "S.6088出口管制现代化法案两院通过送交总统",
-      "summary": "参议院12/20一致同意通过、众议院12/21以331:0通过S.6088，法案包含Chip Security Act（芯片位置核验）、AI OVERWATCH Act（先进芯片许可规则入法、美国公司优先）和MATCH Act（要求盟友设备管制向美看齐）。截至12/22总统尚未签署，法案尚未成为法律，BIS现行规则未因此改变。",
-      "impact": "若签署成法，芯片位置核验和据二手来源称的60天内远程访问规则将直接收紧中美算力租赁与转租通道。",
+      "summary": "12月22日特朗普被问是否签署S.6088时只说\"We'll see\"和\"I just got it\"，并称法案可能让芯片股大跌，\"which isn't good for us\"；截至12月23日上午没有签署或否决的报道。据二手报道（未核对送签文本），法案要求对受关注国家实体出口AI芯片须申请许可且不得用通用许可，\"restricted\"级（如Blackwell）一律拒绝、\"covered\"级（如H200）逐案审批，云端远程访问也需许可；法案要求核实芯片位置但据报道禁止商务部强制要求杀开关、地理围栏或改动硬件的定位手段，民事罚款上限由30万提高到120万美元或交易额4倍，并给盟友150天对齐。",
+      "impact": "若成法，经云向受关注国家提供算力须申请许可，转租通道将被法律层面收紧；若被口袋否决则维持现行BIS规则。",
       "direction": "tighten",
-      "source": "众议院中国特别委员会新闻稿；Yahoo Finance",
-      "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+      "source": "Quartz；Radar Digital；GSM Global News",
+      "url": "https://qz.com/trump-ai-chip-export-bill-signing-122326",
       "id": "us-s6088-ecma-passed-congress",
       "first_seen": "2026-12-21",
-      "last_update": "2026-12-22",
-      "update_note": "众议院12/21以331:0通过后送总统，截至12/22未签署；白宫未直接表态，外界预计特朗普会签，支持票数足以推翻否决。"
+      "last_update": "2026-12-23",
+      "update_note": "特朗普12月22日对是否签署只说\"We'll see\"，签署截止日为2027-01-01，众议院休会且新一届国会1月3日就职，存在口袋否决可能；参议院通过日期报道不一（12月19日或20日），待congress.gov核实。"
     },
     {
       "date": "2026-12-18",
@@ -112,15 +172,15 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS新增47个实体清单条目并修订3条",
-      "summary": "规则文号2026-26009刊登于91 FR 84485–84497，生效日为12/18，新增实体许可审查政策为推定拒绝。新增名单含Megaspeed及Novagate Cloud在巴西、法国、印尼的关联实体及新加坡、日本若干实体。",
-      "impact": "进一步封堵经第三国云服务商向中国转租算力的通道。",
+      "summary": "规则于12月22日刊登联邦公报（91 FR 84485），12月18日生效，所有新增条目许可审查政策为推定拒绝，Aolani Cloud、ZData、PT Megaspeed International Indonesia的入单理由明确包括\"provision of a significant volume of compute to remote end users of concern\"。Novagate Cloud多国关联公司、日台Ubitus及日本Visual Technology和NHP Solution因涉嫌转移先进芯片被列入，新加坡、马来西亚、香港、台湾一批贸易公司因最终用途核查中拖延回避被列入并适用脚注4外国直接产品规则。",
+      "impact": "规则正文明确把向受关注远程用户提供算力列为入单理由，东南亚云及转租通道面临直接列单风险。",
       "direction": "tighten",
       "source": "Federal Register",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
       "id": "us-bis-entity-list-47-1218",
       "first_seen": "2026-12-18",
-      "last_update": "2026-12-22",
-      "update_note": "12/22在联邦公报正式刊登（2026-26009，91 FR 84485–84497），生效日仍为12/18。"
+      "last_update": "2026-12-23",
+      "update_note": "规则正式刊登联邦公报，确认远程算力提供为入单理由，在途货物截止日确认为2027-01-19。"
     },
     {
       "date": "2026-12-17",
@@ -637,15 +697,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "消费者代表起诉PJM要求推迟容量拍卖",
-      "summary": "俄亥俄、马里兰、宾州、特拉华的消费者代表机构和伊利诺伊CUB于11/27向FERC起诉PJM（案号EL27-21-000），要求推迟原定2026年12月开始的2029/30交付年基础容量拍卖。FERC驳回了原告缩短意见期和PJM延期答辩的请求，意见截止为12/17美东时间下午5点。",
-      "impact": "可能影响PJM区域机房的电力容量成本和供电预期。",
+      "summary": "PJM拍卖采购131,466MW，比可靠性要求少16,313MW，缺口是前两次拍卖两倍多，价格停在上限$337.83/MW-day，备用率8.0%（目标20.4%）。PJM提出FERC批准后3月开始可靠性兜底拍卖，并提议把原定2027年5月的2030/31拍卖推迟到2030年，改革计划2027年2月报FERC，目前仅为提案。",
+      "impact": "PJM区域容量紧缺、电价处于上限，在该区域建机房的并网和成本风险上升。",
       "direction": "neutral",
-      "source": "联邦公报",
-      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24850/the-office-of-the-ohio-consumers-counsel-maryland-office-of-peoples-counsel-pennsylvania-office-of",
+      "source": "PJM Inside Lines；Syso Technologies",
+      "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
       "id": "us-ferc-pjm-capacity-auction-complaint",
       "first_seen": "2026-12-11",
-      "last_update": "2026-12-11",
-      "update_note": ""
+      "last_update": "2026-12-23",
+      "update_note": "消费者代表要求推迟的拍卖已照常进行，结果缺口16.3GW、价格触顶。"
     },
     {
       "date": "2026-12-08",
@@ -1040,44 +1100,52 @@
   ],
   "calendar": [
     {
-      "date": "2027-01-12",
-      "title": "Lubbock数据中心暂停令二读表决",
-      "why": "需7票中6票才能通过，决定90天暂停令能否落地。",
-      "source": "WiseVoter",
-      "url": "https://wisevoter.com/world/us/tx/lubbock/2026/12/11/lubbock-council-data-center-moratorium-vote"
+      "date": "2027-01-01",
+      "title": "S.6088总统签署或否决截止日",
+      "why": "决定法案是否成为法律或被口袋否决，直接影响云端远程访问许可要求。",
+      "source": "Radar Digital",
+      "url": "https://www.radardigital.ai/en/articles/s6088-trump-deadline-january-1-pocket-veto/"
     },
     {
-      "date": "2027-01-14",
-      "title": "背面供电/量子规则（FR 2026-25447）在途货物截止",
-      "why": "此后相关物项出口须取得全球许可。",
-      "source": "Morgan Lewis",
-      "url": "https://www.morganlewis.com/pubs/2026/12/bis-announces-worldwide-controls-on-critical-quantum-and-semiconductor-technologies"
+      "date": "2027-01-03",
+      "title": "第120届国会就职，本届未通过法案失效",
+      "why": "Hawley两项法案等未通过法案自动失效，也关系S.6088口袋否决可能。",
+      "source": "Radar Digital",
+      "url": "https://www.radardigital.ai/en/articles/s6088-trump-deadline-january-1-pocket-veto/"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "St. Charles县议会审议暂停令延期",
+      "why": "决定该县暂停令是否延续到2027年7月。",
+      "source": "St. Louis Public Radio",
+      "url": "https://www.stlpr.org/health-science-environment/2026-12-22/st-charles-county-data-center-moratorium"
     },
     {
       "date": "2027-01-19",
       "title": "实体清单47条规则在途货物出口截止",
-      "why": "此后对Megaspeed等新增实体出口一律按推定拒绝审查。",
+      "why": "此后对Aolani Cloud、ZData等新入单实体的在途货物不再豁免。",
       "source": "Federal Register",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
     },
     {
-      "date": "2027-02-16",
-      "title": "背面供电/量子规则征求意见截止（BIS-2026-0265）",
-      "why": "最后可就规则提交意见、影响最终规则口径的窗口。",
-      "source": "Nixon Peabody",
-      "url": "https://www.nixonpeabody.com/insights/alerts/2026/12/18/bis-imposes-worldwide-license-requirements-on-critical-quantum-and-semiconductor-technologies"
+      "date": "2027-01-20",
+      "title": "St. Charles县数据中心专家听证会",
+      "why": "为该县永久性数据中心监管规定提供依据。",
+      "source": "St. Louis Public Radio",
+      "url": "https://www.stlpr.org/health-science-environment/2026-12-22/st-charles-county-data-center-moratorium"
     }
   ],
   "today": {
     "new": [
-      "cn-mofcom-response-s6088",
-      "cn-csia-s6088-statement",
-      "eu-jp-criticize-s6088",
-      "us-mn-st-cloud-dc-moratorium"
+      "us-pjm-imm-halt-dc-hookups",
+      "us-ny-buffalo-dc-moratorium",
+      "us-mo-st-charles-dc-moratorium-extension",
+      "us-tx-austin-county-dc-moratorium-lawsuit"
     ],
     "updated": [
       "us-s6088-ecma-passed-congress",
-      "us-bis-entity-list-47-1218"
+      "us-bis-entity-list-47-1218",
+      "us-ferc-pjm-capacity-auction-complaint"
     ],
     "note": ""
   }
