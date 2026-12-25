@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-24T23:13:30+00:00",
-  "day": "2026-12-24",
+  "updated_at": "2026-12-25T23:14:27+00:00",
+  "day": "2026-12-25",
   "items": [
+    {
+      "date": "2026-12-24",
+      "jurisdiction": "CN",
+      "topic": "china",
+      "title": "外交部敦促美方停止S.6088立法",
+      "summary": "外交部发言人郭嘉昆敦促美方停止S.6088立法进程，警告如继续推进中方将坚决反制。",
+      "impact": "中美对抗升级，增加涉华算力租赁业务的不确定性。",
+      "direction": "neutral",
+      "source": "coinotag、lorosha substack（二手）",
+      "url": "https://en.coinotag.com/trump-to-sign-semiconductor-export-bill-after-331-0-house-vote",
+      "id": "cn-mfa-urge-stop-s6088",
+      "first_seen": "2026-12-25",
+      "last_update": "2026-12-25",
+      "update_note": ""
+    },
     {
       "date": "2026-12-23",
       "jurisdiction": "US",
@@ -22,15 +37,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "纽约州签署《负责任数据中心发展法》",
-      "summary": "州长Hochul签署RDCDA，36MW以上项目适用暂停令、听证和社区利益协议，1月议会将表决涉及税收优惠和优惠水电的修订案。期限说法不一，或至2027年底或与2027年7月州评估挂钩。",
-      "impact": "在纽约州新建大型机房短期基本停滞。",
+      "summary": "妥协版门槛36MW，暂停期至州环境和电网评估完成后6个月（评估预计2027年7月完成），超大规模机房每MW至少出资100万美元入社区基金，削减税收优惠并禁止折价水电。这些改动需州议会1月表决章节修正案，通过前法律文本仍为6月版本。",
+      "impact": "纽约36MW以上新建机房暂停实际至少持续到2027年底，在纽约建机房成本和时间大幅增加。",
       "direction": "tighten",
-      "source": "Yahoo News；Spectrum News",
-      "url": "https://www.yahoo.com/news/politics/articles/hochul-signs-data-center-moratorium-150152636.html",
+      "source": "WAMC",
+      "url": "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
       "id": "us-ny-rdcda-signed",
       "first_seen": "2026-12-24",
-      "last_update": "2026-12-24",
-      "update_note": ""
+      "last_update": "2026-12-25",
+      "update_note": "妥协细节公开：36MW门槛、暂停至评估后6个月、每MW 100万美元社区出资，待1月章节修正案表决。"
     },
     {
       "date": "2026-12-23",
@@ -45,6 +60,21 @@
       "id": "cbs-cn-filings-nvidia-chip-deals",
       "first_seen": "2026-12-24",
       "last_update": "2026-12-24",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-22",
+      "jurisdiction": "CN",
+      "topic": "china",
+      "title": "传发改委摸底长鑫长存DUV存量",
+      "summary": "据FT报道（转述），发改委召集长鑫存储和长江存储汇报DUV设备及关键零部件库存，发改委与商务部正权衡反制措施；背景是S.6088将设备维修、备件、软件升级纳入许可。",
+      "impact": "间接影响，显示中方在为反制及设备断供做准备。",
+      "direction": "neutral",
+      "source": "lavx.hu、vlsi.kr转述FT（传闻）",
+      "url": "https://www.vlsi.kr/en/china-countermeasures-cxmt-ymtc-duv-flash-en/",
+      "id": "cn-ndrc-duv-inventory-survey",
+      "first_seen": "2026-12-25",
+      "last_update": "2026-12-25",
       "update_note": ""
     },
     {
@@ -82,15 +112,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "PJM市场监察方要求停止接入数据中心",
-      "summary": "据二手周报，PJM草案拟自2027-06-01起，未自带新电源的新大负荷只获非固定供电，可先于需求响应被削减，目标一季度提交FERC。",
-      "impact": "PJM区域新建机房须自备电源，否则面临断电风险。",
-      "direction": "tighten",
-      "source": "AI Datacenter Insights Substack（二手）",
-      "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23",
+      "summary": "截至12/24，PJM未正面回应市场监察方停止接入数据中心的要求。",
+      "impact": "PJM区域数据中心并网前景仍不明朗。",
+      "direction": "neutral",
+      "source": "shattered.io",
+      "url": "https://shattered.io/pjm-watchdog-halt-data-center-hookups-16-3-gw-shortfall-dec-23/",
       "id": "us-pjm-imm-halt-dc-hookups",
       "first_seen": "2026-12-23",
-      "last_update": "2026-12-24",
-      "update_note": "PJM提出新大负荷非固定供电草案，拟一季度提交FERC。"
+      "last_update": "2026-12-25",
+      "update_note": "截至12/24 PJM仍未正面回应，暂无新进展。"
     },
     {
       "date": "2026-12-22",
@@ -127,15 +157,15 @@
       "jurisdiction": "CN",
       "topic": "china",
       "title": "商务部回应S.6088：美方一意孤行将坚决反制",
-      "summary": "外交部发言人郭嘉昆12-22例行记者会称“我们昨天已经作出了回应”，未出现新反制措施。",
-      "impact": "暂无新增对算力租赁的影响。",
-      "direction": "neutral",
-      "source": "搜狐",
-      "url": "https://www.sohu.com/a/1118344930_177992",
+      "summary": "商务部发言人答问称必将坚决反制，去掉了12/22“如美方一意孤行”的前提条件，但未点名具体措施。",
+      "impact": "中方反制可能性上升，涉华算力及供应链合规风险加大。",
+      "direction": "tighten",
+      "source": "vlsi.kr（二手，未见商务部官网原文，待核实）",
+      "url": "https://www.vlsi.kr/en/china-countermeasures-no-condition-s6088-7-facts-en/",
       "id": "cn-mofcom-response-s6088",
       "first_seen": "2026-12-22",
-      "last_update": "2026-12-24",
-      "update_note": "外交部12-22补充表态，未宣布新反制措施。"
+      "last_update": "2026-12-25",
+      "update_note": "12/25表态去掉条件，改为“必将坚决反制”，仍未公布具体措施。"
     },
     {
       "date": "2026-12-22",
@@ -172,15 +202,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "俄亥俄HB 176送交州长",
-      "summary": "据二手周报，100MW以上新数据中心须由专属新电源或购电协议等供电，销售税减免恢复但减半；州长不退回则1-01自动成法。",
-      "impact": "在俄亥俄建大型机房须自备电源，税负略降。",
-      "direction": "tighten",
-      "source": "AI Datacenter Insights Substack（二手）",
-      "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23",
+      "summary": "HB 176于12/21送交州长，众议院民主党人要求否决，州长尚未表态。",
+      "impact": "俄亥俄数据中心供电规则待州长决定。",
+      "direction": "neutral",
+      "source": "WTAP",
+      "url": "https://www.wtap.com/2026/12/22/ohio-data-center-bill-heads-dewine/",
       "id": "us-oh-hb176-dc-power",
       "first_seen": "2026-12-24",
-      "last_update": "2026-12-24",
-      "update_note": ""
+      "last_update": "2026-12-25",
+      "update_note": "众议院民主党人要求州长否决，州长尚未表态。"
     },
     {
       "date": "2026-12-21",
@@ -217,15 +247,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "S.6088出口管制现代化法案两院通过送交总统",
-      "summary": "官方记录显示法案12-21已递交总统；特朗普12-22称“We'll see”并警告可能引发贸易战，12-24对NBC称会签署、不会否决，但未给出日期，目前仍未签署。",
-      "impact": "签署后远程/云访问许可规则须在60天内出台，中美算力租赁将受直接管制。",
+      "summary": "特朗普12/24在NBC电话采访中称法案会带来很多问题但他会签，并称将用总统裁量权保护最先进芯片、允许较低端芯片全球销售。法案原文规定TPP≥21000或DRAM带宽≥6500GB/s的芯片对受关注国家实体一律拒发许可，H200级出口需提前15天通知国会，生效后60天内出台云端访问规则。",
+      "impact": "签署后60天内将出台云端（远程）访问规则，算力租赁和转租通道面临法定化管控。",
       "direction": "tighten",
-      "source": "Quartz（转述NBC）；govinfo立法记录",
-      "url": "https://qz.com/trump-sign-ai-chip-export-controls-bill-122426",
+      "source": "chipdispatch、coinotag、ad-hoc-news（转引法新社）、radardigital，均为二手",
+      "url": "https://chipdispatch.com/articles/trump-will-sign-s-6088-the-sweeping-us-chip-export-control-bill",
       "id": "us-s6088-ecma-passed-congress",
       "first_seen": "2026-12-21",
-      "last_update": "2026-12-24",
-      "update_note": "12-24特朗普表示将签署不否决，签署截止日按12-21递交计为1-01。"
+      "last_update": "2026-12-25",
+      "update_note": "特朗普12/24表态会签不否决；截至12/25美东下午尚无签署记录，执行细则待BIS出台。"
     },
     {
       "date": "2026-12-18",
@@ -262,15 +292,15 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS新增47个实体清单条目并修订3条",
-      "summary": "91 FR 84485刊登，生效日仍为12-18，新增Novagate Cloud巴西和法国实体及PT Megaspeed International Indonesia，修订马来西亚Megaspeed名称和新加坡Swiftdata地址。",
-      "impact": "Megaspeed相关转租和第三地云通道进一步被堵。",
+      "summary": "规则以91 FR 84485刊出，12/18生效，所有受EAR管辖物项需许可，审查原则为推定拒绝；被列包括Novagate Cloud、PT Megaspeed International Indonesia、Aolani Cloud、ZData等云服务商，理由含“向受关注的远程用户提供大量算力”，以及Ubitus KK、Air Tiger Express Logistics等13家日台实体。",
+      "impact": "规则原文明确向远程用户提供算力本身即可成为列入理由，第三地云和转租通道风险显著上升。",
       "direction": "tighten",
       "source": "Federal Register",
       "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
       "id": "us-bis-entity-list-47-1218",
       "first_seen": "2026-12-18",
-      "last_update": "2026-12-24",
-      "update_note": "12-22正式刊登联邦公报，在途货物截止日1-19核对无误。"
+      "last_update": "2026-12-25",
+      "update_note": "12/22正式刊登联邦公报，列名理由明确包含向受关注远程用户提供算力。"
     },
     {
       "date": "2026-12-17",
@@ -817,15 +847,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "NDAA草案纳入AI芯片出口管制条款",
-      "summary": "众议院12月15日第二次否决NDAA审议规则（212:216），AI芯片出口管制条款随后从NDAA拆出，单独成为S.6088。",
-      "impact": "芯片管制条款以独立法案形式快速通过，落地时间提前。",
-      "direction": "tighten",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261217PD222/nvidia-chips-equipment.html",
+      "summary": "12/20凌晨NDAA在参议院未通过终止辩论表决，原挂在其中的芯片条款改为以S.6088单独通过。",
+      "impact": "芯片出口管制条款脱离NDAA以独立法案推进。",
+      "direction": "neutral",
+      "source": "Wikipedia、lavx.hu（二手，置信度低）",
+      "url": "https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026",
       "id": "us-ndaa-ai-chip-export-controls",
       "first_seen": "2026-12-09",
-      "last_update": "2026-12-21",
-      "update_note": "芯片条款已拆出成为S.6088，并于12/21两院通过送交总统。"
+      "last_update": "2026-12-25",
+      "update_note": "补漏：12/20 NDAA程序表决失败，芯片条款转为S.6088单独通过。"
     },
     {
       "date": "2026-12-08",
@@ -1192,84 +1222,59 @@
     {
       "date": "2026-12-30",
       "title": "S.5848总统签署截止（推算）",
-      "why": "BAAJA数据中心定义修订能否成法。",
-      "source": "AI Datacenter Insights Substack（二手）",
+      "why": "12/18已送交总统，到期前需签署或否决。",
+      "source": "GitHub permittingreform",
+      "url": "https://github.com/pranava0x0/permittingreform/pull/78"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "第三巡回法院FERC共址命令复审暂缓期最迟到期；PJM预计提交成员治理方案",
+      "why": "关系数据中心共址发电接入规则走向。",
+      "source": "aidatacenterinsights substack（二手）",
       "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23"
     },
     {
       "date": "2027-01-01",
       "title": "S.6088签署/否决截止",
-      "why": "签署后启动60天远程/云访问规则倒计时。",
-      "source": "govinfo",
-      "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml"
+      "why": "特朗普已表态会签，签署后将启动60天云端访问规则等时限；口袋否决是否适用有争议。",
+      "source": "radardigital",
+      "url": "https://www.radardigital.ai/en/articles/s6088-trump-deadline-january-1-pocket-veto/"
     },
     {
       "date": "2027-01-01",
-      "title": "俄亥俄HB 176州长期限",
-      "why": "不退回即生效，100MW以上机房须自带电源。",
-      "source": "AI Datacenter Insights Substack（二手）",
-      "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23"
+      "title": "俄亥俄HB 176州长决定期限",
+      "why": "决定俄亥俄数据中心供电规则是否生效。",
+      "source": "WTAP",
+      "url": "https://www.wtap.com/2026/12/22/ohio-data-center-bill-heads-dewine/"
     },
     {
-      "date": "2027-01-05",
-      "title": "俄亥俄最高法院审AEP Ohio数据中心电价案等",
-      "why": "影响俄亥俄机房电价，Johnstown同日表决是否禁止数据中心。",
-      "source": "AI Datacenter Insights Substack（二手）",
-      "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23"
+      "date": "2027-01-03",
+      "title": "第119届国会结束",
+      "why": "否决推翻的最后时限，并影响S.6088口袋否决争议。",
+      "source": "radardigital",
+      "url": "https://www.radardigital.ai/en/articles/s6088-trump-deadline-january-1-pocket-veto/"
     },
     {
-      "date": "2027-01-07",
-      "title": "俄亥俄PUCO讨论数据中心削减用电规则",
-      "why": "可能确立机房优先断电规则。",
-      "source": "AI Datacenter Insights Substack（二手）",
-      "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23"
-    },
-    {
-      "date": "2027-01-08",
-      "title": "FERC就PJM缺陷函答复征求意见截止",
-      "why": "关系PJM容量与大负荷规则走向。",
-      "source": "AI Datacenter Insights Substack（二手）",
-      "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23"
-    },
-    {
-      "date": "2027-01-12",
-      "title": "佐治亚Coweta县公投是否禁止数据中心",
-      "why": "县级全面禁令先例。",
-      "source": "AI Datacenter Insights Substack（二手）",
-      "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23"
-    },
-    {
-      "date": "2027-01-15",
-      "title": "PJM及输电公司大负荷电价申报意见截止",
-      "why": "决定PJM区域机房接入电价。",
-      "source": "AI Datacenter Insights Substack（二手）",
-      "url": "https://aidatacenterinsights.substack.com/p/the-changelog-edition-23"
-    },
-    {
-      "date": "2027-01-19",
-      "title": "实体清单47条规则在途货物截止",
-      "why": "Megaspeed、Novagate相关在途货物须在此前完成。",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list"
+      "date": "2027-01-29",
+      "title": "PJM请求FERC就可靠性兜底采购作出裁决的期限",
+      "why": "裁决后方能于3/1启动兜底采购，影响数据中心电力供应。",
+      "source": "shattered.io（转引POWER杂志）",
+      "url": "https://shattered.io/pjm-watchdog-halt-data-center-hookups-16-3-gw-shortfall-dec-23/"
     }
   ],
   "today": {
     "new": [
-      "us-s6088-steptoe-provisions",
-      "cbs-cn-filings-nvidia-chip-deals",
-      "kr-s6088-china-fab-exemption",
-      "us-ny-rdcda-signed",
-      "us-oh-hb176-dc-power",
-      "us-pa-shapiro-dc-curtailment-letter"
+      "cn-mfa-urge-stop-s6088",
+      "cn-ndrc-duv-inventory-survey"
     ],
     "updated": [
       "us-s6088-ecma-passed-congress",
-      "us-bis-entity-list-47-1218",
       "cn-mofcom-response-s6088",
-      "nl-asml-oppose-match-act",
-      "us-ferc-pjm-capacity-auction-complaint",
+      "us-bis-entity-list-47-1218",
+      "us-ny-rdcda-signed",
+      "us-ndaa-ai-chip-export-controls",
       "us-pjm-imm-halt-dc-hookups",
-      "us-baaja-ferc-compute-load-pricing"
+      "us-oh-hb176-dc-power"
     ],
     "note": ""
   }
