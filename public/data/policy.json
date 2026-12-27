@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T23:14:58+00:00",
-  "day": "2026-12-26",
+  "updated_at": "2026-12-27T23:16:00+00:00",
+  "day": "2026-12-27",
   "items": [
     {
       "date": "2026-12-24",
@@ -22,15 +22,15 @@
       "jurisdiction": "US",
       "topic": "other",
       "title": "中美吉隆坡联合安排延至2027-07-10",
-      "summary": "美方12/23宣布、中方12/24确认，原定2027-01-10到期的吉隆坡经贸磋商联合安排延至2027-07-10，双方根据各自国内程序适时公布具体措施。二手解读称美方继续暂停50%穿透规则，但路透援引美方高官称延期范围很窄、不覆盖出口管制。",
-      "impact": "50%穿透规则是否继续暂停尚待BIS正式公告，影响对中资关联方提供算力的合规判断。",
+      "summary": "美方高级官员称吉隆坡安排延期与芯片法案无关，且延期安排不涵盖出口管制；中国商务部12/24已确认延至2027-07-10。",
+      "impact": "延期不意味着芯片出口管制或远程访问限制会放松。",
       "direction": "neutral",
-      "source": "商务部",
-      "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y24r/index.html",
+      "source": "Reuters（US News转载）",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-repor",
       "id": "us-cn-kl-arrangement-extended-20270710",
       "first_seen": "2026-12-26",
-      "last_update": "2026-12-26",
-      "update_note": ""
+      "last_update": "2026-12-27",
+      "update_note": "Reuters报道美方官员称延期安排不涵盖出口管制。"
     },
     {
       "date": "2026-12-23",
@@ -67,15 +67,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "纽约州签署《负责任数据中心发展法》",
-      "summary": "20MW及以上数据中心须2040年前70%可再生能源、取消州销售税优惠和NYPA折价水电；36MW及以上须至少2场听证、签社区利益协议、按每MW至少100万美元缴社区投资基金，暂停令在GEIS完成后再延6个月。已签文本暂停门槛仍为20MW，36MW等改动待1月章节修正案。",
-      "impact": "在纽约建机房成本和审批门槛显著提高，且对现有及已获许可项目的适用性尚不明确。",
+      "summary": "已签署原文为20MW以上项目暂停一年；修正协议改为36MW以上、暂停至州环境审查结束后六个月，并取消销售税优惠、要求每MW向社区支付至少100万美元。修正需1月议会表决。",
+      "impact": "纽约州建机房门槛提高但暂停期可能延长、成本显著增加。",
       "direction": "tighten",
-      "source": "纽约州长办公室",
-      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "source": "WAMC（经个人博客转引，未核实原文）",
+      "url": "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
       "id": "us-ny-rdcda-signed",
       "first_seen": "2026-12-24",
-      "last_update": "2026-12-26",
-      "update_note": "12/24州长官方新闻稿公布条款细节，章节修正案待1月州议会表决。"
+      "last_update": "2026-12-27",
+      "update_note": "WAMC报道Hochul达成修正协议：门槛改36MW、取消税优惠并设社区付费，待1月议会表决。"
     },
     {
       "date": "2026-12-23",
@@ -202,15 +202,15 @@
       "jurisdiction": "CN",
       "topic": "china",
       "title": "商务部回应S.6088：美方一意孤行将坚决反制",
-      "summary": "商务部答记者问回应特朗普拟签署S.6088，称法案一旦实施必将引发国际产供链巨大震荡和混乱，责任全在美方，中方必将坚决反制。尚未公布具体反制措施或清单。",
-      "impact": "反制表态升级，若落地可能波及中美间算力租赁与转租链条的供应和合规。",
-      "direction": "tighten",
-      "source": "商务部",
-      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
+      "summary": "商务部答记者问沿用\"坚决反对、必将坚决反制\"措辞，新增称立法\"如若实施\"将引发产供链震荡，责任由美方承担。目前未公布具体反制措施。",
+      "impact": "反制仍停留在口头，暂未直接改变对华算力租赁和转租的合规环境。",
+      "direction": "neutral",
+      "source": "中新网转载商务部答记者问；澎湃",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
       "id": "cn-mofcom-response-s6088",
       "first_seen": "2026-12-22",
-      "last_update": "2026-12-26",
-      "update_note": "12/25措辞由12/22的条件句\"如美方一意孤行\"改为无条件的\"必将坚决反制\"。"
+      "last_update": "2026-12-27",
+      "update_note": "12/25商务部第二次表态反制，新增产供链震荡责任由美方承担的表述，仍无具体措施。"
     },
     {
       "date": "2026-12-22",
@@ -307,15 +307,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "S.6088出口管制现代化法案两院通过送交总统",
-      "summary": "特朗普称法案\"可能带来很多问题\"但会签、不会否决，并称很多细节由总统决定；截至12/26美东上午未见签署报道。据二手解读，签署后远程访问规则60天、芯片安全规则提案270天、防转运措施365天。",
-      "impact": "签署后实际松紧取决于总统裁量权，远程访问规则时钟将启动，不宜直接等同于全面收紧。",
+      "summary": "特朗普在NBC电话采访中称\"it's a bill that can cause lots of problems but I'm going to sign it\"，并暗示执行细节由他决定；截至12/27未找到签署成法记录，watch.vote显示12/21最新动作为\"Presented to President\"。法案规定签署后60天内BIS须出远程访问最终规则，受关注国家主体访问受管芯片（含云端远程访问）需许可，位于受关注国家的主体申请restricted级芯片一律拒绝，境外但总部或母公司在受关注国家的主体按推定拒绝审查。",
+      "impact": "一旦成法，中资企业及其海外子公司通过云或转租获取受管算力将面临许可拒绝或推定拒绝，但BIS出规节奏受总统裁量影响。",
       "direction": "tighten",
-      "source": "NBC / The Hill / NPR",
-      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+      "source": "Axios；Reuters（US News转载）；watch.vote；intlaws",
+      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
       "id": "us-s6088-ecma-passed-congress",
       "first_seen": "2026-12-21",
-      "last_update": "2026-12-26",
-      "update_note": "12/24特朗普表态会签并将用总统裁量权决定哪些芯片可卖，截至12/26美东约10点尚未签署。"
+      "last_update": "2026-12-27",
+      "update_note": "12/24特朗普表态将签署，称细节由他决定；截至12/27未见签署记录，需到congress.gov核实。"
     },
     {
       "date": "2026-12-18",
@@ -352,15 +352,15 @@
       "jurisdiction": "US",
       "topic": "export-control",
       "title": "BIS新增47个实体清单条目并修订3条",
-      "summary": "规则以91 FR 84485刊出，12/18生效，所有受EAR管辖物项需许可，审查原则为推定拒绝；被列包括Novagate Cloud、PT Megaspeed International Indonesia、Aolani Cloud、ZData等云服务商，理由含“向受关注的远程用户提供大量算力”，以及Ubitus KK、Air Tiger Express Logistics等13家日台实体。",
-      "impact": "规则原文明确向远程用户提供算力本身即可成为列入理由，第三地云和转租通道风险显著上升。",
+      "summary": "新增47个实体清单条目于12/22在联邦公报刊出（91 FR 84485，FR Doc 2026-26009），生效日12/18。名单含Novagate Cloud Brazil LTDA、Novagate Cloud（法国）、PT Megaspeed International Indonesia。",
+      "impact": "涉Megaspeed关联云服务实体被列入，第三国转租通道进一步收窄。",
       "direction": "tighten",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "source": "联邦公报（govinfo）",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/html/2026-26009.htm",
       "id": "us-bis-entity-list-47-1218",
       "first_seen": "2026-12-18",
-      "last_update": "2026-12-25",
-      "update_note": "12/22正式刊登联邦公报，列名理由明确包含向受关注远程用户提供算力。"
+      "last_update": "2026-12-27",
+      "update_note": "12/22联邦公报正式刊出，生效日12/18，含Novagate Cloud及印尼Megaspeed实体。"
     },
     {
       "date": "2026-12-17",
@@ -1280,45 +1280,56 @@
   ],
   "calendar": [
     {
-      "date": "2027-01-03",
-      "title": "第119届国会结束，S.6088实际签署窗口截止（推算）",
-      "why": "若1/3前不签可能被视为口袋否决，Hawley两个法案亦随之失效。",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+      "date": "2027-01-01",
+      "title": "S.6088总统10天处理期截止（推算）",
+      "why": "到期不签且国会未休会则自动成法，若国会已无限期休会可能构成搁置否决。",
+      "source": "watch.vote（需congress.gov核实）",
+      "url": "https://watch.vote/congress/119/bills/119-s-6088"
     },
     {
-      "date": "2027-01-06",
-      "title": "纽约州议会开会，预计表决数据中心法章节修正案",
-      "why": "决定36MW门槛等条款是否落地。",
-      "source": "Yahoo News",
-      "url": "https://www.yahoo.com/news/politics/articles/hochul-signs-data-center-moratorium-221700430.html"
+      "date": "2027-01-12",
+      "title": "德州Fort Worth数据中心第二次听证及暂停令一读（暂定）",
+      "why": "Fort Worth拟实施90天数据中心暂停令。",
+      "source": "Fort Worth市政府",
+      "url": "https://www.fortworthtexas.gov/departments/city-manager/datacenters"
     },
     {
-      "date": "2027-01-10",
-      "title": "吉隆坡安排原到期日，关注双方延期落实公告",
-      "why": "BIS公告将确认50%穿透规则是否继续暂停。",
-      "source": "商务部",
-      "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y24r/index.html"
+      "date": "2027-01-12",
+      "title": "德州Lubbock第二次表决90天数据中心暂停令",
+      "why": "需7票中6票方可通过，决定当地新建机房是否暂停。",
+      "source": "KCBD",
+      "url": "https://www.kcbd.com/2026/12/11/lubbock-city-council-first-vote-data-center-moratorium-passes-4-2/"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "FERC PJM大负荷电价规则意见截止（ER27-531、ER27-520）",
+      "why": "决定数据中心接入PJM电网的成本和条件；ISO-NE、MISO、SPP案卷有延期申请未核实。",
+      "source": "Foley",
+      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
     },
     {
       "date": "2027-01-19",
-      "title": "BIS 11月临时最终规则（五国许可+远程访问）征求意见截止",
-      "why": "远程访问规则可能据意见调整，二手来源待核实。",
-      "source": "CloudNews",
-      "url": "https://cloudnews.tech/thailand-data-center-screening-restart-ooredoo-bdx-indonesia-us-chip-licences/"
+      "title": "亚利桑那Maricopa市议会审议数据中心分区标准",
+      "why": "影响当地数据中心选址规则（非暂停令）。",
+      "source": "Metro Colo Advisory",
+      "url": "https://metrocoloadvisory.com/data-center-moratoriums/"
+    },
+    {
+      "date": "2027-02-23",
+      "title": "Fort Worth二读表决90天数据中心暂停令",
+      "why": "需绝对多数，通过后立即生效。",
+      "source": "Fort Worth市政府",
+      "url": "https://www.fortworthtexas.gov/departments/city-manager/datacenters"
     }
   ],
   "today": {
-    "new": [
-      "us-cn-kl-arrangement-extended-20270710",
-      "cn-rare-earth-ban-considered",
-      "us-pjm-2029-30-capacity-auction-results",
-      "my-miti-dc-entity-list-screening"
-    ],
+    "new": [],
     "updated": [
       "us-s6088-ecma-passed-congress",
       "cn-mofcom-response-s6088",
-      "us-ny-rdcda-signed"
+      "us-cn-kl-arrangement-extended-20270710",
+      "us-ny-rdcda-signed",
+      "us-bis-entity-list-47-1218"
     ],
     "note": ""
   }
