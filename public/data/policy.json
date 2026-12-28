@@ -1,36 +1,66 @@
 {
-  "updated_at": "2026-12-27T23:16:00+00:00",
-  "day": "2026-12-27",
+  "updated_at": "2026-12-28T23:13:49+00:00",
+  "day": "2026-12-28",
   "items": [
+    {
+      "date": "2026-12-28",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "北达科他Cass县一镇通过数据中心暂停令",
+      "summary": "Mapleton附近一镇通过数据中心暂停令。该镇仍将审议Geronimo Power的540MW项目许可，听证定于2027-04-01。",
+      "impact": "北达科他新增地方建机房阻力，但在审大项目未被直接终止。",
+      "direction": "tighten",
+      "source": "North Dakota Monitor",
+      "url": "https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/",
+      "id": "us-nd-cass-township-dc-moratorium",
+      "first_seen": "2026-12-28",
+      "last_update": "2026-12-28",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-28",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "阿拉斯加Petersburg 5:2通过9个月暂停令",
+      "summary": "Petersburg自治市镇议会以5:2通过9个月数据中心暂停令，适用于所有数据中心项目；具体表决日期原文未写清，此为报道日。",
+      "impact": "阿拉斯加该地短期内无法新建数据中心。",
+      "direction": "tighten",
+      "source": "KTOO",
+      "url": "https://www.ktoo.org/2026/12/28/petersburg-borough-assembly-adopts-data-center-moratorium/",
+      "id": "us-ak-petersburg-dc-moratorium",
+      "first_seen": "2026-12-28",
+      "last_update": "2026-12-28",
+      "update_note": ""
+    },
     {
       "date": "2026-12-24",
       "jurisdiction": "CN",
       "topic": "china",
       "title": "外交部敦促美方停止S.6088立法",
-      "summary": "外交部发言人郭嘉昆敦促美方停止S.6088立法进程，警告如继续推进中方将坚决反制。",
-      "impact": "中美对抗升级，增加涉华算力租赁业务的不确定性。",
+      "summary": "毛宁称该法案严重背离两国元首共识和中美经贸磋商安排，为官方首次将法案与磋商安排直接挂钩。对特朗普警告出口管制可能引发台海冲突的报道，只回应了台湾问题立场。",
+      "impact": "吉隆坡安排后续存在变数，可能影响对华芯片及算力政策走向。",
       "direction": "neutral",
-      "source": "coinotag、lorosha substack（二手）",
-      "url": "https://en.coinotag.com/trump-to-sign-semiconductor-export-bill-after-331-0-house-vote",
+      "source": "外交部",
+      "url": "https://www.fmprc.gov.cn/fyrbt_673021/jzhsl_673025/202612/t20261228_12087380.shtml",
       "id": "cn-mfa-urge-stop-s6088",
       "first_seen": "2026-12-25",
-      "last_update": "2026-12-25",
-      "update_note": ""
+      "last_update": "2026-12-28",
+      "update_note": "12/28毛宁首次把法案与中美经贸磋商安排直接挂钩。"
     },
     {
       "date": "2026-12-23",
       "jurisdiction": "US",
       "topic": "other",
       "title": "中美吉隆坡联合安排延至2027-07-10",
-      "summary": "美方高级官员称吉隆坡安排延期与芯片法案无关，且延期安排不涵盖出口管制；中国商务部12/24已确认延至2027-07-10。",
-      "impact": "延期不意味着芯片出口管制或远程访问限制会放松。",
+      "summary": "特朗普把中方取消扩大美国农产品采购归咎于S.6088，这是美方单方面说法，中方未确认取消订单。12/28芝加哥大豆期货因担忧中国减少采购下跌。",
+      "impact": "中美磋商安排存在松动风险，可能加剧芯片和算力管制的政治不确定性。",
       "direction": "neutral",
-      "source": "Reuters（US News转载）",
-      "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-repor",
+      "source": "AP/PBS；FourWeekMBA",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
       "id": "us-cn-kl-arrangement-extended-20270710",
       "first_seen": "2026-12-26",
-      "last_update": "2026-12-27",
-      "update_note": "Reuters报道美方官员称延期安排不涵盖出口管制。"
+      "last_update": "2026-12-28",
+      "update_note": "特朗普称中方农产品采购计划“已死”，中方未确认。"
     },
     {
       "date": "2026-12-23",
@@ -202,15 +232,15 @@
       "jurisdiction": "CN",
       "topic": "china",
       "title": "商务部回应S.6088：美方一意孤行将坚决反制",
-      "summary": "商务部答记者问沿用\"坚决反对、必将坚决反制\"措辞，新增称立法\"如若实施\"将引发产供链震荡，责任由美方承担。目前未公布具体反制措施。",
-      "impact": "反制仍停留在口头，暂未直接改变对华算力租赁和转租的合规环境。",
+      "summary": "商务部发言人重申“坚决反对”“必将坚决反制”，称该立法如实施“必将引发国际产供链的巨大震荡和混乱”。未点名任何具体反制措施。",
+      "impact": "中方反制方向未明，对算力租赁和转租通道的直接影响暂难判断。",
       "direction": "neutral",
-      "source": "中新网转载商务部答记者问；澎湃",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
+      "source": "商务部",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
       "id": "cn-mofcom-response-s6088",
       "first_seen": "2026-12-22",
-      "last_update": "2026-12-27",
-      "update_note": "12/25商务部第二次表态反制，新增产供链震荡责任由美方承担的表述，仍无具体措施。"
+      "last_update": "2026-12-28",
+      "update_note": "12/25答记者问重申将坚决反制，但未点名具体措施。"
     },
     {
       "date": "2026-12-22",
@@ -307,15 +337,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "S.6088出口管制现代化法案两院通过送交总统",
-      "summary": "特朗普在NBC电话采访中称\"it's a bill that can cause lots of problems but I'm going to sign it\"，并暗示执行细节由他决定；截至12/27未找到签署成法记录，watch.vote显示12/21最新动作为\"Presented to President\"。法案规定签署后60天内BIS须出远程访问最终规则，受关注国家主体访问受管芯片（含云端远程访问）需许可，位于受关注国家的主体申请restricted级芯片一律拒绝，境外但总部或母公司在受关注国家的主体按推定拒绝审查。",
-      "impact": "一旦成法，中资企业及其海外子公司通过云或转租获取受管算力将面临许可拒绝或推定拒绝，但BIS出规节奏受总统裁量影响。",
+      "summary": "特朗普发文称法案“没有必要”、伤害对华关系，不签字也不否决，10天处理期于2027-01-01期满（Just Security写1/2），以公法编号为准。法案规定对关注国家（D:5含港澳）实体出口需许可，限制级芯片（TPP≥21,000或DRAM带宽≥6,500 GB/s）对位于关注国家实体及1260H清单企业一律拒绝，生效后60天内BIS须出最终规则，要求关注国家相关人员通过云访问受美国管辖芯片需许可，未排除美国境内芯片。",
+      "impact": "中国背景客户通过云或转租访问美国境内高端算力将需许可，具体总算力门槛待商务部规则确定，执行力度可能受白宫态度影响。",
       "direction": "tighten",
-      "source": "Axios；Reuters（US News转载）；watch.vote；intlaws",
-      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+      "source": "NBC；AP/PBS；govinfo",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
       "id": "us-s6088-ecma-passed-congress",
       "first_seen": "2026-12-21",
-      "last_update": "2026-12-27",
-      "update_note": "12/24特朗普表态将签署，称细节由他决定；截至12/27未见签署记录，需到congress.gov核实。"
+      "last_update": "2026-12-28",
+      "update_note": "12/27特朗普改口称不签但不否决，法案预计2027-01-01期满后不签字生效。"
     },
     {
       "date": "2026-12-18",
@@ -1281,55 +1311,29 @@
   "calendar": [
     {
       "date": "2027-01-01",
-      "title": "S.6088总统10天处理期截止（推算）",
-      "why": "到期不签且国会未休会则自动成法，若国会已无限期休会可能构成搁置否决。",
-      "source": "watch.vote（需congress.gov核实）",
-      "url": "https://watch.vote/congress/119/bills/119-s-6088"
+      "title": "S.6088十天处理期满，预计不签字生效",
+      "why": "出口许可、限制级芯片拒批和罚款上调等条款当天适用，也可能记为1/2，以公法编号为准。",
+      "source": "NBC",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
     },
     {
-      "date": "2027-01-12",
-      "title": "德州Fort Worth数据中心第二次听证及暂停令一读（暂定）",
-      "why": "Fort Worth拟实施90天数据中心暂停令。",
-      "source": "Fort Worth市政府",
-      "url": "https://www.fortworthtexas.gov/departments/city-manager/datacenters"
-    },
-    {
-      "date": "2027-01-12",
-      "title": "德州Lubbock第二次表决90天数据中心暂停令",
-      "why": "需7票中6票方可通过，决定当地新建机房是否暂停。",
-      "source": "KCBD",
-      "url": "https://www.kcbd.com/2026/12/11/lubbock-city-council-first-vote-data-center-moratorium-passes-4-2/"
-    },
-    {
-      "date": "2027-01-15",
-      "title": "FERC PJM大负荷电价规则意见截止（ER27-531、ER27-520）",
-      "why": "决定数据中心接入PJM电网的成本和条件；ISO-NE、MISO、SPP案卷有延期申请未核实。",
-      "source": "Foley",
-      "url": "https://www.foley.com/insights/publications/2026/12/ferc-large-load-tariffs-compliance-filing-comment-deadlines-imminent/"
-    },
-    {
-      "date": "2027-01-19",
-      "title": "亚利桑那Maricopa市议会审议数据中心分区标准",
-      "why": "影响当地数据中心选址规则（非暂停令）。",
-      "source": "Metro Colo Advisory",
-      "url": "https://metrocoloadvisory.com/data-center-moratoriums/"
-    },
-    {
-      "date": "2027-02-23",
-      "title": "Fort Worth二读表决90天数据中心暂停令",
-      "why": "需绝对多数，通过后立即生效。",
-      "source": "Fort Worth市政府",
-      "url": "https://www.fortworthtexas.gov/departments/city-manager/datacenters"
+      "date": "2027-04-01",
+      "title": "北达科他Cass县该镇审议Geronimo Power 540MW项目听证",
+      "why": "可看出暂停令下大型项目能否继续推进。",
+      "source": "North Dakota Monitor",
+      "url": "https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/"
     }
   ],
   "today": {
-    "new": [],
+    "new": [
+      "us-nd-cass-township-dc-moratorium",
+      "us-ak-petersburg-dc-moratorium"
+    ],
     "updated": [
       "us-s6088-ecma-passed-congress",
-      "cn-mofcom-response-s6088",
       "us-cn-kl-arrangement-extended-20270710",
-      "us-ny-rdcda-signed",
-      "us-bis-entity-list-47-1218"
+      "cn-mofcom-response-s6088",
+      "cn-mfa-urge-stop-s6088"
     ],
     "note": ""
   }
