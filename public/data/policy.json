@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T23:13:49+00:00",
-  "day": "2026-12-28",
+  "updated_at": "2026-12-29T23:15:15+00:00",
+  "day": "2026-12-29",
   "items": [
     {
       "date": "2026-12-28",
@@ -232,15 +232,15 @@
       "jurisdiction": "CN",
       "topic": "china",
       "title": "商务部回应S.6088：美方一意孤行将坚决反制",
-      "summary": "商务部发言人重申“坚决反对”“必将坚决反制”，称该立法如实施“必将引发国际产供链的巨大震荡和混乱”。未点名任何具体反制措施。",
-      "impact": "中方反制方向未明，对算力租赁和转租通道的直接影响暂难判断。",
+      "summary": "商务部发言人就美拟签署S.6088答记者问，重申坚决反对、必将坚决反制，并称若实施将引发产供链\"巨大震荡\"。未公布具体反制措施。",
+      "impact": "中方反制风险上升，但目前没有具体措施，对租赁和在美建机房暂无直接影响。",
       "direction": "neutral",
       "source": "商务部",
       "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
       "id": "cn-mofcom-response-s6088",
       "first_seen": "2026-12-22",
-      "last_update": "2026-12-28",
-      "update_note": "12/25答记者问重申将坚决反制，但未点名具体措施。"
+      "last_update": "2026-12-29",
+      "update_note": "12/25商务部再次表态坚决反对、必将反制，警告产供链将出现巨大震荡，仍未公布具体措施。"
     },
     {
       "date": "2026-12-22",
@@ -337,15 +337,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "S.6088出口管制现代化法案两院通过送交总统",
-      "summary": "特朗普发文称法案“没有必要”、伤害对华关系，不签字也不否决，10天处理期于2027-01-01期满（Just Security写1/2），以公法编号为准。法案规定对关注国家（D:5含港澳）实体出口需许可，限制级芯片（TPP≥21,000或DRAM带宽≥6,500 GB/s）对位于关注国家实体及1260H清单企业一律拒绝，生效后60天内BIS须出最终规则，要求关注国家相关人员通过云访问受美国管辖芯片需许可，未排除美国境内芯片。",
-      "impact": "中国背景客户通过云或转租访问美国境内高端算力将需许可，具体总算力门槛待商务部规则确定，执行力度可能受白宫态度影响。",
+      "summary": "特朗普在Truth Social称不签署该法案，但\"will allow this misguided Legislation to move forward\"，PBS称法案将于下周成为法律，与其12/24对NBC称会签署的说法相反。法案原文要求BIS在生效后60天内出台最终规则，总部或母公司总部在受关注国家者通过互联网或云服务远程访问受控芯片须获许可，对华实体出口许可须严格KYC、报送远程最终用户名单，并提前15天向国会认证。",
+      "impact": "远程访问许可要求将写入法律，但BIS最终规则出台前，租赁和转租业务仍主要受11/16远程访问规则和芯片卖家合同限制约束。",
       "direction": "tighten",
-      "source": "NBC；AP/PBS；govinfo",
-      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+      "source": "PBS",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
       "id": "us-s6088-ecma-passed-congress",
       "first_seen": "2026-12-21",
-      "last_update": "2026-12-28",
-      "update_note": "12/27特朗普改口称不签但不否决，法案预计2027-01-01期满后不签字生效。"
+      "last_update": "2026-12-29",
+      "update_note": "12/27特朗普表态不签也不否决，法案预计2027-01-01自动成为法律；他称中方农产品采购承诺因此作废，此为单方说法，中方未证实。"
     },
     {
       "date": "2026-12-18",
@@ -1311,29 +1311,59 @@
   "calendar": [
     {
       "date": "2027-01-01",
-      "title": "S.6088十天处理期满，预计不签字生效",
-      "why": "出口许可、限制级芯片拒批和罚款上调等条款当天适用，也可能记为1/2，以公法编号为准。",
-      "source": "NBC",
-      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+      "title": "S.6088预计成为法律",
+      "why": "总统已表示不签也不否决；按宪法须国会未以休会阻止退回才生效，建议1/2起在congress.gov核查是否获得Public Law编号。",
+      "source": "PBS",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
     },
     {
-      "date": "2027-04-01",
-      "title": "北达科他Cass县该镇审议Geronimo Power 540MW项目听证",
-      "why": "可看出暂停令下大型项目能否继续推进。",
-      "source": "North Dakota Monitor",
-      "url": "https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/"
+      "date": "2027-01-04",
+      "title": "佛州Auburndale一年期数据中心暂停令最终表决",
+      "why": "又一地方暂停令可能落地，影响在美建机房的选址。",
+      "source": "dcmap.us（二手汇总）",
+      "url": "https://dcmap.us/insights/policy/"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "俄亥俄Johnstown特别选举：是否禁止25MW以上数据中心",
+      "why": "由选民直接决定是否禁止大型数据中心。",
+      "source": "dcmap.us（二手汇总）",
+      "url": "https://dcmap.us/insights/policy/"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "北卡High Point数据中心暂停令表决",
+      "why": "地方暂停令继续扩散。",
+      "source": "dcmap.us（二手汇总）",
+      "url": "https://dcmap.us/insights/policy/"
+    },
+    {
+      "date": "2027-01-20",
+      "title": "明尼苏达St. Cloud数据中心暂停令生效（约）",
+      "why": "一年期暂停令开始执行。",
+      "source": "dcmap.us（二手汇总）",
+      "url": "https://dcmap.us/insights/policy/"
+    },
+    {
+      "date": "2027-01-21",
+      "title": "南达科他Rapid City规划委员会审议数据中心正式条例",
+      "why": "将确定当地数据中心的监管规则。",
+      "source": "dcmap.us（二手汇总）",
+      "url": "https://dcmap.us/insights/policy/"
+    },
+    {
+      "date": "2027-03-02",
+      "title": "BIS远程访问最终规则法定期限（约，按1/1生效推算）",
+      "why": "S.6088要求生效后60天内出最终规则，届时远程访问许可要求才会实际落地。",
+      "source": "S.6088最终文本（govinfo）",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html"
     }
   ],
   "today": {
-    "new": [
-      "us-nd-cass-township-dc-moratorium",
-      "us-ak-petersburg-dc-moratorium"
-    ],
+    "new": [],
     "updated": [
       "us-s6088-ecma-passed-congress",
-      "us-cn-kl-arrangement-extended-20270710",
-      "cn-mofcom-response-s6088",
-      "cn-mfa-urge-stop-s6088"
+      "cn-mofcom-response-s6088"
     ],
     "note": ""
   }
