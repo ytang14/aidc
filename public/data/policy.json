@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-29T23:15:15+00:00",
-  "day": "2026-12-29",
+  "updated_at": "2026-12-30T23:15:48+00:00",
+  "day": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-29",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "肯塔基议员拟2027会期监管机房",
+      "summary": "肯塔基议员准备在2027年会期监管数据中心，并考虑收回设备销售税优惠，尚处讨论阶段。",
+      "impact": "在肯塔基建机房的税收优惠可能缩水。",
+      "direction": "tighten",
+      "source": "Kentucky Lantern",
+      "url": "https://kentuckylantern.com/2026/12/29/kentucky-lawmakers-plan-to-tackle-data-center-regulation-next-year-how-far-will-they-go/",
+      "id": "us-ky-dc-regulation-2027-session",
+      "first_seen": "2026-12-30",
+      "last_update": "2026-12-30",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "jurisdiction": "US",
+      "topic": "congress",
+      "title": "众院能源商务委2月9日传唤AI公司CEO",
+      "summary": "民主党将于2027-01-03接掌参众两院，候任主席Pallone宣布2-09听证排定Amodei、Pichai、Zuckerberg、Altman和Musk出席作证。",
+      "impact": "新一届国会对AI公司的监督加强，可能延伸至算力与机房议题。",
+      "direction": "neutral",
+      "source": "美联社（Global News转载）",
+      "url": "https://globalnews.ca/news/12209189/ai-us-congress-testimony/",
+      "id": "us-house-ec-ai-ceo-hearing-0209",
+      "first_seen": "2026-12-30",
+      "last_update": "2026-12-30",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-28",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "犹他批准与Google 61亿美元73年税收返还协议",
+      "summary": "犹他州内陆港务局批准协议，覆盖Milford附近最多14栋机房楼，设备个人财产税最多返还75%，Google保证每年至少缴2640万美元地方财产税。园区主要用Fervo地热供电。",
+      "impact": "显示部分州仍以重激励吸引在美建机房。",
+      "direction": "loosen",
+      "source": "Utah News Dispatch",
+      "url": "https://utahnewsdispatch.com/2026/12/28/utah-leaders-approve-6-1b-73-year-tax-incentive-deal-with-google-to-build-up-to-14-data-centers/",
+      "id": "us-ut-google-tax-incentive",
+      "first_seen": "2026-12-30",
+      "last_update": "2026-12-30",
+      "update_note": ""
+    },
     {
       "date": "2026-12-28",
       "jurisdiction": "US",
@@ -30,6 +75,21 @@
       "id": "us-ak-petersburg-dc-moratorium",
       "first_seen": "2026-12-28",
       "last_update": "2026-12-28",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-27",
+      "jurisdiction": "US",
+      "topic": "export-control",
+      "title": "HLC：S.6088远程访问管制看来覆盖美国境内机房",
+      "summary": "据HLC转述，法案生效后60天内BIS须出最终规则，受关注国家实体经互联网或云访问超门槛受管芯片需许可，按“访问”而非出口认定，看来同时覆盖美国境内外机房，总部或最终母公司在中国的实体受限。对受关注国家之外但属其实体的申请推定拒绝且不得用一般许可，每张许可至少提前15天报国会。",
+      "impact": "中国背景实体租用美国境内机房算力的通道将被纳入许可管制且基本推定拒绝。",
+      "direction": "tighten",
+      "source": "HLC",
+      "url": "https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026",
+      "id": "us-s6088-hlc-remote-access-onshore",
+      "first_seen": "2026-12-30",
+      "last_update": "2026-12-30",
       "update_note": ""
     },
     {
@@ -292,15 +352,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "俄亥俄HB 176送交州长",
-      "summary": "HB 176于12/21送交州长，众议院民主党人要求否决，州长尚未表态。",
-      "impact": "俄亥俄数据中心供电规则待州长决定。",
-      "direction": "neutral",
-      "source": "WTAP",
-      "url": "https://www.wtap.com/2026/12/22/ohio-data-center-bill-heads-dewine/",
+      "summary": "法案禁止地方政府与机房公司签保密协议，要求机房自付电费或自建电源并计量用水，各公用事业公司60天内提交机房电价方案。",
+      "impact": "在俄亥俄建机房的电力成本与透明度要求上升。",
+      "direction": "tighten",
+      "source": "Ohio Legislature / Strisker周报",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb176",
       "id": "us-oh-hb176-dc-power",
       "first_seen": "2026-12-24",
-      "last_update": "2026-12-25",
-      "update_note": "众议院民主党人要求州长否决，州长尚未表态。"
+      "last_update": "2026-12-30",
+      "update_note": "州公用事业委员会已批准AES机房电价方案并责令FirstEnergy出方案，均要求至少按预测需求85%付费；州长是否签字未核实。"
     },
     {
       "date": "2026-12-21",
@@ -337,15 +397,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "S.6088出口管制现代化法案两院通过送交总统",
-      "summary": "特朗普在Truth Social称不签署该法案，但\"will allow this misguided Legislation to move forward\"，PBS称法案将于下周成为法律，与其12/24对NBC称会签署的说法相反。法案原文要求BIS在生效后60天内出台最终规则，总部或母公司总部在受关注国家者通过互联网或云服务远程访问受控芯片须获许可，对华实体出口许可须严格KYC、报送远程最终用户名单，并提前15天向国会认证。",
-      "impact": "远程访问许可要求将写入法律，但BIS最终规则出台前，租赁和转租业务仍主要受11/16远程访问规则和芯片卖家合同限制约束。",
+      "summary": "特朗普在Truth Social称法案没有必要、会伤害对华关系，但表示“会让它继续推进”，既不签署也不否决。美联社报道法案将于2027-01-01成为法律，正式生效以congress.gov出现公法编号为准。",
+      "impact": "法案落地后远程访问许可等管制将上升为法定要求，中美算力租赁和转租通道面临更硬约束。",
       "direction": "tighten",
-      "source": "PBS",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+      "source": "美联社（Global News转载）/CNBC/ABC",
+      "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
       "id": "us-s6088-ecma-passed-congress",
       "first_seen": "2026-12-21",
-      "last_update": "2026-12-29",
-      "update_note": "12/27特朗普表态不签也不否决，法案预计2027-01-01自动成为法律；他称中方农产品采购承诺因此作废，此为单方说法，中方未证实。"
+      "last_update": "2026-12-30",
+      "update_note": "12-27特朗普由此前称会签改口为不签但放行，各方预计2027-01-01生效；其称中方小麦大豆采购承诺“全部作废”，中方未确认。"
     },
     {
       "date": "2026-12-18",
@@ -510,6 +570,21 @@
       "id": "us-wa-snohomish-dc-moratorium-extended",
       "first_seen": "2026-12-16",
       "last_update": "2026-12-16",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "阿拉巴马Phenix City通过最长5年暂停令",
+      "summary": "市内机房开发、建设和扩建全部暂停，期限最长5年，为全美最长之一。",
+      "impact": "该市短期内无法新建或扩建机房。",
+      "direction": "tighten",
+      "source": "Yahoo News",
+      "url": "https://www.yahoo.com/news/us/articles/phenix-city-approves-data-center-204703818.html",
+      "id": "us-al-phenix-city-dc-moratorium",
+      "first_seen": "2026-12-30",
+      "last_update": "2026-12-30",
       "update_note": ""
     },
     {
@@ -1311,59 +1386,79 @@
   "calendar": [
     {
       "date": "2027-01-01",
-      "title": "S.6088预计成为法律",
-      "why": "总统已表示不签也不否决；按宪法须国会未以休会阻止退回才生效，建议1/2起在congress.gov核查是否获得Public Law编号。",
-      "source": "PBS",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+      "title": "S.6088成为法律",
+      "why": "总统已表态不否决，生效后启动BIS远程访问等法定规则期限。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "亚利桑那APS约9%电价上调生效",
+      "why": "直接抬高当地机房用电成本。",
+      "source": "Strisker周报",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "第120届国会开幕，民主党接掌两院",
+      "why": "第119届未通过法案失效需重提，委员会议程重排。",
+      "source": "美联社（Global News转载）",
+      "url": "https://globalnews.ca/news/12209189/ai-us-congress-testimony/"
     },
     {
       "date": "2027-01-04",
-      "title": "佛州Auburndale一年期数据中心暂停令最终表决",
-      "why": "又一地方暂停令可能落地，影响在美建机房的选址。",
-      "source": "dcmap.us（二手汇总）",
-      "url": "https://dcmap.us/insights/policy/"
+      "title": "西弗吉尼亚Mason County Tamarack机房许可听证",
+      "why": "书面意见1-14截止，关系项目能否落地。",
+      "source": "Strisker周报",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
     },
     {
-      "date": "2027-01-05",
-      "title": "俄亥俄Johnstown特别选举：是否禁止25MW以上数据中心",
-      "why": "由选民直接决定是否禁止大型数据中心。",
-      "source": "dcmap.us（二手汇总）",
-      "url": "https://dcmap.us/insights/policy/"
+      "date": "2027-01-18",
+      "title": "佐治亚Eatonton改期表决543英亩机房项目",
+      "why": "大型机房项目审批结果。",
+      "source": "Strisker周报",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
     },
     {
-      "date": "2027-01-11",
-      "title": "北卡High Point数据中心暂停令表决",
-      "why": "地方暂停令继续扩散。",
-      "source": "dcmap.us（二手汇总）",
-      "url": "https://dcmap.us/insights/policy/"
+      "date": "2027-01-22",
+      "title": "弗吉尼亚Prince William County被排除业主异议截止",
+      "why": "影响数据中心片区地图划定。",
+      "source": "Strisker周报",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
     },
     {
-      "date": "2027-01-20",
-      "title": "明尼苏达St. Cloud数据中心暂停令生效（约）",
-      "why": "一年期暂停令开始执行。",
-      "source": "dcmap.us（二手汇总）",
-      "url": "https://dcmap.us/insights/policy/"
+      "date": "2027-01-29",
+      "title": "Prince William County最终版数据中心片区地图；缅因州数据中心咨询委员会最终报告到期",
+      "why": "决定核心机房市场可建范围及缅因州政策走向。",
+      "source": "Strisker周报",
+      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
     },
     {
-      "date": "2027-01-21",
-      "title": "南达科他Rapid City规划委员会审议数据中心正式条例",
-      "why": "将确定当地数据中心的监管规则。",
-      "source": "dcmap.us（二手汇总）",
-      "url": "https://dcmap.us/insights/policy/"
+      "date": "2027-02-09",
+      "title": "众院能源和商务委员会AI公司CEO听证",
+      "why": "新国会对AI公司监督的首个重要节点。",
+      "source": "美联社（Global News转载）",
+      "url": "https://globalnews.ca/news/12209189/ai-us-congress-testimony/"
     },
     {
       "date": "2027-03-02",
-      "title": "BIS远程访问最终规则法定期限（约，按1/1生效推算）",
-      "why": "S.6088要求生效后60天内出最终规则，届时远程访问许可要求才会实际落地。",
-      "source": "S.6088最终文本（govinfo）",
-      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html"
+      "title": "BIS远程访问最终规则法定期限（约）",
+      "why": "按1-01生效推算60天，决定中国实体租用算力的许可细则。",
+      "source": "HLC",
+      "url": "https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026"
     }
   ],
   "today": {
-    "new": [],
+    "new": [
+      "us-s6088-hlc-remote-access-onshore",
+      "us-house-ec-ai-ceo-hearing-0209",
+      "us-ut-google-tax-incentive",
+      "us-al-phenix-city-dc-moratorium",
+      "us-ky-dc-regulation-2027-session"
+    ],
     "updated": [
       "us-s6088-ecma-passed-congress",
-      "cn-mofcom-response-s6088"
+      "us-oh-hb176-dc-power"
     ],
     "note": ""
   }
