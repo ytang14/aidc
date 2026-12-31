@@ -1,7 +1,82 @@
 {
-  "updated_at": "2026-12-30T23:15:48+00:00",
-  "day": "2026-12-30",
+  "updated_at": "2026-12-31T23:15:40+00:00",
+  "day": "2026-12-31",
   "items": [
+    {
+      "date": "2026-12-30",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "北卡Columbus县拟延长暂停令60天",
+      "summary": "120天暂停令2月2日到期，县律师请求再延60天至4月3日，12-30特别会议审议，结果未知。",
+      "impact": "若延长，当地机房审批冻结至4月。",
+      "direction": "tighten",
+      "source": "Columbus County议程文件",
+      "url": "https://www.columbusco.org/sites/default/files/uploads/agendas/2026/agenda-backup-spec-called-12.30.26-12232026115616.pdf",
+      "id": "us-nc-columbus-county-extension-sought",
+      "first_seen": "2026-12-31",
+      "last_update": "2026-12-31",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-30",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "马里兰议员拟提三年全州数据中心暂停法案",
+      "summary": "两名州参议员拟在2027会期提出三年期法案：一案禁止新建（已获许可项目可继续），一案暂停审批10MW以上项目（拟议，二手）。",
+      "impact": "若通过，马里兰新建大型机房将停摆三年。",
+      "direction": "tighten",
+      "source": "Yahoo News（二手）",
+      "url": "https://www.yahoo.com/news/politics/articles/proposals-data-center-regulation-set-100013628.html",
+      "id": "us-md-statewide-dc-moratorium-bills",
+      "first_seen": "2026-12-31",
+      "last_update": "2026-12-31",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-30",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "堪萨斯Leavenworth县退回Bluestem分区案",
+      "summary": "县委会3:2将630英亩Project Bluestem重新分区案退回规划委员会；1月新委员上任，复审日期未定。",
+      "impact": "该机房项目审批延后至2027年且不确定性上升。",
+      "direction": "tighten",
+      "source": "KSHB",
+      "url": "https://www.kshb.com/news/local-news/leavenworth-county-data-center-fight-to-continue-into-2027-after-commission-vote",
+      "id": "us-ks-leavenworth-bluestem-remand",
+      "first_seen": "2026-12-31",
+      "last_update": "2026-12-31",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "堪萨斯De Soto宣布禁建请愿无效",
+      "summary": "De Soto市议会宣布禁止10MW以上数据中心的公民请愿无效，不举行公投。",
+      "impact": "当地大型机房禁令暂不成立。",
+      "direction": "loosen",
+      "source": "Lawrence Journal-World",
+      "url": "https://www2.ljworld.com/news/general-news/2026/dec/29/de-soto-city-council-declare-citizen-led-petition-to-ban-data-centers-invalid/",
+      "id": "us-ks-de-soto-ban-petition-invalid",
+      "first_seen": "2026-12-31",
+      "last_update": "2026-12-31",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-29",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "阿拉斯加Sitka一读通过一年期暂停令",
+      "summary": "Sitka议会一读一致通过一年期数据中心暂停令，可再延6个月；下次例会终审。",
+      "impact": "Sitka新建机房或将暂停至少一年。",
+      "direction": "tighten",
+      "source": "KCAW",
+      "url": "https://www.kcaw.org/2026/12/30/assembly-approves-one-year-data-center-moratorium",
+      "id": "us-ak-sitka-dc-moratorium-1st-reading",
+      "first_seen": "2026-12-31",
+      "last_update": "2026-12-31",
+      "update_note": ""
+    },
     {
       "date": "2026-12-29",
       "jurisdiction": "US",
@@ -36,6 +111,51 @@
       "date": "2026-12-28",
       "jurisdiction": "US",
       "topic": "datacenter",
+      "title": "弗吉尼亚Botetourt县4:1重批Google协议",
+      "summary": "原协议被法院撤销后，县里4:1重新批准Google履约协议，社区付款由400万提高到1000万美元，日均用水上限200万加仑。",
+      "impact": "大型机房项目可推进，但社区付款和用水约束加码。",
+      "direction": "neutral",
+      "source": "WVTF",
+      "url": "https://www.wvtf.org/news/2026-12-28/despite-40-speakers-opposed-botetourt-board-approves-google-deal",
+      "id": "us-va-botetourt-google-agreement",
+      "first_seen": "2026-12-31",
+      "last_update": "2026-12-31",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-28",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "俄亥俄Rossford将公投25MW以上机房禁令",
+      "summary": "市议会一致同意将禁止25MW以上数据中心的宪章修正案交3月2日特别选举表决。",
+      "impact": "若通过，当地将禁止大型机房。",
+      "direction": "tighten",
+      "source": "13ABC",
+      "url": "https://www.13abc.com/2026/12/30/rossford-sets-march-2-special-election-data-center-size-limit/",
+      "id": "us-oh-rossford-25mw-ban-ballot",
+      "first_seen": "2026-12-31",
+      "last_update": "2026-12-31",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-28",
+      "jurisdiction": "US",
+      "topic": "datacenter",
+      "title": "佐治亚Calhoun暂停令延至2027-05-28",
+      "summary": "Calhoun市议会把数据中心暂停令延长到2027-05-28。",
+      "impact": "当地新建机房继续冻结至明年5月底。",
+      "direction": "tighten",
+      "source": "Coosa Valley News",
+      "url": "https://coosavalleynews.com/2026/12/calhoun-city-council-extends-data-center-moratorium-through-may-2027/",
+      "id": "us-ga-calhoun-moratorium-extended",
+      "first_seen": "2026-12-31",
+      "last_update": "2026-12-31",
+      "update_note": ""
+    },
+    {
+      "date": "2026-12-28",
+      "jurisdiction": "US",
+      "topic": "datacenter",
       "title": "犹他批准与Google 61亿美元73年税收返还协议",
       "summary": "犹他州内陆港务局批准协议，覆盖Milford附近最多14栋机房楼，设备个人财产税最多返还75%，Google保证每年至少缴2640万美元地方财产税。园区主要用Fervo地热供电。",
       "impact": "显示部分州仍以重激励吸引在美建机房。",
@@ -52,15 +172,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "北达科他Cass县一镇通过数据中心暂停令",
-      "summary": "Mapleton附近一镇通过数据中心暂停令。该镇仍将审议Geronimo Power的540MW项目许可，听证定于2027-04-01。",
-      "impact": "北达科他新增地方建机房阻力，但在审大项目未被直接终止。",
+      "summary": "Harmony Township通过一年期暂停令，范围覆盖数据中心、风电、光伏和大型储能。Geronimo Power在Mapleton附近的540MW数据中心项目不受影响，继续走许可听证程序。",
+      "impact": "该镇新建机房受限一年，但已在程序中的540MW项目仍可推进。",
       "direction": "tighten",
-      "source": "North Dakota Monitor",
-      "url": "https://northdakotamonitor.com/2026/12/28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive/",
+      "source": "Prairie Public",
+      "url": "https://news.prairiepublic.org/local-news/2026-12-28/north-dakota-township-enacts-data-center-moratorium-but-proposed-project-still-alive",
       "id": "us-nd-cass-township-dc-moratorium",
       "first_seen": "2026-12-28",
-      "last_update": "2026-12-28",
-      "update_note": ""
+      "last_update": "2026-12-31",
+      "update_note": "补充：镇名为Harmony Township，暂停一年，540MW Geronimo项目不受影响。"
     },
     {
       "date": "2026-12-28",
@@ -157,15 +277,15 @@
       "jurisdiction": "US",
       "topic": "datacenter",
       "title": "纽约州签署《负责任数据中心发展法》",
-      "summary": "已签署原文为20MW以上项目暂停一年；修正协议改为36MW以上、暂停至州环境审查结束后六个月，并取消销售税优惠、要求每MW向社区支付至少100万美元。修正需1月议会表决。",
-      "impact": "纽约州建机房门槛提高但暂停期可能延长、成本显著增加。",
+      "summary": "州长基于与议会谈妥的修正案签署，修正案须在2027会期经chapter amendment落地；新建项目须签项目劳工协议才能获地方税收优惠，IDA税收减免增加收回条款。",
+      "impact": "在纽约建机房获取税收优惠的条件和成本上升。",
       "direction": "tighten",
-      "source": "WAMC（经个人博客转引，未核实原文）",
-      "url": "https://www.wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+      "source": "National Law Review",
+      "url": "https://natlawreview.com/article/new-york-governor-signs-data-center-act-based-negotiated-amendments-what-developers",
       "id": "us-ny-rdcda-signed",
       "first_seen": "2026-12-24",
-      "last_update": "2026-12-27",
-      "update_note": "WAMC报道Hochul达成修正协议：门槛改36MW、取消税优惠并设社区付费，待1月议会表决。"
+      "last_update": "2026-12-31",
+      "update_note": "律所12-30解读：须签PLA才能拿税收优惠，IDA减免增设收回条款，修正案待2027会期落地。"
     },
     {
       "date": "2026-12-23",
@@ -397,15 +517,15 @@
       "jurisdiction": "US",
       "topic": "congress",
       "title": "S.6088出口管制现代化法案两院通过送交总统",
-      "summary": "特朗普在Truth Social称法案没有必要、会伤害对华关系，但表示“会让它继续推进”，既不签署也不否决。美联社报道法案将于2027-01-01成为法律，正式生效以congress.gov出现公法编号为准。",
-      "impact": "法案落地后远程访问许可等管制将上升为法定要求，中美算力租赁和转租通道面临更硬约束。",
+      "summary": "特朗普12-27在Truth Social称该法\"not necessary\"且严重损害对华关系，但不否决，让其自动成为法律；Troutman称截至12-30尚未成法，CBS称1月1日成为法律。法案文本要求生效后60天内BIS发布远程访问最终规则，D:5国家（含港澳）总部主体或其最终母公司经互联网或云访问受管辖芯片须许可，过错标准含negligent，民事罚款上限升至每次120万美元，追诉时效10年。",
+      "impact": "向D:5相关主体出租或转租算力（含云访问）将需许可且过失即可追责，尽调需倒查10年，是否覆盖美国境内机房待BIS规则明确。",
       "direction": "tighten",
-      "source": "美联社（Global News转载）/CNBC/ABC",
-      "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+      "source": "CNBC；NBC；The Hill；Troutman；CBS；govinfo法案文本",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
       "id": "us-s6088-ecma-passed-congress",
       "first_seen": "2026-12-21",
-      "last_update": "2026-12-30",
-      "update_note": "12-27特朗普由此前称会签改口为不签但放行，各方预计2027-01-01生效；其称中方小麦大豆采购承诺“全部作废”，中方未确认。"
+      "last_update": "2026-12-31",
+      "update_note": "特朗普12-27改口不签字也不否决，法案约2027-01-01自动成为法律，60天远程访问规则期限随之起算。"
     },
     {
       "date": "2026-12-18",
@@ -1386,79 +1506,125 @@
   "calendar": [
     {
       "date": "2027-01-01",
-      "title": "S.6088成为法律",
-      "why": "总统已表态不否决，生效后启动BIS远程访问等法定规则期限。",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "亚利桑那APS约9%电价上调生效",
-      "why": "直接抬高当地机房用电成本。",
-      "source": "Strisker周报",
-      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
+      "title": "S.6088预计自动成为法律",
+      "why": "生效即起算BIS远程访问最终规则60天期限及罚则升级。",
+      "source": "CBS",
+      "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/"
     },
     {
       "date": "2027-01-03",
-      "title": "第120届国会开幕，民主党接掌两院",
-      "why": "第119届未通过法案失效需重提，委员会议程重排。",
-      "source": "美联社（Global News转载）",
-      "url": "https://globalnews.ca/news/12209189/ai-us-congress-testimony/"
+      "title": "犹他Grand县180天暂停到期",
+      "why": "关系该县是否转为禁止数据中心。",
+      "source": "Utah PMN（经PermitQuant）",
+      "url": "https://www.utah.gov/pmn/files/1527767.pdf"
     },
     {
       "date": "2027-01-04",
-      "title": "西弗吉尼亚Mason County Tamarack机房许可听证",
-      "why": "书面意见1-14截止，关系项目能否落地。",
-      "source": "Strisker周报",
-      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
+      "title": "佐治亚Candler县5×100MW重新分区表决",
+      "why": "500MW规模机房项目能否落地。",
+      "source": "PermitQuant",
+      "url": "https://permitquant.com/data/data-center-moratorium-tracker/"
     },
     {
-      "date": "2027-01-18",
-      "title": "佐治亚Eatonton改期表决543英亩机房项目",
-      "why": "大型机房项目审批结果。",
-      "source": "Strisker周报",
-      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
+      "date": "2027-01-04",
+      "title": "马萨诸塞Sutton镇民大会表决暂停令及禁令",
+      "why": "涉及900MW项目提案，暂停令拟至2028-08-16。",
+      "source": "Sutton镇政府",
+      "url": "https://www.suttonma.gov/datacenter"
     },
     {
-      "date": "2027-01-22",
-      "title": "弗吉尼亚Prince William County被排除业主异议截止",
-      "why": "影响数据中心片区地图划定。",
-      "source": "Strisker周报",
-      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
+      "date": "2027-01-05",
+      "title": "Augusta 600MW园区分区表决、Natrona县1.25GW听证",
+      "why": "多个大型机房项目集中表决。",
+      "source": "PermitQuant",
+      "url": "https://permitquant.com/data/data-center-moratorium-tracker/"
     },
     {
-      "date": "2027-01-29",
-      "title": "Prince William County最终版数据中心片区地图；缅因州数据中心咨询委员会最终报告到期",
-      "why": "决定核心机房市场可建范围及缅因州政策走向。",
-      "source": "Strisker周报",
-      "url": "https://writing.strisker.com/data-centers-weekly-briefing-december-21-december-29-2026/"
+      "date": "2027-01-12",
+      "title": "德州Lubbock暂停令终审；Coweta县Project Sail公投",
+      "why": "Lubbock需7票中6票，Coweta决定170亿美元项目分区去留。",
+      "source": "PermitQuant",
+      "url": "https://permitquant.com/data/data-center-moratorium-tracker/"
     },
     {
-      "date": "2027-02-09",
-      "title": "众院能源和商务委员会AI公司CEO听证",
-      "why": "新国会对AI公司监督的首个重要节点。",
-      "source": "美联社（Global News转载）",
-      "url": "https://globalnews.ca/news/12209189/ai-us-congress-testimony/"
+      "date": "2027-01-13",
+      "title": "伊利诺伊Glen Carbon表决180天暂停令",
+      "why": "又一地方暂停令。",
+      "source": "PermitQuant",
+      "url": "https://permitquant.com/data/data-center-moratorium-tracker/"
+    },
+    {
+      "date": "2027-01-24",
+      "title": "威斯康星Madison暂停到期",
+      "why": "委员会建议延至2027-07-24。",
+      "source": "PermitQuant",
+      "url": "https://permitquant.com/data/data-center-moratorium-tracker/"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "盐湖城数据中心永久规则征求意见截止",
+      "why": "拟禁止10MW以上数据中心。",
+      "source": "PermitQuant",
+      "url": "https://permitquant.com/data/data-center-moratorium-tracker/"
+    },
+    {
+      "date": "2027-01-31",
+      "title": "俄亥俄Sunbury暂停到期",
+      "why": "AWS园区申请上诉未结。",
+      "source": "PermitQuant",
+      "url": "https://permitquant.com/data/data-center-moratorium-tracker/"
+    },
+    {
+      "date": "2027-02-02",
+      "title": "北卡Columbus县暂停令到期",
+      "why": "已请求延至4月3日。",
+      "source": "Columbus County议程文件",
+      "url": "https://www.columbusco.org/sites/default/files/uploads/agendas/2026/agenda-backup-spec-called-12.30.26-12232026115616.pdf"
+    },
+    {
+      "date": "2027-02-15",
+      "title": "印第安纳St. Joseph县超大规模数据中心禁令表决期限",
+      "why": "须在此前表决禁令。",
+      "source": "PermitQuant",
+      "url": "https://permitquant.com/data/data-center-moratorium-tracker/"
+    },
+    {
+      "date": "2027-02-24",
+      "title": "密苏里Springfield申请暂停到期",
+      "why": "当地机房申请恢复受理与否。",
+      "source": "PermitQuant",
+      "url": "https://permitquant.com/data/data-center-moratorium-tracker/"
     },
     {
       "date": "2027-03-02",
       "title": "BIS远程访问最终规则法定期限（约）",
-      "why": "按1-01生效推算60天，决定中国实体租用算力的许可细则。",
-      "source": "HLC",
-      "url": "https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026"
+      "why": "决定D:5相关主体云访问许可要求及是否覆盖美国境内机房。",
+      "source": "govinfo S.6088文本",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+    },
+    {
+      "date": "2027-03-02",
+      "title": "俄亥俄Rossford 25MW禁令特别选举",
+      "why": "公投决定是否禁止大型机房。",
+      "source": "13ABC",
+      "url": "https://www.13abc.com/2026/12/30/rossford-sets-march-2-special-election-data-center-size-limit/"
     }
   ],
   "today": {
     "new": [
-      "us-s6088-hlc-remote-access-onshore",
-      "us-house-ec-ai-ceo-hearing-0209",
-      "us-ut-google-tax-incentive",
-      "us-al-phenix-city-dc-moratorium",
-      "us-ky-dc-regulation-2027-session"
+      "us-ak-sitka-dc-moratorium-1st-reading",
+      "us-md-statewide-dc-moratorium-bills",
+      "us-va-botetourt-google-agreement",
+      "us-ks-leavenworth-bluestem-remand",
+      "us-ks-de-soto-ban-petition-invalid",
+      "us-ga-calhoun-moratorium-extended",
+      "us-oh-rossford-25mw-ban-ballot",
+      "us-nc-columbus-county-extension-sought"
     ],
     "updated": [
       "us-s6088-ecma-passed-congress",
-      "us-oh-hb176-dc-power"
+      "us-nd-cass-township-dc-moratorium",
+      "us-ny-rdcda-signed"
     ],
     "note": ""
   }
