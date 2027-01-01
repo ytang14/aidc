@@ -1,4 +1,4 @@
-// Vercel Cron 每天调用一次（见 vercel.json），转发为 GitHub Actions 的手动运行。
+// Vercel Cron 每周调用一次（见 vercel.json），转发为 GitHub Actions 的手动运行。
 // 需要的 Vercel 环境变量：
 //   CRON_SECRET        随机字符串；Vercel 调用定时任务时会带上 Authorization: Bearer <CRON_SECRET>
 //   GH_DISPATCH_TOKEN  GitHub 细粒度令牌，只授权 ytang14/aidc，权限 Actions: Read and write

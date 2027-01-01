@@ -4,7 +4,7 @@ import { RegionBadge, Badge } from "@/components/ui/badge";
 import { REGION, keyOf, famOf } from "@/lib/data";
 import { cn, f2, pct } from "@/lib/utils";
 
-/* 政策时间线（public/data/policy.json）：refresh.py 每天单独检索，按条目 id 累积。
+/* 政策时间线（public/data/policy.json）：refresh.py 每周单独检索，按条目 id 累积。
    P.today.new / P.today.updated 是当天新增和有进展的条目 id。 */
 
 const DIR = { tighten: ["收紧", "text-bad"], loosen: ["放松", "text-good"], neutral: ["中性", "text-muted"] };
@@ -80,7 +80,7 @@ export function WhatsNew({ M }) {
   const note = P.today?.note || "今天没有新的政策动态。";
   return (
     <Card>
-      <CardHeader icon={Sparkles} title="今日新增" desc={`政策与监管每天单独检索一次，只收带链接的条目。时间线更新到 ${P.day}。`}
+      <CardHeader icon={Sparkles} title="今日新增" desc={`政策与监管每周单独检索一次，只收带链接的条目。时间线更新到 ${P.day}。`}
         right={<span className="num rounded-md bg-panel-2 px-2 py-0.5 text-xs text-ink-2">新增 {fresh.length} · 进展 {upd.length}</span>} />
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]">
         <div className="min-w-0">

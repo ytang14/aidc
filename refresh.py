@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""每日刷新 AI 算力看板数据。
+"""每周刷新 AI 算力看板数据。
 
 流程：
   1. 调用 Claude（带 web_search / web_fetch 服务端工具）检索当天中美 GPU 租赁价、
@@ -12,7 +12,7 @@
 用法：
   export ANTHROPIC_API_KEY=...        # 或已执行 `ant auth login`
   pip install anthropic
-  python3 refresh.py                  # 建议 cron：每天北京时间 07:30 运行
+  python3 refresh.py                  # 定时见 vercel.json：每周一早上（北京时间）
 
 只依赖 anthropic 一个包。上一日数据会作为参照传给模型，用于判断涨跌和发现异常。
 """
@@ -34,7 +34,8 @@ POLICY = DATA / "policy.json"
 MODEL = "claude-opus-5-5"
 
 POLICY_KEEP_DAYS = 120      # 时间线保留多久
-POLICY_BOOTSTRAP_MIN = 12   # 条目少于这个数时回看 14 天补齐，之后每天只看 3 天
+POLICY_BOOTSTRAP_MIN = 12   # 条目少于这个数时回看 14 天补齐，之后看 POLICY_LOOKBACK_DAYS 天
+POLICY_LOOKBACK_DAYS = 8     # 每周跑一次，回看 8 天，和上一期重叠一天
 POLICY_SKIP_AFTER_S = 18 * 60  # 主流程超过这个时长就跳过政策检索，给提交数据留时间
 
 ITEM_PROPS = {
@@ -393,7 +394,7 @@ def policy_stage(client: anthropic.Anthropic, day: str) -> str:
     except ValueError:
         prev = {}
     try:
-        days = 14 if len(prev.get("items", [])) < POLICY_BOOTSTRAP_MIN else 3
+        days = 14 if len(prev.get("items", [])) < POLICY_BOOTSTRAP_MIN else POLICY_LOOKBACK_DAYS
         known = "\n".join(f"{it['id']} | {it.get('date', '')} | {it.get('title', '')}" for it in prev.get("items", []))
         cal = "\n".join(f"{c.get('date', '')} | {c.get('title', '')}" for c in prev.get("calendar", []) if c.get("date", "") >= day)
         notes = research_policy(client, day, days, known, cal)

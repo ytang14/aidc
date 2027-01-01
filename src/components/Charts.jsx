@@ -60,7 +60,7 @@ export function Trend({ M }) {
         </svg>
       </div>
       <Legend items={[...ss.map((s) => ({ mark: <Line color={KIND_COLOR[s.kind] || "var(--ink-2)"} />, label: `${s.kind} · ${s.source}` })), { mark: <Dot color="var(--ink-2)" hollow />, label: "反推点" }]} />
-      <p className="mt-2 text-xs text-muted">共 {all.length} 个数据点。成交指数和挂牌价走势不一致时，说明实际成交比报价软或硬。每天存档一次，曲线会越来越密。</p>
+      <p className="mt-2 text-xs text-muted">共 {all.length} 个数据点。成交指数和挂牌价走势不一致时，说明实际成交比报价软或硬。每周存档一次（2027 年 1 月前为每天），曲线会越来越密。</p>
     </Card>
   );
 }

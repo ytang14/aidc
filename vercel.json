@@ -6,7 +6,7 @@
   "crons": [
     {
       "path": "/api/refresh",
-      "schedule": "17 22 * * *"
+      "schedule": "17 22 * * 0"
     }
   ]
 }

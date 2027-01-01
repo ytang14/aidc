@@ -43,9 +43,9 @@ export function KLine({ M, region, gpu, g, redUp, inUSD = true }) {
       </table>
       <div className="text-ink-2">
         {sym === "$" ? "USD" : "CNY"} / GPU·小时{region === "CN" && inUSD ? "，按当日中间价折算" : ""}。来源：{fam || "看板代表价"}，只取同一来源的点，换源的日子不计入。
-        {pts[0] && <> 数据从 {pts[0].date} 开始，看板每日存档从 2026-11-24 开始，更早的是来源公布的月度值{real.some((c) => c.pts.some((p) => p.derived)) ? "（* 为按环比反推）" : ""}。</>}
+        {pts[0] && <> 数据从 {pts[0].date} 开始，看板存档从 2026-11-24 开始，更早的是来源公布的月度值{real.some((c) => c.pts.some((p) => p.derived)) ? "（* 为按环比反推）" : ""}。</>}
       </div>
-      <div className="text-muted">每天只有一次快照：开盘取上一周期收盘，高低为周期内快照极值，「·n」为周期内快照数。空位表示该周期没有数据。</div>
+      <div className="text-muted">每期只有一次快照（2027 年 1 月起每周一期）：开盘取上一周期收盘，高低为周期内快照极值，「·n」为周期内快照数。空位表示该周期没有数据。</div>
     </div>
   );
 
